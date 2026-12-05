@@ -236,8 +236,8 @@
       "與小C比較只作行為對照，不是同時啟動的公平前瞻競賽"
     ]
   },
-  "latest_report": "reports/da-c-2026-12-05-closed-audit-20261205150503.html",
-  "version": "2026-12-05-closed-audit-20261205150503-da-c",
+  "latest_report": "reports/da-c-2026-12-05-closed-audit-20261205150503-r2.html",
+  "version": "2026-12-05-closed-audit-20261205150503-da-c-r2",
   "execution": {
     "version": "2026-10-27-CDNS-filled-1546",
     "quote": {
@@ -557,7 +557,7 @@
       "reason": "本次盤前恢復才核實的歷史收盤風險提醒，不代表11/18已形成或執行賣單；不以舊收盤價回填停損。"
     }
   ],
-  "previous_report": "reports/da-c-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
+  "previous_report": "reports/da-c-2026-12-05-closed-audit-20261205150503.html",
   "trades": [],
   "previous_operational_report": "reports/da-c-2026-11-26-closed-readonly-20261126150943.html",
   "performance_data_as_of": "2026-11-18T21:00:00.000Z",
@@ -1031,5 +1031,5 @@
     ],
     "note": "原始公共頁面只在本次工具回應中核對，未能保存本機原始行情檔；時間僅有分鐘精度、不補造秒數。單一來源快照不當成交價、不更新NAV、不代表完整風控通過；價格回升不刪除前報告風險歷史。"
   },
-  "previous_report_revision": "2026-11-27-c-blocked-readonly-20261127150506-da-c-r2"
+  "previous_report_revision": "2026-12-05-closed-audit-20261205150503-da-c"
 }

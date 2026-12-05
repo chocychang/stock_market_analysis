@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "2026-12-05-closed-audit-20261205150503-trader-x-rebound",
+  "version": "2026-12-05-closed-audit-20261205150503-trader-x-rebound-r2",
   "name": "交易X跌深反彈",
   "strategy_kind": "rebound",
   "strategy_label": "跌深反彈實驗",
@@ -602,7 +602,7 @@
     "frozen_at": "2026-11-10T16:26:29.925Z",
     "note": "沿用建立角色前已保存12檔晨間觀察清單，只取股票名單，不沿用WATCH限制，不依後來報酬選股"
   },
-  "latest_report": "reports/trader-x-rebound-2026-12-05-closed-audit-20261205150503.html",
+  "latest_report": "reports/trader-x-rebound-2026-12-05-closed-audit-20261205150503-r2.html",
   "review": "本次完成週末日曆、現有帳本與缺漏紀錄的唯讀查核。本機權限為唯讀，未執行寫帳runner，未保存當次health；沒有新增成交或pending。獨立帳戶仍全現金。12/4只完成40檔資料準備，沒有完成反彈條件評估；39檔成交量核對通過、MU有差異或缺口。未掃描不能標成條件不符，更不能據此認定策略無買點。 12/4整批工作只完成小C，其餘角色未完成；網站報告發布不代表帳本執行成功。",
   "valuation_note": "帳戶金額沿用2026-11-18正常盤收盤快照，並非12/4或12/5績效。12/4收盤價格僅列單一來源風險診斷，未更新NAV、持股市值或損益；未入帳股息亦未計入。小C與反彈帳戶全現金數字另經現有帳本核對。",
   "limitations": [
@@ -2148,7 +2148,7 @@
     "prior_entry_report": "reports/trader-x-rebound-2026-11-25-c-blocked-readonly-20261125150322.html",
     "note": "來源快照早於本次查核，只有分鐘精度且未交叉核實，無持久意圖，不當首次合格決策後成交價。"
   },
-  "previous_report": "reports/trader-x-rebound-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
+  "previous_report": "reports/trader-x-rebound-2026-12-05-closed-audit-20261205150503.html",
   "previous_risk_diagnostic": {
     "risk_diagnostic_only": true,
     "checked_at": "2026-11-27T15:05:06Z",
@@ -2160,5 +2160,5 @@
     "query_log": [],
     "note": "原始公共頁面只在本次工具回應中核對，未能保存本機原始行情檔；時間僅有分鐘精度、不補造秒數。單一來源快照不當成交價、不更新NAV、不代表完整風控通過；價格回升不刪除前報告風險歷史。"
   },
-  "previous_report_revision": "2026-11-27-c-blocked-readonly-20261127150506-trader-x-rebound-r2"
+  "previous_report_revision": "2026-12-05-closed-audit-20261205150503-trader-x-rebound"
 }
