@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-27T15:05:06Z",
+  "updated_at": "2026-12-05T15:05:03Z",
   "name": "大C",
-  "status": "11/27：CDNS／CEG低於原退出參考；帳本唯讀，估值仍11/18",
+  "status": "12/5休市：12/4評估未完成；估值仍11/18",
   "capital_usd": 300000,
   "cash_usd": 173398.15610000008,
   "nav_usd": 291686.1661000001,
@@ -236,8 +236,8 @@
       "與小C比較只作行為對照，不是同時啟動的公平前瞻競賽"
     ]
   },
-  "latest_report": "reports/da-c-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
-  "version": "2026-11-27-c-blocked-readonly-20261127150506-da-c-r2",
+  "latest_report": "reports/da-c-2026-12-05-closed-audit-20261205150503.html",
+  "version": "2026-12-05-closed-audit-20261205150503-da-c",
   "execution": {
     "version": "2026-10-27-CDNS-filled-1546",
     "quote": {
@@ -265,14 +265,14 @@
     "decision_at": "2026-10-27T15:08:36Z",
     "limitation": "Delayed quote-based paper execution; not an actual brokerage fill or guaranteed execution. No subsequent independent mark yet."
   },
-  "review": "本機檔案系統唯讀，無法先保存health、決策、行情輸入及原子帳本；本次只完成可核實的訊號／日曆／來源風險查核，未完成正常買賣評估，沒有新增成交或pending。 今日單一來源分鐘快照顯示CDNS、CEG仍低於原退出參考；CDNS第23交易日，20日檢視未完成。有限官方消息查核未確認新增合格財務事件。",
+  "review": "本次完成週末日曆、現有帳本與缺漏紀錄的唯讀查核。本機權限為唯讀，未執行寫帳runner，未保存當次health；沒有新增成交或pending。12/4未完成消息與持股交易評估。CDNS第28交易日、NET第20交易日，重新檢視尚未完成。12/4單一來源收盤顯示CDNS低於原10%退出參考、NET高於20%半數停利參考；這是待處理風險，沒有持久化賣單或成交。CEG本次高於原退出線，不代表之前的執行缺漏已補正。 12/4整批工作只完成小C，其餘角色未完成；網站報告發布不代表帳本執行成功。",
   "previous_close": {
     "session": "2026-11-13",
     "nav_usd": 295163.57610000006,
     "valuation_type": "close",
     "as_of": "2026-11-13T21:00:00.000Z"
   },
-  "valuation_note": "帳戶估值仍截止2026-11-18正常盤收盤。本次為11/27 23:00正常盤唯讀查核；今日提早收盤。新來源快照僅供風險診斷，沒有記入NAV，股數、成本、現金及損益未更新；未入帳股息亦未納入金額。",
+  "valuation_note": "帳戶金額沿用2026-11-18正常盤收盤快照，並非12/4或12/5績效。12/4收盤價格僅列單一來源風險診斷，未更新NAV、持股市值或損益；未入帳股息亦未計入。小C與反彈帳戶全現金數字另經現有帳本核對。",
   "realized_pnl_usd": -7364.78595999999,
   "performance": {
     "return": -0.027712779666666368,
@@ -296,18 +296,17 @@
   ],
   "operational_status": {
     "status": "blocked-local-readonly",
-    "run_type": "scheduled-entry-readonly-diagnostic",
-    "market_date": "2026-11-27",
+    "run_type": "weekend-readonly-audit",
+    "market_date": "2026-12-05",
     "schedule_phase": "entry",
-    "trigger_received_at": "2026-11-27T14:58:29.148Z",
-    "precheck_started_at": "2026-11-27T14:59:01Z",
-    "started_at": "2026-11-27T15:00:43Z",
-    "read_only_checks_completed_at": "2026-11-27T15:05:06Z",
-    "market_closed": false,
+    "trigger_received_at": "2026-12-05T14:57:28.521Z",
+    "started_at": "2026-12-05T15:00:39Z",
+    "read_only_checks_completed_at": "2026-12-05T15:05:03Z",
+    "market_closed": true,
     "market_holiday": null,
-    "early_close": true,
-    "normal_trading_applicable": true,
-    "regular_session_evaluation_required": true,
+    "early_close": false,
+    "normal_trading_applicable": false,
+    "regular_session_evaluation_required": false,
     "local_health_recorded": false,
     "scheduled_evaluation_completed": false,
     "scheduled_review_completed": false,
@@ -320,15 +319,11 @@
     "current_trade_intents_created": false,
     "pending_created": false,
     "new_execution_count": 0,
-    "open_at": "2026-11-27T14:30:00Z",
-    "close_at": "2026-11-27T18:00:00Z",
-    "calendar_source_url": "https://www.nyse.com/markets/hours-calendars",
-    "previous_attempt": {
-      "market_date": "2026-11-26",
-      "phase": "entry",
-      "report": "reports/da-c-2026-11-26-closed-readonly-20261126150943.html",
-      "version": "2026-11-26-closed-readonly-20261126150943-da-c"
-    },
+    "open_at": null,
+    "close_at": null,
+    "last_completed_market_session": "2026-12-04",
+    "next_regular_open_at": "2026-12-07T14:30:00Z",
+    "calendar_source_url": "https://www.nyse.com/trade/hours-calendars",
     "last_successful_operational_status": {
       "status": "off-schedule-preopen-recovery",
       "run_type": "off-schedule-recovery",
@@ -350,7 +345,39 @@
       "close_at": "2026-11-19T21:00:00.000Z",
       "published_at": null,
       "pages_verified_at": null
-    }
+    },
+    "previous_attempt": {
+      "version": "2026-11-27-c-blocked-readonly-20261127150506-da-c-r2",
+      "report": "reports/da-c-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
+      "market_date": "2026-11-27"
+    },
+    "previous_partial_run": {
+      "session": "2026-12-04",
+      "started_at": "2026-12-04T15:09:35.477Z",
+      "group_completed": false,
+      "xiao_c": {
+        "evaluation_recorded": true,
+        "evaluated_at": "2026-12-04T15:09:57.416Z",
+        "trade_count": 0,
+        "source_execution_allowed": false,
+        "original_0800_report": false,
+        "evidence_path": "outputs/xiao-c-sim/runs/20261204T150957416Z.json",
+        "evidence_sha256": "774fb7bab6a199920aa52cf0171dc4e15a29ad1ab95afc6f5f529a9c100884b2"
+      },
+      "da_c": {
+        "evaluation_recorded": false
+      },
+      "trader_x": {
+        "evaluation_recorded": false
+      },
+      "trader_x_rebound": {
+        "evaluation_recorded": false
+      },
+      "published": false,
+      "pages_verified": false,
+      "history_preparation_is_evaluation": false
+    },
+    "local_state_sha256": "b92b3e9837c4a64016eabc2047d9569a3e46cfda57ef08be104ee9b99ec438ae"
   },
   "news_decisions": [],
   "unrealized_pnl_usd": -949.0479399999895,
@@ -530,107 +557,25 @@
       "reason": "本次盤前恢復才核實的歷史收盤風險提醒，不代表11/18已形成或執行賣單；不以舊收盤價回填停損。"
     }
   ],
-  "previous_report": "reports/da-c-2026-11-26-closed-readonly-20261126150943.html",
+  "previous_report": "reports/da-c-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
   "trades": [],
   "previous_operational_report": "reports/da-c-2026-11-26-closed-readonly-20261126150943.html",
   "performance_data_as_of": "2026-11-18T21:00:00.000Z",
   "execution_failure": {
     "code": "LOCAL_FILESYSTEM_READ_ONLY",
-    "previously_known": true,
-    "detected_at": "2026-11-27T14:59:01Z",
-    "message": "本機檔案系統唯讀，無法先保存health、決策、行情輸入及原子帳本；本次只完成可核實的訊號／日曆／來源風險查核，未完成正常買賣評估，沒有新增成交或pending。"
+    "observed_at": "2026-12-05T15:05:03Z",
+    "local_health_persisted": false,
+    "local_ledger_run": false,
+    "description": "本次環境僅允許讀取本機檔案；依既有原子帳本流程，無法保存行情、決策、health或交易。本次週末不成交；前次未完成交易也不回填。"
   },
   "news_diagnostic": {
-    "checked_at": "2026-11-27T15:05:06Z",
-    "diagnostic_only": true,
-    "complete_coverage": false,
-    "new_qualified_events_verified": 0,
-    "trade_intents_created": false,
-    "observations": [
-      {
-        "ticker": "NET",
-        "source_url": "https://www.cloudflarestatus.com/incidents/xiqj67vl5pqm",
-        "published_at": null,
-        "resolved_at": "2026-11-26T18:17:00Z",
-        "finding": "11/26 Dashboard/API事故16:03–18:17UTC已解決；官方稱CDN快取及Edge安全功能不受影響，未量化營收、SLA或流失影響。",
-        "qualified_new_trade_event_verified": false
-      },
-      {
-        "ticker": "NET",
-        "source_url": "https://www.cloudflarestatus.com/incidents/filussqshtfq",
-        "published_at": null,
-        "resolved_at": "2026-11-26T18:07:00Z",
-        "finding": "Gemini 4經AI Gateway的舊事故已於11/26 18:07UTC解決，更新前次Investigating狀態，不當作新財務事件。",
-        "qualified_new_trade_event_verified": false
-      },
-      {
-        "ticker": "NET",
-        "source_url": "https://www.cloudflarestatus.com/history",
-        "finding": "11/27維護完成通知未提供新的量化財務事件。",
-        "qualified_new_trade_event_verified": false,
-        "coverage_complete": false
-      },
-      {
-        "ticker": "CRWD",
-        "source_url": "https://ir.crowdstrike.com/press-releases",
-        "finding": "有限查核仍為11/25投資人會議通知；11/23指引上修與擬收購ZS是既有候選，未核實再次上修，沒有重複消費事件。",
-        "qualified_new_trade_event_verified": false,
-        "coverage_complete": false
-      },
-      {
-        "ticker": "CDNS",
-        "source_url": "https://investor.cadence.com/news/",
-        "finding": "有限官方來源查核未核實11/26後新的量化合約、財測修訂或投資論點失效；10/26財報不是今日新事件。",
-        "qualified_new_trade_event_verified": null,
-        "coverage_complete": false
-      },
-      {
-        "ticker": "CEG",
-        "source_url": "https://www.constellationenergy.com/news.html",
-        "finding": "未核實11/26後新的量化財務事件；11/25舊Calpine資產出售交割已在前報告記錄，不能當新售電訂單。",
-        "qualified_new_trade_event_verified": null,
-        "coverage_complete": false
-      },
-      {
-        "ticker": "CSCO",
-        "source_url": "https://newsroom.cisco.com/c/r/newsroom/en/us/press-releases.html",
-        "finding": "有限查核未核實新合格財務事件；動態清單及SEC完整覆蓋未完成。",
-        "qualified_new_trade_event_verified": null,
-        "coverage_complete": false
-      }
-    ],
-    "carried_candidates": [
-      {
-        "ticker": "CRWD",
-        "event_id": "CRWD:2026-11-23-Q3-FY27:guidance-up",
-        "publication_date": "2026-11-23",
-        "published_at": null,
-        "exact_publication_time_verified": false,
-        "discovered_on_current_run": false,
-        "observed_through": "2026-11-24T14:59:43Z",
-        "source_url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial/",
-        "prior_source_url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-second-quarter-fiscal-year-2027-financial",
-        "secondary_official_source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
-        "event_rule": "formal-annual-guidance-increase",
-        "qualified_event_candidate": true,
-        "candidate_only": true,
-        "trade_intent_created": false,
-        "pending_created": false,
-        "event_consumed": false,
-        "registry_check": "No CRWD match in saved state.json or decisions directory; no event consumed",
-        "finding": "FY27營收指引由5,991.1–6,011.1百萬美元，上修至6,078.1–6,084.1百萬美元；Non-GAAP營運獲利及EPS亦上修。不使用未封存共識宣稱beat。",
-        "risk": "同時擬以全股票約439億美元收購ZS，尚未完成，存在稀釋、監管及整合風險。",
-        "timing_note": "公告只有11/23日期，不能證明晚於昨天查核截點，不回填昨日買進；本次僅新取得候選。",
-        "not_executed_reason": "本機唯讀，無法保存意圖、行情輸入或原子帳本；不是小C WATCH限制。",
-        "carried_forward": true,
-        "new_event_today": false,
-        "first_recorded_diagnostic_on": "2026-11-24"
-      }
-    ],
-    "note": "有限正式來源查核，不能解讀為全市場沒有新事件。舊財報、會議通知、維護或事故更新不重複當買入原因。"
+    "checked_at": "2026-12-05T15:05:03Z",
+    "status": "not-completed",
+    "morning_archive_read": "2026-12-05",
+    "note": "已讀今日晨間封存作研究輸入；本次未完成獨立新事件審核，不把晨報WATCH當大C買賣決定，也不宣稱沒有新消息。"
   },
   "missing_phase_audit": {
-    "as_of": "2026-11-27T15:05:06Z",
+    "as_of": "2026-12-05T15:05:03Z",
     "last_completed_regular_evaluation": "2026-11-16",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -639,12 +584,21 @@
       "2026-11-20",
       "2026-11-23",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
     ],
     "review_incomplete_dates": [],
     "weekend_closed_dates": [
       "2026-11-21",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-12-05"
     ],
     "holiday_closed_dates": [
       {
@@ -655,10 +609,284 @@
     "current_entry_persisted": false,
     "next_review_completed": false,
     "older_gap_records_preserved_in_previous_reports": true,
-    "current_entry_status": "blocked-local-readonly",
-    "current_day_classification": "normal-session-early-close"
+    "current_entry_status": "closed-local-readonly",
+    "current_day_classification": "weekend-closed",
+    "partial_entry_dates": [],
+    "current_review_persisted": false,
+    "note": "只列本次新核對的11/17後缺漏；之前10/29、11/2、11/9、11/11等缺漏保留於既有health及歷史報告。週末不算漏跑交易日。"
   },
   "risk_diagnostic": {
+    "as_of": "2026-12-05T15:05:03Z",
+    "market_closed": true,
+    "diagnostic_only": true,
+    "quote_session": "2026-12-04",
+    "quotes": [
+      {
+        "ticker": "CDNS",
+        "shares": 87,
+        "price": 292.62,
+        "price_type": "regular-session-unadjusted-close",
+        "session": "2026-12-04",
+        "quote_at": "2026-12-04T21:00:00Z",
+        "retrieved_at": "2026-12-05T15:02:26Z",
+        "table_verified_at": "2026-12-05T15:02:34Z",
+        "source_url": "https://stockanalysis.com/stocks/cdns/history/",
+        "source_count": 1,
+        "second_source_verified": false,
+        "exit_reference": 307.02671999999995,
+        "profit_reference": 409.36895999999996,
+        "below_exit": true,
+        "above_profit": false,
+        "holding_sessions": 28,
+        "ledger_written": false,
+        "order_created": false,
+        "execution_eligible": false
+      },
+      {
+        "ticker": "NET",
+        "shares": 107,
+        "price": 384.01,
+        "price_type": "regular-session-unadjusted-close",
+        "session": "2026-12-04",
+        "quote_at": "2026-12-04T21:00:00Z",
+        "retrieved_at": "2026-12-05T15:02:26Z",
+        "table_verified_at": "2026-12-05T15:02:34Z",
+        "source_url": "https://stockanalysis.com/stocks/net/history/",
+        "source_count": 1,
+        "second_source_verified": false,
+        "exit_reference": 250.40515499999998,
+        "profit_reference": 333.87353999999993,
+        "below_exit": false,
+        "above_profit": true,
+        "holding_sessions": 20,
+        "ledger_written": false,
+        "order_created": false,
+        "execution_eligible": false
+      },
+      {
+        "ticker": "CEG",
+        "shares": 111,
+        "price": 248.05,
+        "price_type": "regular-session-unadjusted-close",
+        "session": "2026-12-04",
+        "quote_at": "2026-12-04T21:00:00Z",
+        "retrieved_at": "2026-12-05T15:02:26Z",
+        "table_verified_at": "2026-12-05T15:02:34Z",
+        "source_url": "https://stockanalysis.com/stocks/ceg/history/",
+        "source_count": 1,
+        "second_source_verified": false,
+        "exit_reference": 241.79255099999995,
+        "profit_reference": 322.3900679999999,
+        "below_exit": false,
+        "above_profit": false,
+        "holding_sessions": 18,
+        "ledger_written": false,
+        "order_created": false,
+        "execution_eligible": false
+      },
+      {
+        "ticker": "CSCO",
+        "shares": 312,
+        "price": 109.46,
+        "price_type": "regular-session-unadjusted-close",
+        "session": "2026-12-04",
+        "quote_at": "2026-12-04T21:00:00Z",
+        "retrieved_at": "2026-12-05T15:02:26Z",
+        "table_verified_at": "2026-12-05T15:02:34Z",
+        "source_url": "https://stockanalysis.com/stocks/csco/history/",
+        "source_count": 1,
+        "second_source_verified": false,
+        "exit_reference": 86.44135499999999,
+        "profit_reference": 115.25513999999998,
+        "below_exit": false,
+        "above_profit": false,
+        "holding_sessions": 15,
+        "ledger_written": false,
+        "order_created": false,
+        "execution_eligible": false
+      }
+    ],
+    "nav_updated": false,
+    "original_raw_files_persisted": false,
+    "note": "已核實來源表格Close欄，單一來源；不能將昨日收盤當今日決策後成交價。沒有建立訂單，也沒有改寫本機持有天數。"
+  },
+  "calendar_review_diagnostic": {
+    "as_of": "2026-12-05",
+    "ledger_updated": false,
+    "review_completed": false,
+    "holdings": [
+      {
+        "ticker": "CDNS",
+        "holding_sessions": 28,
+        "review_due": "2026-11-23",
+        "overdue": true
+      },
+      {
+        "ticker": "NET",
+        "holding_sessions": 20,
+        "review_due": "2026-12-04",
+        "overdue": true
+      },
+      {
+        "ticker": "CEG",
+        "holding_sessions": 18,
+        "review_due": "2026-12-08",
+        "overdue": false
+      },
+      {
+        "ticker": "CSCO",
+        "holding_sessions": 15,
+        "review_due": "2026-12-11",
+        "overdue": false
+      }
+    ],
+    "market_closed": true,
+    "note": "12/4未完成消息與持股交易評估。CDNS第28交易日、NET第20交易日，重新檢視尚未完成。12/4單一來源收盤顯示CDNS低於原10%退出參考、NET高於20%半數停利參考；這是待處理風險，沒有持久化賣單或成交。CEG本次高於原退出線，不代表之前的執行缺漏已補正。",
+    "checked_at": "2026-12-05T15:05:03Z",
+    "through_session": "2026-12-04"
+  },
+  "last_open_market_risk_diagnostic": {
+    "risk_diagnostic_only": true,
+    "checked_at": "2026-11-25T15:03:22Z",
+    "included_in_nav": false,
+    "trade_intents_created": false,
+    "pending_created": false,
+    "ledger_updated": false,
+    "observations": [
+      {
+        "ticker": "CDNS",
+        "price": 280.01,
+        "valid": true,
+        "reason": null,
+        "source_url": "https://stockanalysis.com/stocks/cdns/",
+        "source_time_label": "Nov 25, 2026, 9:44 AM EST - Market open",
+        "quote_at": null,
+        "quote_at_minute": "2026-11-25T14:44Z",
+        "source_time_precision": "minute-only-no-invented-seconds",
+        "request_started_at": "2026-11-25T15:00:28Z",
+        "response_received_recorded_at": "2026-11-25T15:00:30Z",
+        "risk_diagnostic_only": true,
+        "cross_source_verified": false,
+        "included_in_nav": false,
+        "execution_eligible": false,
+        "trade_intent_created": false,
+        "pending_created": false,
+        "stop_reference": 307.02671999999995,
+        "target_reference": 409.36895999999996,
+        "reference_relation": "below-original-exit-reference",
+        "corporate_action_review_required": false,
+        "calendar_time_exit_due": false,
+        "exit_rule_evaluation": null
+      },
+      {
+        "ticker": "NET",
+        "price": 269.91,
+        "valid": true,
+        "reason": null,
+        "source_url": "https://stockanalysis.com/stocks/net/history/",
+        "source_time_label": "Nov 25, 2026, 9:49 AM EST - Market open",
+        "quote_at": null,
+        "quote_at_minute": "2026-11-25T14:49Z",
+        "source_time_precision": "minute-only-no-invented-seconds",
+        "request_started_at": "2026-11-25T15:00:48Z",
+        "response_received_recorded_at": "2026-11-25T15:00:50Z",
+        "risk_diagnostic_only": true,
+        "cross_source_verified": false,
+        "included_in_nav": false,
+        "execution_eligible": false,
+        "trade_intent_created": false,
+        "pending_created": false,
+        "selection_note": "使用初始無效後首次取得的合格診斷快照，未依價格挑選；未作成交。",
+        "stop_reference": 250.40515499999998,
+        "target_reference": 333.87353999999993,
+        "reference_relation": "between-original-reference-lines",
+        "corporate_action_review_required": false,
+        "calendar_time_exit_due": false,
+        "exit_rule_evaluation": null
+      },
+      {
+        "ticker": "CEG",
+        "price": 236.07,
+        "valid": true,
+        "reason": null,
+        "source_url": "https://stockanalysis.com/stocks/ceg/",
+        "source_time_label": "Nov 25, 2026, 9:37 AM EST - Market open",
+        "quote_at": null,
+        "quote_at_minute": "2026-11-25T14:37Z",
+        "source_time_precision": "minute-only-no-invented-seconds",
+        "request_started_at": "2026-11-25T15:00:28Z",
+        "response_received_recorded_at": "2026-11-25T15:00:30Z",
+        "risk_diagnostic_only": true,
+        "cross_source_verified": false,
+        "included_in_nav": false,
+        "execution_eligible": false,
+        "trade_intent_created": false,
+        "pending_created": false,
+        "stop_reference": 241.79255099999995,
+        "target_reference": 322.3900679999999,
+        "reference_relation": "below-original-exit-reference",
+        "corporate_action_review_required": false,
+        "calendar_time_exit_due": false,
+        "exit_rule_evaluation": null
+      },
+      {
+        "ticker": "CSCO",
+        "price": 91.67,
+        "valid": true,
+        "reason": null,
+        "source_url": "https://stockanalysis.com/stocks/csco/",
+        "source_time_label": "Nov 25, 2026, 9:39 AM EST - Market open",
+        "quote_at": null,
+        "quote_at_minute": "2026-11-25T14:39Z",
+        "source_time_precision": "minute-only-no-invented-seconds",
+        "request_started_at": "2026-11-25T15:00:28Z",
+        "response_received_recorded_at": "2026-11-25T15:00:30Z",
+        "risk_diagnostic_only": true,
+        "cross_source_verified": false,
+        "included_in_nav": false,
+        "execution_eligible": false,
+        "trade_intent_created": false,
+        "pending_created": false,
+        "stop_reference": 86.44135499999999,
+        "target_reference": 115.25513999999998,
+        "reference_relation": "between-original-reference-lines",
+        "corporate_action_review_required": false,
+        "calendar_time_exit_due": false,
+        "exit_rule_evaluation": null
+      }
+    ],
+    "query_log": [
+      {
+        "ticker": "NET",
+        "source_url": "https://stockanalysis.com/stocks/net/",
+        "request_started_at": "2026-11-25T15:00:28Z",
+        "response_received_recorded_at": "2026-11-25T15:00:30Z",
+        "result": "未取得可正規化當日正常盤快照",
+        "accepted_for_diagnostic": false,
+        "used_for_execution": false
+      },
+      {
+        "ticker": "NET",
+        "source_url": "https://stockanalysis.com/stocks/net/history/",
+        "request_started_at": "2026-11-25T15:00:48Z",
+        "response_received_recorded_at": "2026-11-25T15:00:50Z",
+        "result": "first-valid-alternative-minute-snapshot",
+        "accepted_for_diagnostic": true,
+        "used_for_execution": false
+      },
+      {
+        "ticker": "NET",
+        "source_url": "https://finance.yahoo.com/quote/NET/",
+        "request_started_at": "2026-11-25T15:00:48Z",
+        "response_received_recorded_at": "2026-11-25T15:00:50Z",
+        "result": "HTTP 429; secondary-source verification unavailable",
+        "accepted_for_diagnostic": false,
+        "used_for_execution": false
+      }
+    ],
+    "note": "只做風險診斷；時間為分鐘精度、不補造秒數，無持久意圖，不當成成交。"
+  },
+  "previous_risk_diagnostic": {
     "risk_diagnostic_only": true,
     "checked_at": "2026-11-27T15:05:06Z",
     "included_in_nav": false,
@@ -803,194 +1031,5 @@
     ],
     "note": "原始公共頁面只在本次工具回應中核對，未能保存本機原始行情檔；時間僅有分鐘精度、不補造秒數。單一來源快照不當成交價、不更新NAV、不代表完整風控通過；價格回升不刪除前報告風險歷史。"
   },
-  "calendar_review_diagnostic": {
-    "as_of": "2026-11-27",
-    "ledger_updated": false,
-    "review_completed": false,
-    "holdings": [
-      {
-        "ticker": "CDNS",
-        "holding_sessions": 23,
-        "review_due": "2026-11-23",
-        "overdue": true
-      },
-      {
-        "ticker": "NET",
-        "holding_sessions": 15,
-        "review_due": "2026-12-04"
-      },
-      {
-        "ticker": "CEG",
-        "holding_sessions": 13,
-        "review_due": "2026-12-08"
-      },
-      {
-        "ticker": "CSCO",
-        "holding_sessions": 10,
-        "review_due": "2026-12-11"
-      }
-    ],
-    "market_closed": false,
-    "note": "日曆推算，不改寫state；CDNS20交易日重新檢視已逾期，20日規則本身不是自動賣出。",
-    "checked_at": "2026-11-27T15:05:06Z"
-  },
-  "last_open_market_risk_diagnostic": {
-    "risk_diagnostic_only": true,
-    "checked_at": "2026-11-25T15:03:22Z",
-    "included_in_nav": false,
-    "trade_intents_created": false,
-    "pending_created": false,
-    "ledger_updated": false,
-    "observations": [
-      {
-        "ticker": "CDNS",
-        "price": 280.01,
-        "valid": true,
-        "reason": null,
-        "source_url": "https://stockanalysis.com/stocks/cdns/",
-        "source_time_label": "Nov 25, 2026, 9:44 AM EST - Market open",
-        "quote_at": null,
-        "quote_at_minute": "2026-11-25T14:44Z",
-        "source_time_precision": "minute-only-no-invented-seconds",
-        "request_started_at": "2026-11-25T15:00:28Z",
-        "response_received_recorded_at": "2026-11-25T15:00:30Z",
-        "risk_diagnostic_only": true,
-        "cross_source_verified": false,
-        "included_in_nav": false,
-        "execution_eligible": false,
-        "trade_intent_created": false,
-        "pending_created": false,
-        "stop_reference": 307.02671999999995,
-        "target_reference": 409.36895999999996,
-        "reference_relation": "below-original-exit-reference",
-        "corporate_action_review_required": false,
-        "calendar_time_exit_due": false,
-        "exit_rule_evaluation": null
-      },
-      {
-        "ticker": "NET",
-        "price": 269.91,
-        "valid": true,
-        "reason": null,
-        "source_url": "https://stockanalysis.com/stocks/net/history/",
-        "source_time_label": "Nov 25, 2026, 9:49 AM EST - Market open",
-        "quote_at": null,
-        "quote_at_minute": "2026-11-25T14:49Z",
-        "source_time_precision": "minute-only-no-invented-seconds",
-        "request_started_at": "2026-11-25T15:00:48Z",
-        "response_received_recorded_at": "2026-11-25T15:00:50Z",
-        "risk_diagnostic_only": true,
-        "cross_source_verified": false,
-        "included_in_nav": false,
-        "execution_eligible": false,
-        "trade_intent_created": false,
-        "pending_created": false,
-        "selection_note": "使用初始無效後首次取得的合格診斷快照，未依價格挑選；未作成交。",
-        "stop_reference": 250.40515499999998,
-        "target_reference": 333.87353999999993,
-        "reference_relation": "between-original-reference-lines",
-        "corporate_action_review_required": false,
-        "calendar_time_exit_due": false,
-        "exit_rule_evaluation": null
-      },
-      {
-        "ticker": "CEG",
-        "price": 236.07,
-        "valid": true,
-        "reason": null,
-        "source_url": "https://stockanalysis.com/stocks/ceg/",
-        "source_time_label": "Nov 25, 2026, 9:37 AM EST - Market open",
-        "quote_at": null,
-        "quote_at_minute": "2026-11-25T14:37Z",
-        "source_time_precision": "minute-only-no-invented-seconds",
-        "request_started_at": "2026-11-25T15:00:28Z",
-        "response_received_recorded_at": "2026-11-25T15:00:30Z",
-        "risk_diagnostic_only": true,
-        "cross_source_verified": false,
-        "included_in_nav": false,
-        "execution_eligible": false,
-        "trade_intent_created": false,
-        "pending_created": false,
-        "stop_reference": 241.79255099999995,
-        "target_reference": 322.3900679999999,
-        "reference_relation": "below-original-exit-reference",
-        "corporate_action_review_required": false,
-        "calendar_time_exit_due": false,
-        "exit_rule_evaluation": null
-      },
-      {
-        "ticker": "CSCO",
-        "price": 91.67,
-        "valid": true,
-        "reason": null,
-        "source_url": "https://stockanalysis.com/stocks/csco/",
-        "source_time_label": "Nov 25, 2026, 9:39 AM EST - Market open",
-        "quote_at": null,
-        "quote_at_minute": "2026-11-25T14:39Z",
-        "source_time_precision": "minute-only-no-invented-seconds",
-        "request_started_at": "2026-11-25T15:00:28Z",
-        "response_received_recorded_at": "2026-11-25T15:00:30Z",
-        "risk_diagnostic_only": true,
-        "cross_source_verified": false,
-        "included_in_nav": false,
-        "execution_eligible": false,
-        "trade_intent_created": false,
-        "pending_created": false,
-        "stop_reference": 86.44135499999999,
-        "target_reference": 115.25513999999998,
-        "reference_relation": "between-original-reference-lines",
-        "corporate_action_review_required": false,
-        "calendar_time_exit_due": false,
-        "exit_rule_evaluation": null
-      }
-    ],
-    "query_log": [
-      {
-        "ticker": "NET",
-        "source_url": "https://stockanalysis.com/stocks/net/",
-        "request_started_at": "2026-11-25T15:00:28Z",
-        "response_received_recorded_at": "2026-11-25T15:00:30Z",
-        "result": "未取得可正規化當日正常盤快照",
-        "accepted_for_diagnostic": false,
-        "used_for_execution": false
-      },
-      {
-        "ticker": "NET",
-        "source_url": "https://stockanalysis.com/stocks/net/history/",
-        "request_started_at": "2026-11-25T15:00:48Z",
-        "response_received_recorded_at": "2026-11-25T15:00:50Z",
-        "result": "first-valid-alternative-minute-snapshot",
-        "accepted_for_diagnostic": true,
-        "used_for_execution": false
-      },
-      {
-        "ticker": "NET",
-        "source_url": "https://finance.yahoo.com/quote/NET/",
-        "request_started_at": "2026-11-25T15:00:48Z",
-        "response_received_recorded_at": "2026-11-25T15:00:50Z",
-        "result": "HTTP 429; secondary-source verification unavailable",
-        "accepted_for_diagnostic": false,
-        "used_for_execution": false
-      }
-    ],
-    "note": "只做風險診斷；時間為分鐘精度、不補造秒數，無持久意圖，不當成成交。"
-  },
-  "previous_risk_diagnostic": {
-    "report": "reports/da-c-2026-11-26-closed-readonly-20261126150943.html",
-    "version": "2026-11-26-closed-readonly-20261126150943-da-c",
-    "diagnostic": {
-      "risk_diagnostic_only": true,
-      "checked_at": "2026-11-26T15:09:43Z",
-      "market_closed": true,
-      "quote_refresh_performed": false,
-      "observations": [],
-      "trade_intents_created": false,
-      "pending_created": false,
-      "ledger_updated": false,
-      "included_in_nav": false,
-      "previous_open_market_report": "reports/da-c-2026-11-25-c-blocked-readonly-20261125150322.html",
-      "note": "今日無正常盤，未重抓價格，也未將前日盤中快照改稱昨日收盤或今日行情。前次風險來源與時間另存保留。"
-    }
-  },
-  "previous_report_revision": "reports/da-c-2026-11-27-c-blocked-readonly-20261127150506.html"
+  "previous_report_revision": "2026-11-27-c-blocked-readonly-20261127150506-da-c-r2"
 }

@@ -1,38 +1,37 @@
 {
-  "updated_at": "2026-11-27T15:05:06Z",
-  "status": "11/27：正常盤提早收市；帳本唯讀，估值仍11/18",
+  "updated_at": "2026-12-05T15:05:03Z",
+  "status": "12/5休市：12/4恢復評估0成交；今晚帳本唯讀",
   "capital_usd": 300000,
   "cash_usd": 300000,
   "nav_usd": 300000,
   "pnl_usd": 0,
   "positions": [],
   "trades": [],
-  "review": "本機檔案系統唯讀，無法先保存health、決策、行情輸入及原子帳本；本次只完成可核實的訊號／日曆／來源風險查核，未完成正常買賣評估，沒有新增成交或pending。 今日08:10封存12檔WATCH，沒有條件已驗證的明確BUY／SELL；小C沒有開盤買賣訊號，不因缺成交而把WATCH改為BUY。",
-  "latest_report": "reports/xiao-c-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
+  "review": "本次完成週末日曆、現有帳本與缺漏紀錄的唯讀查核。本機權限為唯讀，未執行寫帳runner，未保存當次health；沒有新增成交或pending。12/5週末摘要於台灣08:13:49封存，12檔全為WATCH、execution_allowed=false，不產生週末或跨日至12/7的買單。12/4本機恢復評估已留下12檔WATCH、0成交紀錄；該日摘要是晚補產，不能稱為08:00準時訊號。 12/4整批工作只完成小C，其餘角色未完成；網站報告發布不代表帳本執行成功。",
+  "latest_report": "reports/xiao-c-2026-12-05-closed-audit-20261205150503.html",
   "methodology": "xiao-c-methodology.html",
   "run_at": "2026-11-27T15:05:06Z",
   "market_session": "2026-11-27",
   "signal_archive_valid": true,
   "valuation_type": "close",
-  "version": "2026-11-27-c-blocked-readonly-20261127150506-xiao-c-r2",
-  "source_report_type": "daily_morning",
+  "version": "2026-12-05-closed-audit-20261205150503-xiao-c",
+  "source_report_type": "daily_weekend",
   "source_execution_allowed": false,
-  "source_commit": "d45e00af12be0656ab27d39adb443225bcea464f",
+  "source_commit": "c5caf911f871689aed0c01cfbf9c053e8857635e",
   "signal_archive_integrity_valid": true,
   "operational_status": {
     "status": "blocked-local-readonly",
-    "run_type": "scheduled-entry-readonly-diagnostic",
-    "market_date": "2026-11-27",
+    "run_type": "weekend-readonly-audit",
+    "market_date": "2026-12-05",
     "schedule_phase": "entry",
-    "trigger_received_at": "2026-11-27T14:58:29.148Z",
-    "precheck_started_at": "2026-11-27T14:59:01Z",
-    "started_at": "2026-11-27T15:00:43Z",
-    "read_only_checks_completed_at": "2026-11-27T15:05:06Z",
-    "market_closed": false,
+    "trigger_received_at": "2026-12-05T14:57:28.521Z",
+    "started_at": "2026-12-05T15:00:39Z",
+    "read_only_checks_completed_at": "2026-12-05T15:05:03Z",
+    "market_closed": true,
     "market_holiday": null,
-    "early_close": true,
-    "normal_trading_applicable": true,
-    "regular_session_evaluation_required": true,
+    "early_close": false,
+    "normal_trading_applicable": false,
+    "regular_session_evaluation_required": false,
     "local_health_recorded": false,
     "scheduled_evaluation_completed": false,
     "scheduled_review_completed": false,
@@ -45,15 +44,11 @@
     "current_trade_intents_created": false,
     "pending_created": false,
     "new_execution_count": 0,
-    "open_at": "2026-11-27T14:30:00Z",
-    "close_at": "2026-11-27T18:00:00Z",
-    "calendar_source_url": "https://www.nyse.com/markets/hours-calendars",
-    "previous_attempt": {
-      "market_date": "2026-11-26",
-      "phase": "entry",
-      "report": "reports/xiao-c-2026-11-26-closed-readonly-20261126150943.html",
-      "version": "2026-11-26-closed-readonly-20261126150943-xiao-c"
-    },
+    "open_at": null,
+    "close_at": null,
+    "last_completed_market_session": "2026-12-04",
+    "next_regular_open_at": "2026-12-07T14:30:00Z",
+    "calendar_source_url": "https://www.nyse.com/trade/hours-calendars",
     "last_successful_operational_status": {
       "status": "off-schedule-preopen-recovery",
       "run_type": "off-schedule-recovery",
@@ -75,7 +70,39 @@
       "close_at": "2026-11-19T21:00:00.000Z",
       "published_at": null,
       "pages_verified_at": null
-    }
+    },
+    "previous_attempt": {
+      "version": "2026-11-27-c-blocked-readonly-20261127150506-xiao-c-r2",
+      "report": "reports/xiao-c-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
+      "market_date": "2026-11-27"
+    },
+    "previous_partial_run": {
+      "session": "2026-12-04",
+      "started_at": "2026-12-04T15:09:35.477Z",
+      "group_completed": false,
+      "xiao_c": {
+        "evaluation_recorded": true,
+        "evaluated_at": "2026-12-04T15:09:57.416Z",
+        "trade_count": 0,
+        "source_execution_allowed": false,
+        "original_0800_report": false,
+        "evidence_path": "outputs/xiao-c-sim/runs/20261204T150957416Z.json",
+        "evidence_sha256": "774fb7bab6a199920aa52cf0171dc4e15a29ad1ab95afc6f5f529a9c100884b2"
+      },
+      "da_c": {
+        "evaluation_recorded": false
+      },
+      "trader_x": {
+        "evaluation_recorded": false
+      },
+      "trader_x_rebound": {
+        "evaluation_recorded": false
+      },
+      "published": false,
+      "pages_verified": false,
+      "history_preparation_is_evaluation": false
+    },
+    "local_state_sha256": "c808895fd81d4c2b7d3ae556754d612689a3f4d4f844ba9e7dd11f97af692950"
   },
   "realized_pnl_usd": 0,
   "unrealized_pnl_usd": 0,
@@ -84,7 +111,7 @@
   "valuation_session": "2026-11-18",
   "valuation_ended_at": "2026-11-18T21:00:00.000Z",
   "valuation_retrieved_at": "2026-11-19T13:47:19.941Z",
-  "valuation_note": "帳戶估值仍截止2026-11-18正常盤收盤。本次為11/27 23:00正常盤唯讀查核；今日提早收盤。新來源快照僅供風險診斷，沒有記入NAV，股數、成本、現金及損益未更新；未入帳股息亦未納入金額。",
+  "valuation_note": "帳戶金額沿用2026-11-18正常盤收盤快照，並非12/4或12/5績效。12/4收盤價格僅列單一來源風險診斷，未更新NAV、持股市值或損益；未入帳股息亦未計入。小C與反彈帳戶全現金數字另經現有帳本核對。",
   "previous_trading_report": "reports/xiao-c-2026-11-16-entry-20261116152209349-r2.html",
   "previous_trading_evaluated_at": "2026-11-16T15:22:09.349Z",
   "performance": {
@@ -107,121 +134,34 @@
     "下一交易日11/27正常盤14:30–18:00Z，提早13:00ET收盤；下一個01:00查核尚未執行，不以本次替代。",
     "本機任務需要主機及app可執行與實際觸發；本次未更動排程或首頁。"
   ],
-  "source_published_at": "2026-11-27T08:09:11.000+08:00",
-  "source_pre_open_archive": true,
-  "previous_report": "reports/xiao-c-2026-11-26-closed-readonly-20261126150943.html",
+  "source_published_at": "2026-12-05T00:13:49.153729+00:00",
+  "source_pre_open_archive": false,
+  "previous_report": "reports/xiao-c-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
   "previous_operational_report": "reports/xiao-c-2026-11-26-closed-readonly-20261126150943.html",
-  "source_signal_session": "2026-11-27",
+  "source_signal_session": "2026-12-05",
   "source_signal_expired": false,
   "performance_data_as_of": "2026-11-18T21:00:00.000Z",
   "execution_failure": {
     "code": "LOCAL_FILESYSTEM_READ_ONLY",
-    "previously_known": true,
-    "detected_at": "2026-11-27T14:59:01Z",
-    "message": "本機檔案系統唯讀，無法先保存health、決策、行情輸入及原子帳本；本次只完成可核實的訊號／日曆／來源風險查核，未完成正常買賣評估，沒有新增成交或pending。"
+    "observed_at": "2026-12-05T15:05:03Z",
+    "local_health_persisted": false,
+    "local_ledger_run": false,
+    "description": "本次環境僅允許讀取本機檔案；依既有原子帳本流程，無法保存行情、決策、health或交易。本次週末不成交；前次未完成交易也不回填。"
   },
   "morning_signal_diagnostic": {
-    "session": "2026-11-27",
-    "report_type": "daily_morning",
-    "frozen_at": "2026-11-27T00:10:29.251495+00:00",
-    "published_at": "2026-11-27T08:09:11.000+08:00",
-    "generated_at": "2026-11-27T08:08:30.739605+08:00",
-    "source_commit": "d45e00af12be0656ab27d39adb443225bcea464f",
-    "source_content_sha": "5cfb7b91671fbaf0d17aa0b5bb5ae0a54a953d9e",
-    "pre_open_archive": true,
+    "checked_at": "2026-12-05T15:05:03Z",
+    "session": "2026-12-05",
+    "frozen_at": "2026-12-05T00:13:49.153729+00:00",
+    "signal_count": 12,
+    "watch_count": 12,
+    "conditions_verified_count": 0,
     "execution_allowed": false,
-    "computed_blob": "5cfb7b91671fbaf0d17aa0b5bb5ae0a54a953d9e",
-    "computed_sha256": "36a494879fe1251e65a44afd758277ba1f9389257960d8805fed0746d4bed544",
-    "archive_sha256": "36a494879fe1251e65a44afd758277ba1f9389257960d8805fed0746d4bed544",
-    "counts": {
-      "WATCH": 12
-    },
-    "verified_orders": [],
-    "signals": [
-      {
-        "ticker": "AMD",
-        "action": "WATCH",
-        "source": "https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/",
-        "thesis": "無重大已核新財測變化；保留原財報/指引日期，交付、現金/每股回報與估值尚未共同支持新買入。"
-      },
-      {
-        "ticker": "ASML",
-        "action": "WATCH",
-        "source": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/EU%20FRN.pdf",
-        "thesis": "EU關稅提案8486設備/零件排除為本次補核11/25相反證據，非新生效豁免或MATCH解除；Forward PE口徑變化未核不能當EPS下修。"
-      },
-      {
-        "ticker": "GEV",
-        "action": "WATCH",
-        "source": "https://www.gevernova.com/news/media-hub?type%5Bpress_release%5D=press_release",
-        "thesis": "未核新正式轉單/取消、預付款現金橋接或Trench進度；原交付支持與現金品質缺口分開，等待12/3證據。"
-      },
-      {
-        "ticker": "MSFT",
-        "action": "WATCH",
-        "source": "https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management",
-        "thesis": "無重大已核新財測變化；保留原財報/指引日期，交付、現金/每股回報與估值尚未共同支持新買入。"
-      },
-      {
-        "ticker": "AMZN",
-        "action": "WATCH",
-        "source": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
-        "thesis": "無重大已核新財測變化；保留原財報/指引日期，交付、現金/每股回報與估值尚未共同支持新買入。"
-      },
-      {
-        "ticker": "CRWD",
-        "action": "WATCH",
-        "source": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-participate-upcoming-investor-conferences-8",
-        "thesis": "無重大已核新財測變化；保留原財報/指引日期，交付、現金/每股回報與估值尚未共同支持新買入。"
-      },
-      {
-        "ticker": "GE",
-        "action": "WATCH",
-        "source": "https://www.geaerospace.com/news/press-releases/apac/malaysia-aviation-group-selects-ge-aerospace-genx-engines-power-new-787-dreamliners",
-        "thesis": "無重大已核新財測變化；保留原財報/指引日期，交付、現金/每股回報與估值尚未共同支持新買入。"
-      },
-      {
-        "ticker": "LMT",
-        "action": "WATCH",
-        "source": "https://www.nasa.gov/blogs/quesst/2026/11/23/nasa-officially-takes-ownership-of-x-59-supersonic-aircraft/",
-        "thesis": "無重大已核新財測變化；保留原財報/指引日期，交付、現金/每股回報與估值尚未共同支持新買入。"
-      },
-      {
-        "ticker": "JNJ",
-        "action": "WATCH",
-        "source": "https://investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Announces-Quarterly-Dividend-for-Fourth-Quarter-2026/default.aspx",
-        "thesis": "無重大已核新財測變化；保留原財報/指引日期，交付、現金/每股回報與估值尚未共同支持新買入。"
-      },
-      {
-        "ticker": "GOOGL",
-        "action": "WATCH",
-        "source": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/putting-one-of-quantum-mechanics-deepest-features-to-test-at-scale/",
-        "thesis": "無重大已核新財測變化；保留原財報/指引日期，交付、現金/每股回報與估值尚未共同支持新買入。"
-      },
-      {
-        "ticker": "CDNS",
-        "action": "WATCH",
-        "source": "https://investor.cadence.com/news/news-details/2026/Cadence-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
-        "thesis": "無重大已核新財測變化；保留原財報/指引日期，交付、現金/每股回報與估值尚未共同支持新買入。"
-      },
-      {
-        "ticker": "NET",
-        "action": "WATCH",
-        "source": "https://www.cloudflarestatus.com/incidents/xiqj67vl5pqm",
-        "thesis": "原Gateway11/26 18:07UTC已解決，新Dashboard/API 16:03–18:17UTC亦結案且不影響CDN快取/Edge安全；SLA/流失/財測未量化。"
-      }
-    ],
-    "diagnostic_only": true,
-    "committed_simulation_run": false,
-    "archive_integrity_valid": true,
-    "matching_repository_index": true,
-    "checked_at": "2026-11-27T15:05:06Z",
-    "eligible_order_count": 0,
-    "note": "已核對當日正常盤開盤前封存及完整性，12 WATCH，無可執行BUY/SELL；與11/25缺漏分開，不回填。"
+    "market_closed": true,
+    "carry_forward_allowed": false
   },
   "missing_phase_audit": {
-    "as_of": "2026-11-27T15:05:06Z",
-    "last_completed_regular_evaluation": "2026-11-16",
+    "as_of": "2026-12-05T15:05:03Z",
+    "last_completed_regular_evaluation": "2026-12-04-recovery-only",
     "entry_incomplete_dates": [
       "2026-11-17",
       "2026-11-18",
@@ -229,12 +169,20 @@
       "2026-11-20",
       "2026-11-23",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
     ],
     "review_incomplete_dates": [],
     "weekend_closed_dates": [
       "2026-11-21",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-12-05"
     ],
     "holiday_closed_dates": [
       {
@@ -245,22 +193,26 @@
     "current_entry_persisted": false,
     "next_review_completed": false,
     "older_gap_records_preserved_in_previous_reports": true,
-    "current_entry_status": "blocked-local-readonly",
-    "current_day_classification": "normal-session-early-close"
+    "current_entry_status": "closed-local-readonly",
+    "current_day_classification": "weekend-closed",
+    "partial_entry_dates": [
+      "2026-12-04"
+    ],
+    "current_review_persisted": false,
+    "note": "只列本次新核對的11/17後缺漏；之前10/29、11/2、11/9、11/11等缺漏保留於既有health及歷史報告。週末不算漏跑交易日。"
   },
   "risk_diagnostic": {
-    "risk_diagnostic_only": true,
-    "checked_at": "2026-11-27T15:05:06Z",
-    "included_in_nav": false,
-    "trade_intents_created": false,
-    "pending_created": false,
-    "ledger_updated": false,
-    "observations": [],
-    "query_log": [],
-    "note": "原始公共頁面只在本次工具回應中核對，未能保存本機原始行情檔；時間僅有分鐘精度、不補造秒數。單一來源快照不當成交價、不更新NAV、不代表完整風控通過；價格回升不刪除前報告風險歷史。"
+    "as_of": "2026-12-05T15:05:03Z",
+    "market_closed": true,
+    "diagnostic_only": true,
+    "quote_session": "2026-12-04",
+    "quotes": [],
+    "nav_updated": false,
+    "original_raw_files_persisted": false,
+    "note": "已核實來源表格Close欄，單一來源；不能將昨日收盤當今日決策後成交價。沒有建立訂單，也沒有改寫本機持有天數。"
   },
   "name": "小C",
-  "previous_report_revision": "reports/xiao-c-2026-11-27-c-blocked-readonly-20261127150506.html",
+  "previous_report_revision": "2026-11-27-c-blocked-readonly-20261127150506-xiao-c-r2",
   "last_open_market_risk_diagnostic": {
     "risk_diagnostic_only": true,
     "checked_at": "2026-11-25T15:03:22Z",
@@ -273,20 +225,14 @@
     "note": "只做風險診斷；時間為分鐘精度、不補造秒數，無持久意圖，不當成成交。"
   },
   "previous_risk_diagnostic": {
-    "report": "reports/xiao-c-2026-11-26-closed-readonly-20261126150943.html",
-    "version": "2026-11-26-closed-readonly-20261126150943-xiao-c",
-    "diagnostic": {
-      "risk_diagnostic_only": true,
-      "checked_at": "2026-11-26T15:09:43Z",
-      "market_closed": true,
-      "quote_refresh_performed": false,
-      "observations": [],
-      "trade_intents_created": false,
-      "pending_created": false,
-      "ledger_updated": false,
-      "included_in_nav": false,
-      "previous_open_market_report": "reports/xiao-c-2026-11-25-c-blocked-readonly-20261125150322.html",
-      "note": "今日無正常盤，未重抓價格，也未將前日盤中快照改稱昨日收盤或今日行情。前次風險來源與時間另存保留。"
-    }
+    "risk_diagnostic_only": true,
+    "checked_at": "2026-11-27T15:05:06Z",
+    "included_in_nav": false,
+    "trade_intents_created": false,
+    "pending_created": false,
+    "ledger_updated": false,
+    "observations": [],
+    "query_log": [],
+    "note": "原始公共頁面只在本次工具回應中核對，未能保存本機原始行情檔；時間僅有分鐘精度、不補造秒數。單一來源快照不當成交價、不更新NAV、不代表完整風控通過；價格回升不刪除前報告風險歷史。"
   }
 }

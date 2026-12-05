@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "2026-11-27-c-blocked-readonly-20261127150506-trader-x-rebound-r2",
+  "version": "2026-12-05-closed-audit-20261205150503-trader-x-rebound",
   "name": "交易X跌深反彈",
   "strategy_kind": "rebound",
   "strategy_label": "跌深反彈實驗",
@@ -8,9 +8,9 @@
   "report_prefix": "trader-x-rebound",
   "configuration_revision": "2026-11-13-cross-sector-40-v1",
   "configuration_updated_at": "2026-11-13T15:52:05.661Z",
-  "updated_at": "2026-11-27T15:05:06Z",
+  "updated_at": "2026-12-05T15:05:03Z",
   "activated_at": "2026-11-13T15:52:05.661Z",
-  "status": "11/27：正常盤提早收市；帳本唯讀，估值仍11/18",
+  "status": "12/5休市：反彈評估未完成；獨立全現金",
   "capital_usd": 300000,
   "cash_usd": 300000,
   "nav_usd": 300000,
@@ -602,9 +602,9 @@
     "frozen_at": "2026-11-10T16:26:29.925Z",
     "note": "沿用建立角色前已保存12檔晨間觀察清單，只取股票名單，不沿用WATCH限制，不依後來報酬選股"
   },
-  "latest_report": "reports/trader-x-rebound-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
-  "review": "本機檔案系統唯讀，無法先保存health、決策、行情輸入及原子帳本；本次只完成可核實的訊號／日曆／來源風險查核，未完成正常買賣評估，沒有新增成交或pending。 40檔反彈掃描未完成，不將未掃描當條件不符；本帳戶仍全現金，不挪用突破帳戶權益。",
-  "valuation_note": "帳戶估值仍截止2026-11-18正常盤收盤。本次為11/27 23:00正常盤唯讀查核；今日提早收盤。新來源快照僅供風險診斷，沒有記入NAV，股數、成本、現金及損益未更新；未入帳股息亦未納入金額。",
+  "latest_report": "reports/trader-x-rebound-2026-12-05-closed-audit-20261205150503.html",
+  "review": "本次完成週末日曆、現有帳本與缺漏紀錄的唯讀查核。本機權限為唯讀，未執行寫帳runner，未保存當次health；沒有新增成交或pending。獨立帳戶仍全現金。12/4只完成40檔資料準備，沒有完成反彈條件評估；39檔成交量核對通過、MU有差異或缺口。未掃描不能標成條件不符，更不能據此認定策略無買點。 12/4整批工作只完成小C，其餘角色未完成；網站報告發布不代表帳本執行成功。",
+  "valuation_note": "帳戶金額沿用2026-11-18正常盤收盤快照，並非12/4或12/5績效。12/4收盤價格僅列單一來源風險診斷，未更新NAV、持股市值或損益；未入帳股息亦未計入。小C與反彈帳戶全現金數字另經現有帳本核對。",
   "limitations": [
     "本次是01:00獨立休市查核，沒有以23:00當成本次完成；今日沒有正常盤成交。",
     "現有本機唯讀限制未解除，本次health、輸入、意圖與原子帳本沒有寫入；正常交易評估完成時間仍為null。",
@@ -619,18 +619,17 @@
   ],
   "operational_status": {
     "status": "blocked-local-readonly",
-    "run_type": "scheduled-entry-readonly-diagnostic",
-    "market_date": "2026-11-27",
+    "run_type": "weekend-readonly-audit",
+    "market_date": "2026-12-05",
     "schedule_phase": "entry",
-    "trigger_received_at": "2026-11-27T14:58:29.148Z",
-    "precheck_started_at": "2026-11-27T14:59:01Z",
-    "started_at": "2026-11-27T15:00:43Z",
-    "read_only_checks_completed_at": "2026-11-27T15:05:06Z",
-    "market_closed": false,
+    "trigger_received_at": "2026-12-05T14:57:28.521Z",
+    "started_at": "2026-12-05T15:00:39Z",
+    "read_only_checks_completed_at": "2026-12-05T15:05:03Z",
+    "market_closed": true,
     "market_holiday": null,
-    "early_close": true,
-    "normal_trading_applicable": true,
-    "regular_session_evaluation_required": true,
+    "early_close": false,
+    "normal_trading_applicable": false,
+    "regular_session_evaluation_required": false,
     "local_health_recorded": false,
     "scheduled_evaluation_completed": false,
     "scheduled_review_completed": false,
@@ -643,15 +642,11 @@
     "current_trade_intents_created": false,
     "pending_created": false,
     "new_execution_count": 0,
-    "open_at": "2026-11-27T14:30:00Z",
-    "close_at": "2026-11-27T18:00:00Z",
-    "calendar_source_url": "https://www.nyse.com/markets/hours-calendars",
-    "previous_attempt": {
-      "market_date": "2026-11-26",
-      "phase": "review",
-      "report": "reports/trader-x-rebound-2026-11-26-review-closed-readonly-20261126170151.html",
-      "version": "2026-11-26-review-closed-readonly-20261126170151-trader-x-rebound"
-    },
+    "open_at": null,
+    "close_at": null,
+    "last_completed_market_session": "2026-12-04",
+    "next_regular_open_at": "2026-12-07T14:30:00Z",
+    "calendar_source_url": "https://www.nyse.com/trade/hours-calendars",
     "last_successful_operational_status": {
       "status": "off-schedule-preopen-recovery",
       "run_type": "off-schedule-recovery",
@@ -673,7 +668,39 @@
       "close_at": "2026-11-19T21:00:00.000Z",
       "published_at": null,
       "pages_verified_at": null
-    }
+    },
+    "previous_attempt": {
+      "version": "2026-11-27-c-blocked-readonly-20261127150506-trader-x-rebound-r2",
+      "report": "reports/trader-x-rebound-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
+      "market_date": "2026-11-27"
+    },
+    "previous_partial_run": {
+      "session": "2026-12-04",
+      "started_at": "2026-12-04T15:09:35.477Z",
+      "group_completed": false,
+      "xiao_c": {
+        "evaluation_recorded": true,
+        "evaluated_at": "2026-12-04T15:09:57.416Z",
+        "trade_count": 0,
+        "source_execution_allowed": false,
+        "original_0800_report": false,
+        "evidence_path": "outputs/xiao-c-sim/runs/20261204T150957416Z.json",
+        "evidence_sha256": "774fb7bab6a199920aa52cf0171dc4e15a29ad1ab95afc6f5f529a9c100884b2"
+      },
+      "da_c": {
+        "evaluation_recorded": false
+      },
+      "trader_x": {
+        "evaluation_recorded": false
+      },
+      "trader_x_rebound": {
+        "evaluation_recorded": false
+      },
+      "published": false,
+      "pages_verified": false,
+      "history_preparation_is_evaluation": false
+    },
+    "local_state_sha256": "6989e94f095360fbbf907390f3b3c9abb753e1db81bdb2152147f5a9d2de08eb"
   },
   "planned_risk_usd": 0,
   "strategy_comparison": {
@@ -1993,12 +2020,13 @@
   "performance_data_as_of": "2026-11-18T21:00:00.000Z",
   "execution_failure": {
     "code": "LOCAL_FILESYSTEM_READ_ONLY",
-    "previously_known": true,
-    "detected_at": "2026-11-27T14:59:01Z",
-    "message": "本機檔案系統唯讀，無法先保存health、決策、行情輸入及原子帳本；本次只完成可核實的訊號／日曆／來源風險查核，未完成正常買賣評估，沒有新增成交或pending。"
+    "observed_at": "2026-12-05T15:05:03Z",
+    "local_health_persisted": false,
+    "local_ledger_run": false,
+    "description": "本次環境僅允許讀取本機檔案；依既有原子帳本流程，無法保存行情、決策、health或交易。本次週末不成交；前次未完成交易也不回填。"
   },
   "missing_phase_audit": {
-    "as_of": "2026-11-27T15:05:06Z",
+    "as_of": "2026-12-05T15:05:03Z",
     "last_completed_regular_evaluation": "2026-11-16",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -2007,7 +2035,13 @@
       "2026-11-20",
       "2026-11-23",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
     ],
     "review_incomplete_dates": [
       "2026-11-16",
@@ -2017,11 +2051,20 @@
       "2026-11-20",
       "2026-11-23",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
     ],
     "weekend_closed_dates": [
       "2026-11-21",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-12-05"
     ],
     "holiday_closed_dates": [
       {
@@ -2033,90 +2076,45 @@
     "next_review_completed": false,
     "older_gap_records_preserved_in_previous_reports": true,
     "current_review_persisted": false,
-    "current_entry_status": "blocked-local-readonly",
-    "current_day_classification": "normal-session-early-close"
+    "current_entry_status": "closed-local-readonly",
+    "current_day_classification": "weekend-closed",
+    "partial_entry_dates": [],
+    "note": "只列本次新核對的11/17後缺漏；之前10/29、11/2、11/9、11/11等缺漏保留於既有health及歷史報告。週末不算漏跑交易日。"
   },
   "risk_diagnostic": {
-    "risk_diagnostic_only": true,
-    "checked_at": "2026-11-27T15:05:06Z",
-    "included_in_nav": false,
-    "trade_intents_created": false,
-    "pending_created": false,
-    "ledger_updated": false,
-    "observations": [],
-    "query_log": [],
-    "note": "原始公共頁面只在本次工具回應中核對，未能保存本機原始行情檔；時間僅有分鐘精度、不補造秒數。單一來源快照不當成交價、不更新NAV、不代表完整風控通過；價格回升不刪除前報告風險歷史。"
+    "as_of": "2026-12-05T15:05:03Z",
+    "market_closed": true,
+    "diagnostic_only": true,
+    "quote_session": "2026-12-04",
+    "quotes": [],
+    "nav_updated": false,
+    "original_raw_files_persisted": false,
+    "note": "已核實來源表格Close欄，單一來源；不能將昨日收盤當今日決策後成交價。沒有建立訂單，也沒有改寫本機持有天數。"
   },
   "calendar_review_diagnostic": {
-    "as_of": "2026-11-27",
-    "checked_at": "2026-11-27T15:05:06Z",
+    "as_of": "2026-12-05",
+    "checked_at": "2026-12-05T15:05:03Z",
     "phase": "entry",
-    "market_closed": false,
+    "market_closed": true,
     "ledger_updated": false,
     "holdings": [],
-    "note": "本帳戶沒有持股；獨立帳本，不繼承突破帳戶持股或退出。"
+    "note": "獨立帳戶仍全現金。12/4只完成40檔資料準備，沒有完成反彈條件評估；39檔成交量核對通過、MU有差異或缺口。未掃描不能標成條件不符，更不能據此認定策略無買點。",
+    "through_session": "2026-12-04",
+    "review_completed": false
   },
   "entry_phase_status": {
-    "status": "blocked-local-readonly",
-    "run_type": "scheduled-entry-readonly-diagnostic",
-    "market_date": "2026-11-27",
-    "schedule_phase": "entry",
-    "trigger_received_at": "2026-11-27T14:58:29.148Z",
-    "precheck_started_at": "2026-11-27T14:59:01Z",
-    "started_at": "2026-11-27T15:00:43Z",
-    "read_only_checks_completed_at": "2026-11-27T15:05:06Z",
-    "market_closed": false,
-    "market_holiday": null,
-    "early_close": true,
-    "normal_trading_applicable": true,
-    "regular_session_evaluation_required": true,
-    "local_health_recorded": false,
-    "scheduled_evaluation_completed": false,
-    "scheduled_review_completed": false,
-    "regular_session_evaluation_completed": false,
-    "evaluated_at": null,
-    "evaluation_completed_at": null,
-    "published_at": null,
-    "pages_verified_at": null,
-    "current_run_trade_ledger_persisted": false,
-    "current_trade_intents_created": false,
-    "pending_created": false,
-    "new_execution_count": 0,
-    "open_at": "2026-11-27T14:30:00Z",
-    "close_at": "2026-11-27T18:00:00Z",
-    "calendar_source_url": "https://www.nyse.com/markets/hours-calendars",
-    "previous_attempt": {
-      "market_date": "2026-11-26",
-      "phase": "review",
-      "report": "reports/trader-x-rebound-2026-11-26-review-closed-readonly-20261126170151.html",
-      "version": "2026-11-26-review-closed-readonly-20261126170151-trader-x-rebound"
-    },
-    "last_successful_operational_status": {
-      "status": "off-schedule-preopen-recovery",
-      "run_type": "off-schedule-recovery",
-      "schedule_phase": "entry",
-      "market_date": "2026-11-19",
-      "intended_market_session": "2026-11-18",
-      "regular_session": false,
-      "market_closed": false,
-      "trigger_received_at": "2026-11-18T19:14:56.554Z",
-      "recovery_evaluated_at": "2026-11-19T13:48:00.892Z",
-      "evaluated_at": "2026-11-16T15:29:52.574Z",
-      "last_regular_session_evaluation": {
-        "evaluated_at": "2026-11-16T15:29:52.574Z",
-        "report": "reports/trader-x-rebound-2026-11-16-entry-intent-20261116152952574-reviewed.html"
-      },
-      "scheduled_evaluation_completed": false,
-      "scheduled_review_completed": false,
-      "open_at": "2026-11-19T14:30:00.000Z",
-      "close_at": "2026-11-19T21:00:00.000Z",
-      "published_at": null,
-      "pages_verified_at": null
-    },
-    "report": "reports/trader-x-rebound-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
-    "version": "2026-11-27-c-blocked-readonly-20261127150506-trader-x-rebound-r2"
+    "status": "closed-local-readonly",
+    "checked_at": "2026-12-05T15:05:03Z",
+    "market_date": "2026-12-05",
+    "ledger_persisted": false,
+    "trade_count": 0
   },
   "review_phase_status": {
+    "status": "not-run-by-this-entry-job",
+    "completed": false,
+    "note": "本次23:00工作不冒充隔日01:00已執行"
+  },
+  "previous_review_phase_status": {
     "market_date": "2026-11-27",
     "schedule_phase": "review",
     "due_at": "2026-11-27T17:00:00Z",
@@ -2125,42 +2123,6 @@
     "scheduled_review_completed": false,
     "evaluation_completed_at": null,
     "note": "01:00與本晚23:00屬同一美股交易日，仍在今日提早收盤前；本次不代替第二次買賣評估。"
-  },
-  "previous_review_phase_status": {
-    "status": "market-closed-local-readonly",
-    "run_type": "scheduled-holiday-review-readonly-check",
-    "market_date": "2026-11-26",
-    "schedule_phase": "review",
-    "trigger_received_at": "2026-11-26T16:58:42.338Z",
-    "precheck_started_at": "2026-11-26T16:59:03Z",
-    "review_started_at": "2026-11-26T17:00:16Z",
-    "read_only_checks_completed_at": "2026-11-26T17:01:51Z",
-    "market_closed": true,
-    "market_holiday": "Thanksgiving",
-    "normal_trading_applicable": false,
-    "regular_session_evaluation_required": false,
-    "closed_market_check_observed": true,
-    "closed_market_check_persisted": false,
-    "local_health_recorded": false,
-    "scheduled_evaluation_completed": false,
-    "scheduled_review_completed": false,
-    "regular_session_evaluation_completed": false,
-    "evaluated_at": null,
-    "evaluation_completed_at": null,
-    "published_at": null,
-    "pages_verified_at": null,
-    "current_run_trade_ledger_persisted": false,
-    "current_trade_intents_created": false,
-    "pending_created": false,
-    "entry_independent": true,
-    "open_at": null,
-    "close_at": null,
-    "next_regular_session": "2026-11-27",
-    "next_open_at": "2026-11-27T14:30:00Z",
-    "next_close_at": "2026-11-27T18:00:00Z",
-    "next_early_close": true,
-    "report": "reports/trader-x-rebound-2026-11-26-review-closed-readonly-20261126170151.html",
-    "version": "2026-11-26-review-closed-readonly-20261126170151-trader-x-rebound"
   },
   "corporate_action_diagnostic": {
     "as_of": "2026-11-24",
@@ -2171,7 +2133,9 @@
     "receivable_recorded_in_ledger": false,
     "included_in_nav": false,
     "stop_or_cost_adjusted": false,
-    "note": "本帳戶沒有持股，沒有本次股息權益，不挪用突破帳戶股息。"
+    "note": "本帳戶沒有持股，沒有已識別股息權益。",
+    "checked_at": "2026-12-05T15:05:03Z",
+    "not_reverified_from_issuer_today": true
   },
   "last_open_market_risk_diagnostic": {
     "risk_diagnostic_only": true,
@@ -2184,24 +2148,17 @@
     "prior_entry_report": "reports/trader-x-rebound-2026-11-25-c-blocked-readonly-20261125150322.html",
     "note": "來源快照早於本次查核，只有分鐘精度且未交叉核實，無持久意圖，不當首次合格決策後成交價。"
   },
-  "previous_report": "reports/trader-x-rebound-2026-11-26-review-closed-readonly-20261126170151.html",
+  "previous_report": "reports/trader-x-rebound-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
   "previous_risk_diagnostic": {
-    "report": "reports/trader-x-rebound-2026-11-26-review-closed-readonly-20261126170151.html",
-    "version": "2026-11-26-review-closed-readonly-20261126170151-trader-x-rebound",
-    "diagnostic": {
-      "risk_diagnostic_only": true,
-      "checked_at": "2026-11-26T17:01:51Z",
-      "market_closed": true,
-      "quote_refresh_performed": false,
-      "observations": [],
-      "trade_intents_created": false,
-      "pending_created": false,
-      "ledger_updated": false,
-      "included_in_nav": false,
-      "prior_closed_market_report": "reports/trader-x-rebound-2026-11-26-closed-readonly-20261126150943.html",
-      "previous_open_market_report": "reports/trader-x-rebound-2026-11-25-review-blocked-readonly-20261125170151.html",
-      "note": "今日沒有正常盤，不重抓或重標價格；前次風險來源與時間保留，沒有改成今日或11/25收盤估值。"
-    }
+    "risk_diagnostic_only": true,
+    "checked_at": "2026-11-27T15:05:06Z",
+    "included_in_nav": false,
+    "trade_intents_created": false,
+    "pending_created": false,
+    "ledger_updated": false,
+    "observations": [],
+    "query_log": [],
+    "note": "原始公共頁面只在本次工具回應中核對，未能保存本機原始行情檔；時間僅有分鐘精度、不補造秒數。單一來源快照不當成交價、不更新NAV、不代表完整風控通過；價格回升不刪除前報告風險歷史。"
   },
-  "previous_report_revision": "reports/trader-x-rebound-2026-11-27-c-blocked-readonly-20261127150506.html"
+  "previous_report_revision": "2026-11-27-c-blocked-readonly-20261127150506-trader-x-rebound-r2"
 }
