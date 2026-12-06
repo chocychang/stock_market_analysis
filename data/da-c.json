@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T15:05:03Z",
+  "updated_at": "2026-12-06T14:58:38Z",
   "name": "大C",
-  "status": "12/5休市：12/4評估未完成；估值仍11/18",
+  "status": "12/6週日休市：持股檢視仍未完成；帳本唯讀",
   "capital_usd": 300000,
   "cash_usd": 173398.15610000008,
   "nav_usd": 291686.1661000001,
@@ -236,8 +236,8 @@
       "與小C比較只作行為對照，不是同時啟動的公平前瞻競賽"
     ]
   },
-  "latest_report": "reports/da-c-2026-12-05-closed-audit-20261205150503-r2.html",
-  "version": "2026-12-05-closed-audit-20261205150503-da-c-r2",
+  "latest_report": "reports/da-c-2026-12-06-entry-closed-audit-20261206145838.html",
+  "version": "2026-12-06-entry-closed-audit-20261206145838-da-c",
   "execution": {
     "version": "2026-10-27-CDNS-filled-1546",
     "quote": {
@@ -265,14 +265,14 @@
     "decision_at": "2026-10-27T15:08:36Z",
     "limitation": "Delayed quote-based paper execution; not an actual brokerage fill or guaranteed execution. No subsequent independent mark yet."
   },
-  "review": "本次完成週末日曆、現有帳本與缺漏紀錄的唯讀查核。本機權限為唯讀，未執行寫帳runner，未保存當次health；沒有新增成交或pending。12/4未完成消息與持股交易評估。CDNS第28交易日、NET第20交易日，重新檢視尚未完成。12/4單一來源收盤顯示CDNS低於原10%退出參考、NET高於20%半數停利參考；這是待處理風險，沒有持久化賣單或成交。CEG本次高於原退出線，不代表之前的執行缺漏已補正。 12/4整批工作只完成小C，其餘角色未完成；網站報告發布不代表帳本執行成功。",
+  "review": "本次為23:00工作的週末查核，於台灣22:55提前觸發後開始讀取，依實際時鐘記錄。已核對日曆、帳本、pending與既有缺漏，沒有執行寫帳runner或產生新決策。本機唯讀，health無法更新。CDNS與NET的20交易日檢視仍未完成。12/4收盤診斷：CDNS低於原10%退出參考、NET高於20%半數停利參考；沒有持久化賣單或成交。這些舊收盤資料不能當成今日決策後成交價。",
   "previous_close": {
     "session": "2026-11-13",
     "nav_usd": 295163.57610000006,
     "valuation_type": "close",
     "as_of": "2026-11-13T21:00:00.000Z"
   },
-  "valuation_note": "帳戶金額沿用2026-11-18正常盤收盤快照，並非12/4或12/5績效。12/4收盤價格僅列單一來源風險診斷，未更新NAV、持股市值或損益；未入帳股息亦未計入。小C與反彈帳戶全現金數字另經現有帳本核對。",
+  "valuation_note": "帳戶NAV、持股市值與損益仍採2026-11-18正常盤收盤快照，並非12/4、12/5或12/6績效。12/4收盤風險資料沿用12/5已核實來源，保留原取得時間；本次未重新取價、未更新估值。尚未入帳股息不包含在NAV。",
   "realized_pnl_usd": -7364.78595999999,
   "performance": {
     "return": -0.027712779666666368,
@@ -296,12 +296,12 @@
   ],
   "operational_status": {
     "status": "blocked-local-readonly",
-    "run_type": "weekend-readonly-audit",
-    "market_date": "2026-12-05",
+    "run_type": "early-trigger-weekend-readonly-audit",
+    "market_date": "2026-12-06",
     "schedule_phase": "entry",
-    "trigger_received_at": "2026-12-05T14:57:28.521Z",
-    "started_at": "2026-12-05T15:00:39Z",
-    "read_only_checks_completed_at": "2026-12-05T15:05:03Z",
+    "trigger_received_at": "2026-12-06T14:55:17.378Z",
+    "started_at": "2026-12-06T14:55:36Z",
+    "read_only_checks_completed_at": "2026-12-06T14:58:38Z",
     "market_closed": true,
     "market_holiday": null,
     "early_close": false,
@@ -347,9 +347,9 @@
       "pages_verified_at": null
     },
     "previous_attempt": {
-      "version": "2026-11-27-c-blocked-readonly-20261127150506-da-c-r2",
-      "report": "reports/da-c-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
-      "market_date": "2026-11-27"
+      "version": "2026-12-05-closed-audit-20261205150503-da-c-r2",
+      "report": "reports/da-c-2026-12-05-closed-audit-20261205150503-r2.html",
+      "market_date": "2026-12-05"
     },
     "previous_partial_run": {
       "session": "2026-12-04",
@@ -557,25 +557,25 @@
       "reason": "本次盤前恢復才核實的歷史收盤風險提醒，不代表11/18已形成或執行賣單；不以舊收盤價回填停損。"
     }
   ],
-  "previous_report": "reports/da-c-2026-12-05-closed-audit-20261205150503.html",
+  "previous_report": "reports/da-c-2026-12-05-closed-audit-20261205150503-r2.html",
   "trades": [],
   "previous_operational_report": "reports/da-c-2026-11-26-closed-readonly-20261126150943.html",
   "performance_data_as_of": "2026-11-18T21:00:00.000Z",
   "execution_failure": {
     "code": "LOCAL_FILESYSTEM_READ_ONLY",
-    "observed_at": "2026-12-05T15:05:03Z",
+    "observed_at": "2026-12-06T14:58:38Z",
     "local_health_persisted": false,
     "local_ledger_run": false,
-    "description": "本次環境僅允許讀取本機檔案；依既有原子帳本流程，無法保存行情、決策、health或交易。本次週末不成交；前次未完成交易也不回填。"
+    "description": "本次本機檔案系統仍為唯讀，無法保存health、行情輸入、決策或原子帳本；週日休市，不建立或回填成交。"
   },
   "news_diagnostic": {
-    "checked_at": "2026-12-05T15:05:03Z",
+    "checked_at": "2026-12-06T14:58:38Z",
     "status": "not-completed",
-    "morning_archive_read": "2026-12-05",
-    "note": "已讀今日晨間封存作研究輸入；本次未完成獨立新事件審核，不把晨報WATCH當大C買賣決定，也不宣稱沒有新消息。"
+    "morning_archive_read": "2026-12-06",
+    "note": "本次僅核對原始晨間封存及既有風險，未完成獨立正式新事件決策審核；不宣稱沒有新消息，不用WATCH取代大C規則。"
   },
   "missing_phase_audit": {
-    "as_of": "2026-12-05T15:05:03Z",
+    "as_of": "2026-12-06T14:58:38Z",
     "last_completed_regular_evaluation": "2026-11-16",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -598,7 +598,8 @@
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ],
     "holiday_closed_dates": [
       {
@@ -616,7 +617,7 @@
     "note": "只列本次新核對的11/17後缺漏；之前10/29、11/2、11/9、11/11等缺漏保留於既有health及歷史報告。週末不算漏跑交易日。"
   },
   "risk_diagnostic": {
-    "as_of": "2026-12-05T15:05:03Z",
+    "as_of": "2026-12-06T14:58:38Z",
     "market_closed": true,
     "diagnostic_only": true,
     "quote_session": "2026-12-04",
@@ -708,10 +709,12 @@
     ],
     "nav_updated": false,
     "original_raw_files_persisted": false,
-    "note": "已核實來源表格Close欄，單一來源；不能將昨日收盤當今日決策後成交價。沒有建立訂單，也沒有改寫本機持有天數。"
+    "note": "本次未重新查價；沿用12/5核實的12/4未調整正常盤收盤Close，原來源URL及報價/取得時間不變。僅供風險診斷，不更新NAV或成交。",
+    "carried_forward": true,
+    "source_last_checked_at": "2026-12-05T15:02:34Z"
   },
   "calendar_review_diagnostic": {
-    "as_of": "2026-12-05",
+    "as_of": "2026-12-06",
     "ledger_updated": false,
     "review_completed": false,
     "holdings": [
@@ -741,8 +744,8 @@
       }
     ],
     "market_closed": true,
-    "note": "12/4未完成消息與持股交易評估。CDNS第28交易日、NET第20交易日，重新檢視尚未完成。12/4單一來源收盤顯示CDNS低於原10%退出參考、NET高於20%半數停利參考；這是待處理風險，沒有持久化賣單或成交。CEG本次高於原退出線，不代表之前的執行缺漏已補正。",
-    "checked_at": "2026-12-05T15:05:03Z",
+    "note": "CDNS與NET的20交易日檢視仍未完成。12/4收盤診斷：CDNS低於原10%退出參考、NET高於20%半數停利參考；沒有持久化賣單或成交。這些舊收盤資料不能當成今日決策後成交價。 週末持有交易日不增加；本機state未改寫。",
+    "checked_at": "2026-12-06T14:58:38Z",
     "through_session": "2026-12-04"
   },
   "last_open_market_risk_diagnostic": {
@@ -1031,5 +1034,5 @@
     ],
     "note": "原始公共頁面只在本次工具回應中核對，未能保存本機原始行情檔；時間僅有分鐘精度、不補造秒數。單一來源快照不當成交價、不更新NAV、不代表完整風控通過；價格回升不刪除前報告風險歷史。"
   },
-  "previous_report_revision": "2026-12-05-closed-audit-20261205150503-da-c"
+  "previous_report_revision": "2026-12-05-closed-audit-20261205150503-da-c-r2"
 }

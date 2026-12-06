@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "2026-12-05-closed-audit-20261205150503-trader-x-r2",
+  "version": "2026-12-06-entry-closed-audit-20261206145838-trader-x",
   "name": "交易X",
   "strategy_kind": "breakout",
   "strategy_label": "順勢突破",
@@ -8,9 +8,9 @@
   "report_prefix": "trader-x",
   "configuration_revision": "2026-11-13-cross-sector-40-v1",
   "configuration_updated_at": "2026-11-11T23:48:02.122Z",
-  "updated_at": "2026-12-05T15:05:03Z",
+  "updated_at": "2026-12-06T14:58:38Z",
   "activated_at": "2026-11-10T16:26:29.925Z",
-  "status": "12/5休市：五筆時間退出未執行；估值仍11/18",
+  "status": "12/6週日休市：五筆時間退出仍未執行；帳本唯讀",
   "capital_usd": 300000,
   "cash_usd": 234978.048005,
   "nav_usd": 298856.698005,
@@ -224,443 +224,443 @@
   "scan_results": [
     {
       "ticker": "AMD",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "ASML",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "GEV",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "MSFT",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "AMZN",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "CRWD",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "GE",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "LMT",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "JNJ",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "GOOGL",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "CDNS",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "NET",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "NVDA",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "AAPL",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "AVGO",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "META",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "TSLA",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "ORCL",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "QCOM",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "PLD",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "MU",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "LIN",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "JPM",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "BAC",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "GS",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "V",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "MA",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "UNH",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "LLY",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "ABBV",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "XOM",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "CVX",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "COST",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "WMT",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "HD",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "MCD",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "CAT",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "HON",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "NEE",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     },
     {
       "ticker": "DUK",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
+      "action": "NOT_EVALUATED_MARKET_CLOSED",
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "本機唯讀無法先保存決策及行情輸入，本次未完成40檔訊號掃描；不是條件已檢查但未通過。11/26休市，上一完整正常盤為11/25。"
+      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
     }
   ],
   "universe_evaluation": {
@@ -709,21 +709,21 @@
       "NEE",
       "DUK"
     ],
-    "as_of": "2026-11-27T15:05:06Z",
+    "as_of": "2026-12-06T14:58:38Z",
     "coverage": {
       "total": 40,
       "scanned": 0,
       "not_scanned": 40
     },
-    "evaluation_type": "not-evaluated-persistence-blocked",
+    "evaluation_type": "not-evaluated-market-closed-and-readonly",
     "evaluated_at": null,
     "scanned_count": 0,
     "universe_count": 40,
     "signal_session": null,
     "current_scan_completed": false,
     "phase": "entry",
-    "expected_signal_session": "2026-11-25",
-    "market_closed": false
+    "expected_signal_session": "2026-12-04",
+    "market_closed": true
   },
   "performance": {
     "return": -0.003811006649999957,
@@ -803,9 +803,9 @@
     "frozen_at": "2026-11-10T16:26:29.925Z",
     "note": "沿用建立角色前已保存12檔晨間觀察清單，只取股票名單，不沿用WATCH限制，不依後來報酬選股"
   },
-  "latest_report": "reports/trader-x-2026-12-05-closed-audit-20261205150503-r2.html",
-  "review": "本次完成週末日曆、現有帳本與缺漏紀錄的唯讀查核。本機權限為唯讀，未執行寫帳runner，未保存當次health；沒有新增成交或pending。GE已持有16個交易日，AMD、AVGO、COST、JNJ各15日；五筆10日時間退出都未執行。價格回升不能取消時間退出。12/4只完成40檔資料準備，未完成策略掃描；MU成交量核對未通過。JNJ的12/4收盤也低於原停損參考。pending仍0，風險提醒不是已下單。 12/4整批工作只完成小C，其餘角色未完成；網站報告發布不代表帳本執行成功。",
-  "valuation_note": "帳戶金額沿用2026-11-18正常盤收盤快照，並非12/4或12/5績效。12/4收盤價格僅列單一來源風險診斷，未更新NAV、持股市值或損益；未入帳股息亦未計入。小C與反彈帳戶全現金數字另經現有帳本核對。",
+  "latest_report": "reports/trader-x-2026-12-06-entry-closed-audit-20261206145838.html",
+  "review": "本次為23:00工作的週末查核，於台灣22:55提前觸發後開始讀取，依實際時鐘記錄。已核對日曆、帳本、pending與既有缺漏，沒有執行寫帳runner或產生新決策。本機唯讀，health無法更新。GE持有16個交易日，其餘AMD、AVGO、COST、JNJ各15日，五筆10日時間退出皆未執行。價格回升不取消到期退出；JNJ於12/4收盤另低於原停損線。沒有新pending，這是執行缺漏，並非策略決定續抱。",
+  "valuation_note": "帳戶NAV、持股市值與損益仍採2026-11-18正常盤收盤快照，並非12/4、12/5或12/6績效。12/4收盤風險資料沿用12/5已核實來源，保留原取得時間；本次未重新取價、未更新估值。尚未入帳股息不包含在NAV。",
   "limitations": [
     "本次是01:00獨立休市查核，沒有以23:00當成本次完成；今日沒有正常盤成交。",
     "現有本機唯讀限制未解除，本次health、輸入、意圖與原子帳本沒有寫入；正常交易評估完成時間仍為null。",
@@ -820,12 +820,12 @@
   ],
   "operational_status": {
     "status": "blocked-local-readonly",
-    "run_type": "weekend-readonly-audit",
-    "market_date": "2026-12-05",
+    "run_type": "early-trigger-weekend-readonly-audit",
+    "market_date": "2026-12-06",
     "schedule_phase": "entry",
-    "trigger_received_at": "2026-12-05T14:57:28.521Z",
-    "started_at": "2026-12-05T15:00:39Z",
-    "read_only_checks_completed_at": "2026-12-05T15:05:03Z",
+    "trigger_received_at": "2026-12-06T14:55:17.378Z",
+    "started_at": "2026-12-06T14:55:36Z",
+    "read_only_checks_completed_at": "2026-12-06T14:58:38Z",
     "market_closed": true,
     "market_holiday": null,
     "early_close": false,
@@ -871,9 +871,9 @@
       "pages_verified_at": null
     },
     "previous_attempt": {
-      "version": "2026-11-27-c-blocked-readonly-20261127150506-trader-x-r2",
-      "report": "reports/trader-x-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
-      "market_date": "2026-11-27"
+      "version": "2026-12-05-closed-audit-20261205150503-trader-x-r2",
+      "report": "reports/trader-x-2026-12-05-closed-audit-20261205150503-r2.html",
+      "market_date": "2026-12-05"
     },
     "previous_partial_run": {
       "session": "2026-12-04",
@@ -2245,13 +2245,13 @@
   "performance_data_as_of": "2026-11-18T21:00:00.000Z",
   "execution_failure": {
     "code": "LOCAL_FILESYSTEM_READ_ONLY",
-    "observed_at": "2026-12-05T15:05:03Z",
+    "observed_at": "2026-12-06T14:58:38Z",
     "local_health_persisted": false,
     "local_ledger_run": false,
-    "description": "本次環境僅允許讀取本機檔案；依既有原子帳本流程，無法保存行情、決策、health或交易。本次週末不成交；前次未完成交易也不回填。"
+    "description": "本次本機檔案系統仍為唯讀，無法保存health、行情輸入、決策或原子帳本；週日休市，不建立或回填成交。"
   },
   "missing_phase_audit": {
-    "as_of": "2026-12-05T15:05:03Z",
+    "as_of": "2026-12-06T14:58:38Z",
     "last_completed_regular_evaluation": "2026-11-16",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -2289,7 +2289,8 @@
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ],
     "holiday_closed_dates": [
       {
@@ -2307,7 +2308,7 @@
     "note": "只列本次新核對的11/17後缺漏；之前10/29、11/2、11/9、11/11等缺漏保留於既有health及歷史報告。週末不算漏跑交易日。"
   },
   "risk_diagnostic": {
-    "as_of": "2026-12-05T15:05:03Z",
+    "as_of": "2026-12-06T14:58:38Z",
     "market_closed": true,
     "diagnostic_only": true,
     "quote_session": "2026-12-04",
@@ -2420,11 +2421,13 @@
     ],
     "nav_updated": false,
     "original_raw_files_persisted": false,
-    "note": "已核實來源表格Close欄，單一來源；不能將昨日收盤當今日決策後成交價。沒有建立訂單，也沒有改寫本機持有天數。"
+    "note": "本次未重新查價；沿用12/5核實的12/4未調整正常盤收盤Close，原來源URL及報價/取得時間不變。僅供風險診斷，不更新NAV或成交。",
+    "carried_forward": true,
+    "source_last_checked_at": "2026-12-05T15:02:34Z"
   },
   "calendar_review_diagnostic": {
-    "as_of": "2026-12-05",
-    "checked_at": "2026-12-05T15:05:03Z",
+    "as_of": "2026-12-06",
+    "checked_at": "2026-12-06T14:58:38Z",
     "phase": "entry",
     "market_closed": true,
     "ledger_updated": false,
@@ -2480,31 +2483,41 @@
         "time_exit_overdue": true
       }
     ],
-    "note": "GE已持有16個交易日，AMD、AVGO、COST、JNJ各15日；五筆10日時間退出都未執行。價格回升不能取消時間退出。12/4只完成40檔資料準備，未完成策略掃描；MU成交量核對未通過。JNJ的12/4收盤也低於原停損參考。pending仍0，風險提醒不是已下單。",
+    "note": "GE持有16個交易日，其餘AMD、AVGO、COST、JNJ各15日，五筆10日時間退出皆未執行。價格回升不取消到期退出；JNJ於12/4收盤另低於原停損線。沒有新pending，這是執行缺漏，並非策略決定續抱。 週末持有交易日不增加；本機state未改寫。",
     "through_session": "2026-12-04",
     "review_completed": false
   },
   "entry_phase_status": {
     "status": "closed-local-readonly",
-    "checked_at": "2026-12-05T15:05:03Z",
-    "market_date": "2026-12-05",
+    "checked_at": "2026-12-06T14:58:38Z",
+    "started_at": "2026-12-06T14:55:36Z",
+    "market_date": "2026-12-06",
+    "phase": "entry",
     "ledger_persisted": false,
     "trade_count": 0
   },
   "review_phase_status": {
+    "phase": "review",
+    "status": "started-readonly-not-completed",
+    "scheduled_taipei": "2026-12-06T01:00:00+08:00",
+    "trigger_received_at": "2026-12-05T17:02:00.155Z",
+    "review_started_at": "2026-12-05T17:02:11Z",
+    "market_date": "2026-12-05",
+    "market_closed": true,
+    "completed": false,
+    "evaluation_completed_at": null,
+    "local_health_recorded": false,
+    "ledger_persisted": false,
+    "new_execution_count": 0,
+    "pending_created": false,
+    "recorded_at": "2026-12-06T14:58:38Z",
+    "report": "reports/trader-x-2026-12-06-review-incomplete-recorded-20261206145838.html",
+    "note": "01:00觸發後只完成讀取；尚未完成評估/報告/發布時，時鐘已到12/6晚間。本紀錄由當前c工作補記，不宣稱01:00準時完成。"
+  },
+  "previous_review_phase_status": {
     "status": "not-run-by-this-entry-job",
     "completed": false,
     "note": "本次23:00工作不冒充隔日01:00已執行"
-  },
-  "previous_review_phase_status": {
-    "market_date": "2026-11-27",
-    "schedule_phase": "review",
-    "due_at": "2026-11-27T17:00:00Z",
-    "taipei_due_at": "2026-11-28T01:00:00+08:00",
-    "status": "not-yet-due",
-    "scheduled_review_completed": false,
-    "evaluation_completed_at": null,
-    "note": "01:00與本晚23:00屬同一美股交易日，仍在今日提早收盤前；本次不代替第二次買賣評估。"
   },
   "corporate_action_diagnostic": {
     "as_of": "2026-11-24",
@@ -2694,7 +2707,7 @@
     "prior_entry_report": "reports/trader-x-2026-11-25-c-blocked-readonly-20261125150322.html",
     "note": "來源快照早於本次查核，只有分鐘精度且未交叉核實，無持久意圖，不當首次合格決策後成交價。"
   },
-  "previous_report": "reports/trader-x-2026-12-05-closed-audit-20261205150503.html",
+  "previous_report": "reports/trader-x-2026-12-05-closed-audit-20261205150503-r2.html",
   "previous_risk_diagnostic": {
     "risk_diagnostic_only": true,
     "checked_at": "2026-11-27T15:05:06Z",
@@ -2873,5 +2886,12 @@
     ],
     "note": "原始公共頁面只在本次工具回應中核對，未能保存本機原始行情檔；時間僅有分鐘精度、不補造秒數。單一來源快照不當成交價、不更新NAV、不代表完整風控通過；價格回升不刪除前報告風險歷史。"
   },
-  "previous_report_revision": "2026-12-05-closed-audit-20261205150503-trader-x"
+  "previous_report_revision": "2026-12-05-closed-audit-20261205150503-trader-x-r2",
+  "previous_entry_phase_status": {
+    "status": "closed-local-readonly",
+    "checked_at": "2026-12-05T15:05:03Z",
+    "market_date": "2026-12-05",
+    "ledger_persisted": false,
+    "trade_count": 0
+  }
 }

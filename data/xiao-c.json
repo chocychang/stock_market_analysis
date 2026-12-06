@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-05T15:05:03Z",
-  "status": "12/5休市：12/4恢復評估0成交；今晚帳本唯讀",
+  "updated_at": "2026-12-06T14:58:38Z",
+  "status": "12/6週日休市：沒有新增交易；帳本唯讀",
   "capital_usd": 300000,
   "cash_usd": 300000,
   "nav_usd": 300000,
   "pnl_usd": 0,
   "positions": [],
   "trades": [],
-  "review": "本次完成週末日曆、現有帳本與缺漏紀錄的唯讀查核。本機權限為唯讀，未執行寫帳runner，未保存當次health；沒有新增成交或pending。12/5週末摘要於台灣08:13:49封存，12檔全為WATCH、execution_allowed=false，不產生週末或跨日至12/7的買單。12/4本機恢復評估已留下12檔WATCH、0成交紀錄；該日摘要是晚補產，不能稱為08:00準時訊號。 12/4整批工作只完成小C，其餘角色未完成；網站報告發布不代表帳本執行成功。",
-  "latest_report": "reports/xiao-c-2026-12-05-closed-audit-20261205150503-r2.html",
+  "review": "本次為23:00工作的週末查核，於台灣22:55提前觸發後開始讀取，依實際時鐘記錄。已核對日曆、帳本、pending與既有缺漏，沒有執行寫帳runner或產生新決策。本機唯讀，health無法更新。12/6原始晨間封存為12檔WATCH，execution_allowed=false；週末沒有可執行開盤單，不能直接帶到12/7。12/4恢復評估有12檔WATCH、0成交紀錄，但不是08:00準時原晨報交易。",
+  "latest_report": "reports/xiao-c-2026-12-06-entry-closed-audit-20261206145838.html",
   "methodology": "xiao-c-methodology.html",
   "run_at": "2026-11-27T15:05:06Z",
   "market_session": "2026-11-27",
   "signal_archive_valid": true,
   "valuation_type": "close",
-  "version": "2026-12-05-closed-audit-20261205150503-xiao-c-r2",
+  "version": "2026-12-06-entry-closed-audit-20261206145838-xiao-c",
   "source_report_type": "daily_weekend",
   "source_execution_allowed": false,
-  "source_commit": "c5caf911f871689aed0c01cfbf9c053e8857635e",
+  "source_commit": "f5ed0caa4671bb10b2bf79fc0471c4cea6dc86f8",
   "signal_archive_integrity_valid": true,
   "operational_status": {
     "status": "blocked-local-readonly",
-    "run_type": "weekend-readonly-audit",
-    "market_date": "2026-12-05",
+    "run_type": "early-trigger-weekend-readonly-audit",
+    "market_date": "2026-12-06",
     "schedule_phase": "entry",
-    "trigger_received_at": "2026-12-05T14:57:28.521Z",
-    "started_at": "2026-12-05T15:00:39Z",
-    "read_only_checks_completed_at": "2026-12-05T15:05:03Z",
+    "trigger_received_at": "2026-12-06T14:55:17.378Z",
+    "started_at": "2026-12-06T14:55:36Z",
+    "read_only_checks_completed_at": "2026-12-06T14:58:38Z",
     "market_closed": true,
     "market_holiday": null,
     "early_close": false,
@@ -72,9 +72,9 @@
       "pages_verified_at": null
     },
     "previous_attempt": {
-      "version": "2026-11-27-c-blocked-readonly-20261127150506-xiao-c-r2",
-      "report": "reports/xiao-c-2026-11-27-c-blocked-readonly-20261127150506-r2.html",
-      "market_date": "2026-11-27"
+      "version": "2026-12-05-closed-audit-20261205150503-xiao-c-r2",
+      "report": "reports/xiao-c-2026-12-05-closed-audit-20261205150503-r2.html",
+      "market_date": "2026-12-05"
     },
     "previous_partial_run": {
       "session": "2026-12-04",
@@ -111,7 +111,7 @@
   "valuation_session": "2026-11-18",
   "valuation_ended_at": "2026-11-18T21:00:00.000Z",
   "valuation_retrieved_at": "2026-11-19T13:47:19.941Z",
-  "valuation_note": "帳戶金額沿用2026-11-18正常盤收盤快照，並非12/4或12/5績效。12/4收盤價格僅列單一來源風險診斷，未更新NAV、持股市值或損益；未入帳股息亦未計入。小C與反彈帳戶全現金數字另經現有帳本核對。",
+  "valuation_note": "帳戶NAV、持股市值與損益仍採2026-11-18正常盤收盤快照，並非12/4、12/5或12/6績效。12/4收盤風險資料沿用12/5已核實來源，保留原取得時間；本次未重新取價、未更新估值。尚未入帳股息不包含在NAV。",
   "previous_trading_report": "reports/xiao-c-2026-11-16-entry-20261116152209349-r2.html",
   "previous_trading_evaluated_at": "2026-11-16T15:22:09.349Z",
   "performance": {
@@ -134,33 +134,35 @@
     "下一交易日11/27正常盤14:30–18:00Z，提早13:00ET收盤；下一個01:00查核尚未執行，不以本次替代。",
     "本機任務需要主機及app可執行與實際觸發；本次未更動排程或首頁。"
   ],
-  "source_published_at": "2026-12-05T00:13:49.153729+00:00",
+  "source_published_at": "2026-12-06T08:12:25.000+08:00",
   "source_pre_open_archive": false,
-  "previous_report": "reports/xiao-c-2026-12-05-closed-audit-20261205150503.html",
+  "previous_report": "reports/xiao-c-2026-12-05-closed-audit-20261205150503-r2.html",
   "previous_operational_report": "reports/xiao-c-2026-11-26-closed-readonly-20261126150943.html",
-  "source_signal_session": "2026-12-05",
+  "source_signal_session": "2026-12-06",
   "source_signal_expired": false,
   "performance_data_as_of": "2026-11-18T21:00:00.000Z",
   "execution_failure": {
     "code": "LOCAL_FILESYSTEM_READ_ONLY",
-    "observed_at": "2026-12-05T15:05:03Z",
+    "observed_at": "2026-12-06T14:58:38Z",
     "local_health_persisted": false,
     "local_ledger_run": false,
-    "description": "本次環境僅允許讀取本機檔案；依既有原子帳本流程，無法保存行情、決策、health或交易。本次週末不成交；前次未完成交易也不回填。"
+    "description": "本次本機檔案系統仍為唯讀，無法保存health、行情輸入、決策或原子帳本；週日休市，不建立或回填成交。"
   },
   "morning_signal_diagnostic": {
-    "checked_at": "2026-12-05T15:05:03Z",
-    "session": "2026-12-05",
-    "frozen_at": "2026-12-05T00:13:49.153729+00:00",
+    "checked_at": "2026-12-06T14:58:38Z",
+    "session": "2026-12-06",
+    "frozen_at": "2026-12-06T00:12:27.539505+00:00",
     "signal_count": 12,
     "watch_count": 12,
     "conditions_verified_count": 0,
     "execution_allowed": false,
     "market_closed": true,
-    "carry_forward_allowed": false
+    "carry_forward_allowed": false,
+    "source_archive": "archives/2026-12-06-morning.html",
+    "note": "採原始封存；網站後續v2修訂不回寫訊號。"
   },
   "missing_phase_audit": {
-    "as_of": "2026-12-05T15:05:03Z",
+    "as_of": "2026-12-06T14:58:38Z",
     "last_completed_regular_evaluation": "2026-12-04-recovery-only",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -182,7 +184,8 @@
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ],
     "holiday_closed_dates": [
       {
@@ -202,17 +205,19 @@
     "note": "只列本次新核對的11/17後缺漏；之前10/29、11/2、11/9、11/11等缺漏保留於既有health及歷史報告。週末不算漏跑交易日。"
   },
   "risk_diagnostic": {
-    "as_of": "2026-12-05T15:05:03Z",
+    "as_of": "2026-12-06T14:58:38Z",
     "market_closed": true,
     "diagnostic_only": true,
     "quote_session": "2026-12-04",
     "quotes": [],
     "nav_updated": false,
     "original_raw_files_persisted": false,
-    "note": "已核實來源表格Close欄，單一來源；不能將昨日收盤當今日決策後成交價。沒有建立訂單，也沒有改寫本機持有天數。"
+    "note": "本次未重新查價；沿用12/5核實的12/4未調整正常盤收盤Close，原來源URL及報價/取得時間不變。僅供風險診斷，不更新NAV或成交。",
+    "carried_forward": true,
+    "source_last_checked_at": "2026-12-05T15:02:34Z"
   },
   "name": "小C",
-  "previous_report_revision": "2026-12-05-closed-audit-20261205150503-xiao-c",
+  "previous_report_revision": "2026-12-05-closed-audit-20261205150503-xiao-c-r2",
   "last_open_market_risk_diagnostic": {
     "risk_diagnostic_only": true,
     "checked_at": "2026-11-25T15:03:22Z",
