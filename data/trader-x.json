@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "2026-12-06-entry-closed-audit-20261206145838-trader-x",
+  "version": "2026-12-07-review-closed-20261206170025-trader-x",
   "name": "交易X",
   "strategy_kind": "breakout",
   "strategy_label": "順勢突破",
@@ -8,9 +8,9 @@
   "report_prefix": "trader-x",
   "configuration_revision": "2026-11-13-cross-sector-40-v1",
   "configuration_updated_at": "2026-11-11T23:48:02.122Z",
-  "updated_at": "2026-12-06T14:58:38Z",
+  "updated_at": "2026-12-06T17:00:25Z",
   "activated_at": "2026-11-10T16:26:29.925Z",
-  "status": "12/6週日休市：五筆時間退出仍未執行；帳本唯讀",
+  "status": "12/7 01:00查核：美東12/6休市；五筆逾期退出仍待處理，帳本唯讀",
   "capital_usd": 300000,
   "cash_usd": 234978.048005,
   "nav_usd": 298856.698005,
@@ -231,7 +231,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "ASML",
@@ -242,7 +242,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "GEV",
@@ -253,7 +253,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "MSFT",
@@ -264,7 +264,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "AMZN",
@@ -275,7 +275,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "CRWD",
@@ -286,7 +286,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "GE",
@@ -297,7 +297,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "LMT",
@@ -308,7 +308,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "JNJ",
@@ -319,7 +319,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "GOOGL",
@@ -330,7 +330,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "CDNS",
@@ -341,7 +341,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "NET",
@@ -352,7 +352,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "NVDA",
@@ -363,7 +363,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "AAPL",
@@ -374,7 +374,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "AVGO",
@@ -385,7 +385,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "META",
@@ -396,7 +396,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "TSLA",
@@ -407,7 +407,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "ORCL",
@@ -418,7 +418,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "QCOM",
@@ -429,7 +429,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "PLD",
@@ -440,7 +440,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "MU",
@@ -451,7 +451,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "LIN",
@@ -462,7 +462,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "JPM",
@@ -473,7 +473,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "BAC",
@@ -484,7 +484,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "GS",
@@ -495,7 +495,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "V",
@@ -506,7 +506,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "MA",
@@ -517,7 +517,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "UNH",
@@ -528,7 +528,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "LLY",
@@ -539,7 +539,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "ABBV",
@@ -550,7 +550,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "XOM",
@@ -561,7 +561,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "CVX",
@@ -572,7 +572,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "COST",
@@ -583,7 +583,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "WMT",
@@ -594,7 +594,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "HD",
@@ -605,7 +605,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "MCD",
@@ -616,7 +616,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "CAT",
@@ -627,7 +627,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "HON",
@@ -638,7 +638,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "NEE",
@@ -649,7 +649,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     },
     {
       "ticker": "DUK",
@@ -660,7 +660,7 @@
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/6週日休市且本機唯讀，當次未執行訊號計算；不是條件已檢查但未通過。最近完整正常盤為12/4。"
+      "not_bought_reason": "01:00所屬美東12/6為週日休市，本機唯讀；當次未執行規則計算。最近完整正常盤12/4，未評估不代表條件未通過。"
     }
   ],
   "universe_evaluation": {
@@ -709,7 +709,7 @@
       "NEE",
       "DUK"
     ],
-    "as_of": "2026-12-06T14:58:38Z",
+    "as_of": "2026-12-06T17:00:25Z",
     "coverage": {
       "total": 40,
       "scanned": 0,
@@ -721,7 +721,7 @@
     "universe_count": 40,
     "signal_session": null,
     "current_scan_completed": false,
-    "phase": "entry",
+    "phase": "review",
     "expected_signal_session": "2026-12-04",
     "market_closed": true
   },
@@ -803,9 +803,9 @@
     "frozen_at": "2026-11-10T16:26:29.925Z",
     "note": "沿用建立角色前已保存12檔晨間觀察清單，只取股票名單，不沿用WATCH限制，不依後來報酬選股"
   },
-  "latest_report": "reports/trader-x-2026-12-06-entry-closed-audit-20261206145838.html",
-  "review": "本次為23:00工作的週末查核，於台灣22:55提前觸發後開始讀取，依實際時鐘記錄。已核對日曆、帳本、pending與既有缺漏，沒有執行寫帳runner或產生新決策。本機唯讀，health無法更新。GE持有16個交易日，其餘AMD、AVGO、COST、JNJ各15日，五筆10日時間退出皆未執行。價格回升不取消到期退出；JNJ於12/4收盤另低於原停損線。沒有新pending，這是執行缺漏，並非策略決定續抱。",
-  "valuation_note": "帳戶NAV、持股市值與損益仍採2026-11-18正常盤收盤快照，並非12/4、12/5或12/6績效。12/4收盤風險資料沿用12/5已核實來源，保留原取得時間；本次未重新取價、未更新估值。尚未入帳股息不包含在NAV。",
+  "latest_report": "reports/trader-x-2026-12-07-review-closed-20261206170025.html",
+  "review": "本次為01:00獨立review週末查核，實際於台灣00:58開始讀取，沒有借用前晚23:00當作本次完成。已核對SKILL、config、state、pending、交易日曆與前晚報告；市場休市，未執行買賣runner、未建立新決策或pending。本機唯讀使health與原子帳本無法寫入。GE已持有16交易日，AMD、AVGO、COST、JNJ各15日；五筆10日時間退出仍未執行，屬執行缺漏，不能解讀為策略續抱。",
+  "valuation_note": "帳戶NAV與損益仍採2026-11-18正常盤收盤快照，不是12/7的新績效。本次未更新行情或估值；12/4收盤風險診斷沿用12/5取得資料，保留原始報價與取得時間，未入帳股息仍未包含在NAV。",
   "limitations": [
     "本次是01:00獨立休市查核，沒有以23:00當成本次完成；今日沒有正常盤成交。",
     "現有本機唯讀限制未解除，本次health、輸入、意圖與原子帳本沒有寫入；正常交易評估完成時間仍為null。",
@@ -820,12 +820,12 @@
   ],
   "operational_status": {
     "status": "blocked-local-readonly",
-    "run_type": "early-trigger-weekend-readonly-audit",
+    "run_type": "early-trigger-weekend-review-readonly-audit",
     "market_date": "2026-12-06",
-    "schedule_phase": "entry",
-    "trigger_received_at": "2026-12-06T14:55:17.378Z",
-    "started_at": "2026-12-06T14:55:36Z",
-    "read_only_checks_completed_at": "2026-12-06T14:58:38Z",
+    "schedule_phase": "review",
+    "trigger_received_at": "2026-12-06T16:57:49.250Z",
+    "started_at": "2026-12-06T16:58:03Z",
+    "read_only_checks_completed_at": "2026-12-06T17:00:25Z",
     "market_closed": true,
     "market_holiday": null,
     "early_close": false,
@@ -871,9 +871,10 @@
       "pages_verified_at": null
     },
     "previous_attempt": {
-      "version": "2026-12-05-closed-audit-20261205150503-trader-x-r2",
-      "report": "reports/trader-x-2026-12-05-closed-audit-20261205150503-r2.html",
-      "market_date": "2026-12-05"
+      "market_date": "2026-12-06",
+      "phase": "entry",
+      "version": "2026-12-06-entry-closed-audit-20261206145838-trader-x",
+      "report": "reports/trader-x-2026-12-06-entry-closed-audit-20261206145838.html"
     },
     "previous_partial_run": {
       "session": "2026-12-04",
@@ -901,7 +902,26 @@
       "pages_verified": false,
       "history_preparation_is_evaluation": false
     },
-    "local_state_sha256": "6858f317f8e67d227304835c2879fce11de25a67c980aab1debdad289cb055ad"
+    "local_state_sha256": "6858f317f8e67d227304835c2879fce11de25a67c980aab1debdad289cb055ad",
+    "review_started_at": "2026-12-06T16:58:03Z",
+    "previous_review_attempt": {
+      "phase": "review",
+      "status": "started-readonly-not-completed",
+      "scheduled_taipei": "2026-12-06T01:00:00+08:00",
+      "trigger_received_at": "2026-12-05T17:02:00.155Z",
+      "review_started_at": "2026-12-05T17:02:11Z",
+      "market_date": "2026-12-05",
+      "market_closed": true,
+      "completed": false,
+      "evaluation_completed_at": null,
+      "local_health_recorded": false,
+      "ledger_persisted": false,
+      "new_execution_count": 0,
+      "pending_created": false,
+      "recorded_at": "2026-12-06T14:58:38Z",
+      "report": "reports/trader-x-2026-12-06-review-incomplete-recorded-20261206145838.html",
+      "note": "01:00觸發後只完成讀取；尚未完成評估/報告/發布時，時鐘已到12/6晚間。本紀錄由當前c工作補記，不宣稱01:00準時完成。"
+    }
   },
   "planned_risk_usd": 4441.78366628,
   "strategy_comparison": {
@@ -2245,13 +2265,13 @@
   "performance_data_as_of": "2026-11-18T21:00:00.000Z",
   "execution_failure": {
     "code": "LOCAL_FILESYSTEM_READ_ONLY",
-    "observed_at": "2026-12-06T14:58:38Z",
+    "observed_at": "2026-12-06T17:00:25Z",
     "local_health_persisted": false,
     "local_ledger_run": false,
-    "description": "本次本機檔案系統仍為唯讀，無法保存health、行情輸入、決策或原子帳本；週日休市，不建立或回填成交。"
+    "description": "01:00工作已完成週末唯讀查核；本機仍無寫入權限，無法保存health、行情輸入、意圖與原子帳本。沒有新增交易或pending，不回填過去成交。"
   },
   "missing_phase_audit": {
-    "as_of": "2026-12-06T14:58:38Z",
+    "as_of": "2026-12-06T17:00:25Z",
     "last_completed_regular_evaluation": "2026-11-16",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -2305,10 +2325,11 @@
     "current_entry_status": "closed-local-readonly",
     "current_day_classification": "weekend-closed",
     "partial_entry_dates": [],
-    "note": "只列本次新核對的11/17後缺漏；之前10/29、11/2、11/9、11/11等缺漏保留於既有health及歷史報告。週末不算漏跑交易日。"
+    "note": "只列本次新核對的11/17後缺漏；之前10/29、11/2、11/9、11/11等缺漏保留於既有health及歷史報告。週末不算漏跑交易日。",
+    "current_review_status": "closed-readonly-check-completed-ledger-blocked"
   },
   "risk_diagnostic": {
-    "as_of": "2026-12-06T14:58:38Z",
+    "as_of": "2026-12-06T17:00:25Z",
     "market_closed": true,
     "diagnostic_only": true,
     "quote_session": "2026-12-04",
@@ -2421,14 +2442,14 @@
     ],
     "nav_updated": false,
     "original_raw_files_persisted": false,
-    "note": "本次未重新查價；沿用12/5核實的12/4未調整正常盤收盤Close，原來源URL及報價/取得時間不變。僅供風險診斷，不更新NAV或成交。",
+    "note": "本次未重新取價。保留12/5核對的12/4正常盤收盤風險診斷、原來源與時間戳；不能作本次決策後成交價，未更新NAV。",
     "carried_forward": true,
     "source_last_checked_at": "2026-12-05T15:02:34Z"
   },
   "calendar_review_diagnostic": {
     "as_of": "2026-12-06",
-    "checked_at": "2026-12-06T14:58:38Z",
-    "phase": "entry",
+    "checked_at": "2026-12-06T17:00:25Z",
+    "phase": "review",
     "market_closed": true,
     "ledger_updated": false,
     "holdings": [
@@ -2483,7 +2504,7 @@
         "time_exit_overdue": true
       }
     ],
-    "note": "GE持有16個交易日，其餘AMD、AVGO、COST、JNJ各15日，五筆10日時間退出皆未執行。價格回升不取消到期退出；JNJ於12/4收盤另低於原停損線。沒有新pending，這是執行缺漏，並非策略決定續抱。 週末持有交易日不增加；本機state未改寫。",
+    "note": "截至最近完整正常盤12/4；前晚23:00與本次01:00均屬美東12/6週日，不增加持有交易日。依日曆推算天數與state舊欄位分開，未改帳本。",
     "through_session": "2026-12-04",
     "review_completed": false
   },
@@ -2497,6 +2518,27 @@
     "trade_count": 0
   },
   "review_phase_status": {
+    "phase": "review",
+    "status": "closed-readonly-check-completed-ledger-blocked",
+    "scheduled_taipei": "2026-12-07T01:00:00+08:00",
+    "trigger_received_at": "2026-12-06T16:57:49.250Z",
+    "review_started_at": "2026-12-06T16:58:03Z",
+    "market_date": "2026-12-06",
+    "market_closed": true,
+    "read_only_check_completed": true,
+    "read_only_checks_completed_at": "2026-12-06T17:00:25Z",
+    "completed": false,
+    "evaluation_completed_at": null,
+    "published_at": null,
+    "pages_verified_at": null,
+    "local_health_recorded": false,
+    "ledger_persisted": false,
+    "new_execution_count": 0,
+    "pending_created": false,
+    "report": "reports/trader-x-2026-12-07-review-closed-20261206170025.html",
+    "note": "週末唯讀查核完成；帳本runner與本機health仍受限，不能標正式買賣評估或整個排程已完成。前晚entry紀錄完整保留。"
+  },
+  "previous_review_phase_status": {
     "phase": "review",
     "status": "started-readonly-not-completed",
     "scheduled_taipei": "2026-12-06T01:00:00+08:00",
@@ -2513,11 +2555,6 @@
     "recorded_at": "2026-12-06T14:58:38Z",
     "report": "reports/trader-x-2026-12-06-review-incomplete-recorded-20261206145838.html",
     "note": "01:00觸發後只完成讀取；尚未完成評估/報告/發布時，時鐘已到12/6晚間。本紀錄由當前c工作補記，不宣稱01:00準時完成。"
-  },
-  "previous_review_phase_status": {
-    "status": "not-run-by-this-entry-job",
-    "completed": false,
-    "note": "本次23:00工作不冒充隔日01:00已執行"
   },
   "corporate_action_diagnostic": {
     "as_of": "2026-11-24",
@@ -2707,7 +2744,7 @@
     "prior_entry_report": "reports/trader-x-2026-11-25-c-blocked-readonly-20261125150322.html",
     "note": "來源快照早於本次查核，只有分鐘精度且未交叉核實，無持久意圖，不當首次合格決策後成交價。"
   },
-  "previous_report": "reports/trader-x-2026-12-05-closed-audit-20261205150503-r2.html",
+  "previous_report": "reports/trader-x-2026-12-06-entry-closed-audit-20261206145838.html",
   "previous_risk_diagnostic": {
     "risk_diagnostic_only": true,
     "checked_at": "2026-11-27T15:05:06Z",
@@ -2886,7 +2923,7 @@
     ],
     "note": "原始公共頁面只在本次工具回應中核對，未能保存本機原始行情檔；時間僅有分鐘精度、不補造秒數。單一來源快照不當成交價、不更新NAV、不代表完整風控通過；價格回升不刪除前報告風險歷史。"
   },
-  "previous_report_revision": "2026-12-05-closed-audit-20261205150503-trader-x-r2",
+  "previous_report_revision": "2026-12-06-entry-closed-audit-20261206145838-trader-x",
   "previous_entry_phase_status": {
     "status": "closed-local-readonly",
     "checked_at": "2026-12-05T15:05:03Z",
