@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "2026-12-07-entry-readonly-20261207150207-trader-x-rebound",
+  "version": "2026-12-08-entry-readonly-20261208150813-trader-x-rebound",
   "name": "交易X跌深反彈",
   "strategy_kind": "rebound",
   "strategy_label": "跌深反彈實驗",
@@ -8,9 +8,9 @@
   "report_prefix": "trader-x-rebound",
   "configuration_revision": "2026-11-13-cross-sector-40-v1",
   "configuration_updated_at": "2026-11-13T15:52:05.661Z",
-  "updated_at": "2026-12-07T15:02:07Z",
+  "updated_at": "2026-12-08T15:08:13Z",
   "activated_at": "2026-11-13T15:52:05.661Z",
-  "status": "12/7開盤後查核：獨立全現金，40檔掃描未完成；帳本唯讀",
+  "status": "12/8查核：獨立全現金；40檔掃描未完成，帳本唯讀",
   "capital_usd": 300000,
   "cash_usd": 300000,
   "nav_usd": 300000,
@@ -27,11 +27,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "ASML",
@@ -39,11 +39,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "GEV",
@@ -51,11 +51,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "MSFT",
@@ -63,11 +63,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "AMZN",
@@ -75,11 +75,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "CRWD",
@@ -87,11 +87,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "GE",
@@ -99,11 +99,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "LMT",
@@ -111,11 +111,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "JNJ",
@@ -123,11 +123,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "GOOGL",
@@ -135,11 +135,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "CDNS",
@@ -147,11 +147,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "NET",
@@ -159,11 +159,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "NVDA",
@@ -171,11 +171,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "AAPL",
@@ -183,11 +183,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "AVGO",
@@ -195,11 +195,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "META",
@@ -207,11 +207,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "TSLA",
@@ -219,11 +219,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "ORCL",
@@ -231,11 +231,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "QCOM",
@@ -243,11 +243,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "PLD",
@@ -255,11 +255,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "MU",
@@ -267,11 +267,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "LIN",
@@ -279,11 +279,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "JPM",
@@ -291,11 +291,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "BAC",
@@ -303,11 +303,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "GS",
@@ -315,11 +315,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "V",
@@ -327,11 +327,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "MA",
@@ -339,11 +339,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "UNH",
@@ -351,11 +351,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "LLY",
@@ -363,11 +363,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "ABBV",
@@ -375,11 +375,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "XOM",
@@ -387,11 +387,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "CVX",
@@ -399,11 +399,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "COST",
@@ -411,11 +411,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "WMT",
@@ -423,11 +423,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "HD",
@@ -435,11 +435,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "MCD",
@@ -447,11 +447,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "CAT",
@@ -459,11 +459,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "HON",
@@ -471,11 +471,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "NEE",
@@ -483,11 +483,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     },
     {
       "ticker": "DUK",
@@ -495,11 +495,11 @@
       "scanned": false,
       "signal_matched": null,
       "signal_session": null,
-      "expected_signal_session": "2026-12-04",
+      "expected_signal_session": "2026-12-07",
       "decision_at": null,
       "source_url": null,
       "rule_checks": null,
-      "not_bought_reason": "12/7本次完整21日日K與公司行動核對、runner評估未完成；本機唯讀未保存輸入或決策。不得解讀為策略無買訊。"
+      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
     }
   ],
   "universe_evaluation": {
@@ -548,7 +548,7 @@
       "NEE",
       "DUK"
     ],
-    "as_of": "2026-12-07T15:02:07Z",
+    "as_of": "2026-12-08T15:08:13Z",
     "coverage": {
       "total": 40,
       "scanned": 0,
@@ -561,7 +561,7 @@
     "signal_session": null,
     "current_scan_completed": false,
     "phase": "entry",
-    "expected_signal_session": "2026-12-04",
+    "expected_signal_session": "2026-12-07",
     "market_closed": false
   },
   "performance": {
@@ -642,27 +642,27 @@
     "frozen_at": "2026-11-10T16:26:29.925Z",
     "note": "沿用建立角色前已保存12檔晨間觀察清單，只取股票名單，不沿用WATCH限制，不依後來報酬選股"
   },
-  "latest_report": "reports/trader-x-rebound-2026-12-07-entry-readonly-20261207150207.html",
-  "review": "反彈帳戶維持獨立300000美元現金、無持股與pending；未繼承突破帳戶的持股、股息或退出事件。今日40檔跌深反彈條件及成交量雙來源核對尚未完成，signal_matched維持null，不能宣稱沒有買訊。",
-  "valuation_note": "帳本估值截至2026-11-18正常盤收盤（21:00Z），不是12/7目前資產淨值。12/7盤中快照另列為唯讀風險診斷；本次未更新NAV、損益、現金或持股，未納入尚未入帳股息。",
+  "latest_report": "reports/trader-x-rebound-2026-12-08-entry-readonly-20261208150813.html",
+  "review": "維持獨立300000美元現金、無持股與pending。今日40檔完整日K、反彈條件與成交量雙來源核對尚未完成；signal_matched為null，不等於沒有買訊，也不繼承突破帳戶退出或股息。",
+  "valuation_note": "帳本估值截至2026-11-18正常盤收盤（21:00Z），不是12/8目前資產淨值。今日盤中快照只作風險診斷；未更新NAV、損益、現金或股份，未納入尚未入帳股息。",
   "limitations": [
-    "12/7美東正常盤09:30–16:00（14:30–21:00Z）；本次只完成唯讀查核，新增模擬成交0。",
-    "本機檔案系統唯讀，未寫入health、行情原始檔、輸入、決策、pending或原子帳本。公開報告更新不能代表交易流程完成。",
-    "帳戶NAV、持股估值、已實現及未實現損益仍採11/18既有快照；12/7盤中價格只作獨立風險診斷，不是收盤績效或成交價。",
-    "保留原有缺漏交易日；11/26休市與週末不計漏跑，11/27提早收盤仍是一個交易日。沒有回填漏跑成交。",
-    "歷史回測、SPY對照、Sharpe及完整收盤MDD尚未完成；執行中斷後的持股結果不能直接歸因於原策略成敗。",
-    "本機排程須主機與app可執行並實際觸發。本次未修改排程；12/8台灣01:00工作尚未執行。",
-    "已生效選股池為40檔，含NVDA；突破與跌深反彈各自資金、訊號與防重規則。今日掃描未完成，不等於40檔皆無訊號。",
-    "本反彈帳戶沒有持股，沒有突破帳戶的時間退出或股息權益；資金未混用。"
+    "12/8為正常交易日，本次完成有限唯讀查核，新增模擬成交0；未把網站更新當作交易完成。",
+    "本機檔案系統唯讀，未寫入health、行情原始檔、input、決策、pending或原子帳本。既有部位與現金未改。",
+    "NAV及損益沿用11/18帳本快照。12/8盤中價格分別標時間與來源，不是收盤績效；未入帳股息沒有加進NAV。",
+    "既有缺漏保留，12/7 entry及交易X review未找到正式完成紀錄。週末及11/26休市排除，11/27短盤仍計交易日。",
+    "歷史回測、SPY對照、Sharpe及完整收盤MDD尚未完成；執行中斷後的持股結果不能直接判定原策略有效或失效。",
+    "本機排程需要主機與app可執行並實際觸發。本次未改排程、首頁或Netlify；12/9台灣01:00尚未執行。",
+    "實際配置為已生效40檔觀察池，含NVDA；今日0/40完成正式掃描，signal_matched=null。兩X各自獨立資金，不混帳。",
+    "反彈帳戶全現金，沒有突破帳戶的股息、時間退出或持股風險；完整訊號尚未評估。"
   ],
   "operational_status": {
     "status": "blocked-local-readonly",
     "run_type": "regular-session-entry-readonly-diagnostic",
-    "market_date": "2026-12-07",
+    "market_date": "2026-12-08",
     "schedule_phase": "entry",
-    "trigger_received_at": "2026-12-07T14:56:06.084Z",
-    "started_at": "2026-12-07T14:56:20Z",
-    "read_only_checks_completed_at": "2026-12-07T15:02:07Z",
+    "trigger_received_at": "2026-12-08T15:02:55.027Z",
+    "started_at": "2026-12-08T15:03:19Z",
+    "read_only_checks_completed_at": "2026-12-08T15:08:13Z",
     "market_closed": false,
     "market_holiday": null,
     "early_close": false,
@@ -680,10 +680,10 @@
     "current_trade_intents_created": false,
     "pending_created": false,
     "new_execution_count": 0,
-    "open_at": "2026-12-07T14:30:00.000Z",
-    "close_at": "2026-12-07T21:00:00.000Z",
-    "last_completed_market_session": "2026-12-04",
-    "next_regular_open_at": "2026-12-08T14:30:00Z",
+    "open_at": "2026-12-08T14:30:00Z",
+    "close_at": "2026-12-08T21:00:00Z",
+    "last_completed_market_session": "2026-12-07",
+    "next_regular_open_at": "2026-12-09T14:30:00Z",
     "calendar_source_url": "https://www.nyse.com/trade/hours-calendars",
     "local_state_sha256": "6989e94f095360fbbf907390f3b3c9abb753e1db81bdb2152147f5a9d2de08eb",
     "last_successful_operational_status": {
@@ -709,10 +709,10 @@
       "pages_verified_at": null
     },
     "previous_attempt": {
-      "version": "2026-12-07-review-closed-20261206170025-trader-x-rebound",
-      "report": "reports/trader-x-rebound-2026-12-07-review-closed-20261206170025.html",
-      "market_date": "2026-12-06",
-      "phase": "review"
+      "version": "2026-12-07-entry-readonly-20261207150207-trader-x-rebound",
+      "report": "reports/trader-x-rebound-2026-12-07-entry-readonly-20261207150207.html",
+      "market_date": "2026-12-07",
+      "phase": "entry"
     },
     "previous_partial_run": {
       "session": "2026-12-04",
@@ -740,7 +740,24 @@
       "pages_verified": false,
       "history_preparation_is_evaluation": false
     },
-    "persistence_note": "時間欄位null表示本機正式帳本/health未完成；網站查核報告與交易完成分開。"
+    "persistence_note": "時間欄位null表示本機正式帳本/health未完成；網站查核報告與交易完成分開。",
+    "previous_publication_late_verification": {
+      "github_commit": "dedb6661df21aa5fe8c19a14a8db64c78c5326de",
+      "github_actions_run_id": 47850110591,
+      "github_actions_conclusion": "success",
+      "github_actions_updated_at": "2026-12-07T15:07:47Z",
+      "verification_completed_at": "2026-12-08T15:07:21Z",
+      "github_data_verified": true,
+      "pages_data_and_reports_verified": true,
+      "verified_roles": [
+        "xiao-c",
+        "da-c",
+        "trader-x",
+        "trader-x-rebound"
+      ],
+      "ledger_completed": false,
+      "note": "12/7部署成功由12/8工作補確認；不回填昨日驗證時間，不代表交易記帳完成。"
+    }
   },
   "planned_risk_usd": 0,
   "strategy_comparison": {
@@ -2060,13 +2077,13 @@
   "performance_data_as_of": "2026-11-18T21:00:00.000Z",
   "execution_failure": {
     "code": "LOCAL_FILESYSTEM_READ_ONLY",
-    "observed_at": "2026-12-07T15:02:07Z",
+    "observed_at": "2026-12-08T15:08:13Z",
     "local_health_persisted": false,
     "local_ledger_run": false,
-    "description": "本次市場正常開盤且已取得部分報價，但本機唯讀使health、原始行情、決策及原子帳本無法保存；未建立pending或成交，未將歷史價格回填為成交價。"
+    "description": "今天正常盤已取得全部9檔持股報價；本機仍唯讀，不能保存原始輸入、health、意圖與原子帳本。沒有新成交或pending，不能把觸發條件與查價當作已下單。"
   },
   "missing_phase_audit": {
-    "as_of": "2026-12-07T15:02:07Z",
+    "as_of": "2026-12-08T15:08:13Z",
     "last_completed_regular_evaluation": "2026-11-16",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -2081,7 +2098,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "review_incomplete_dates": [
       "2026-11-16",
@@ -2097,7 +2115,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "weekend_closed_dates": [
       "2026-11-21",
@@ -2120,44 +2139,44 @@
     "current_entry_status": "open-readonly-diagnostic-completed-ledger-blocked",
     "current_day_classification": "regular-session-open",
     "partial_entry_dates": [],
-    "note": "只列本次新核對的11/17後缺漏；之前10/29、11/2、11/9、11/11等缺漏保留於既有health及歷史報告。週末不算漏跑交易日。",
+    "note": "列出未找到正式評估完成紀錄的交易日；12/7有已發布唯讀查核，但沒有正式帳本/runner完成紀錄。12/9台灣01:00尚未到期，不列漏跑。更早缺漏保留歷史紀錄。",
     "current_review_status": "upcoming-not-run",
-    "current_market_date": "2026-12-07",
-    "next_review_scheduled_taipei": "2026-12-08T01:00:00+08:00"
+    "current_market_date": "2026-12-08",
+    "next_review_scheduled_taipei": "2026-12-09T01:00:00+08:00"
   },
   "risk_diagnostic": {
-    "as_of": "2026-12-07T15:02:07Z",
+    "as_of": "2026-12-08T15:08:13Z",
     "market_closed": false,
     "diagnostic_only": true,
-    "quote_session": "2026-12-07",
+    "quote_session": "2026-12-08",
     "quotes": [],
     "nav_updated": false,
     "original_raw_files_persisted": false,
     "carried_forward": false,
-    "note": "首次讀到的當日正常盤快照；時間僅到分鐘，秒數未知，單一來源且可能延遲。本次沒有持久化決策，因此均不是合格決策後成交價。缺當日正常盤報價以null明示，不以盤前或12/4收盤替代。",
+    "note": "本次首次取得的當日正常盤快照。分鐘精度，秒數未知，單一來源且不同時間；JNJ約30分鐘、CEG約24分鐘前。沒有持久化決策，因此全部不能作決策後成交價。",
     "query_failures": []
   },
   "calendar_review_diagnostic": {
-    "as_of": "2026-12-07",
-    "checked_at": "2026-12-07T15:02:07Z",
+    "as_of": "2026-12-08",
+    "checked_at": "2026-12-08T15:08:13Z",
     "phase": "entry",
     "market_closed": false,
     "ledger_updated": false,
     "holdings": [],
-    "note": "依交易日曆含12/7當日推算，未改寫state持有天數；隔日01:00同屬12/7美股交易日，不再加一天。大C20日為檢視；交易X10日為退出，未執行不能視為續抱決策。",
-    "through_session": "2026-12-07",
+    "note": "依交易所日曆含12/8當日推算，未改state持有天數；隔日01:00同屬12/8交易日，不加一天。大C20日為檢視，交易X10日為退出。",
+    "through_session": "2026-12-08",
     "review_completed": false
   },
   "entry_phase_status": {
     "phase": "entry",
     "status": "open-readonly-diagnostic-completed-ledger-blocked",
-    "scheduled_taipei": "2026-12-07T23:00:00+08:00",
-    "trigger_received_at": "2026-12-07T14:56:06.084Z",
-    "started_at": "2026-12-07T14:56:20Z",
-    "market_date": "2026-12-07",
+    "scheduled_taipei": "2026-12-08T23:00:00+08:00",
+    "trigger_received_at": "2026-12-08T15:02:55.027Z",
+    "started_at": "2026-12-08T15:03:19Z",
+    "market_date": "2026-12-08",
     "market_closed": false,
     "read_only_check_completed": true,
-    "read_only_checks_completed_at": "2026-12-07T15:02:07Z",
+    "read_only_checks_completed_at": "2026-12-08T15:08:13Z",
     "completed": false,
     "evaluation_completed_at": null,
     "published_at": null,
@@ -2166,7 +2185,7 @@
     "ledger_persisted": false,
     "new_execution_count": 0,
     "pending_created": false,
-    "report": "reports/trader-x-rebound-2026-12-07-entry-readonly-20261207150207.html",
+    "report": "reports/trader-x-rebound-2026-12-08-entry-readonly-20261208150813.html",
     "note": "保留既有review_phase_status；本次不是隔日01:00工作。"
   },
   "review_phase_status": {
@@ -2222,6 +2241,19 @@
     "not_reverified_from_issuer_today": true
   },
   "last_open_market_risk_diagnostic": {
+    "as_of": "2026-12-08T15:08:13Z",
+    "market_closed": false,
+    "diagnostic_only": true,
+    "quote_session": "2026-12-08",
+    "quotes": [],
+    "nav_updated": false,
+    "original_raw_files_persisted": false,
+    "carried_forward": false,
+    "note": "本次首次取得的當日正常盤快照。分鐘精度，秒數未知，單一來源且不同時間；JNJ約30分鐘、CEG約24分鐘前。沒有持久化決策，因此全部不能作決策後成交價。",
+    "query_failures": []
+  },
+  "previous_report": "reports/trader-x-rebound-2026-12-07-entry-readonly-20261207150207.html",
+  "previous_risk_diagnostic": {
     "as_of": "2026-12-07T15:02:07Z",
     "market_closed": false,
     "diagnostic_only": true,
@@ -2233,27 +2265,26 @@
     "note": "首次讀到的當日正常盤快照；時間僅到分鐘，秒數未知，單一來源且可能延遲。本次沒有持久化決策，因此均不是合格決策後成交價。缺當日正常盤報價以null明示，不以盤前或12/4收盤替代。",
     "query_failures": []
   },
-  "previous_report": "reports/trader-x-rebound-2026-12-07-review-closed-20261206170025.html",
-  "previous_risk_diagnostic": {
-    "as_of": "2026-12-06T17:00:25Z",
-    "market_closed": true,
-    "diagnostic_only": true,
-    "quote_session": "2026-12-04",
-    "quotes": [],
-    "nav_updated": false,
-    "original_raw_files_persisted": false,
-    "note": "本次未重新取價。保留12/5核對的12/4正常盤收盤風險診斷、原來源與時間戳；不能作本次決策後成交價，未更新NAV。",
-    "carried_forward": true,
-    "source_last_checked_at": "2026-12-05T15:02:34Z"
-  },
-  "previous_report_revision": "2026-12-07-review-closed-20261206170025-trader-x-rebound",
+  "previous_report_revision": "2026-12-07-entry-readonly-20261207150207-trader-x-rebound",
   "previous_entry_phase_status": {
-    "status": "closed-local-readonly",
-    "checked_at": "2026-12-06T14:58:38Z",
-    "started_at": "2026-12-06T14:55:36Z",
-    "market_date": "2026-12-06",
     "phase": "entry",
+    "status": "open-readonly-diagnostic-completed-ledger-blocked",
+    "scheduled_taipei": "2026-12-07T23:00:00+08:00",
+    "trigger_received_at": "2026-12-07T14:56:06.084Z",
+    "started_at": "2026-12-07T14:56:20Z",
+    "market_date": "2026-12-07",
+    "market_closed": false,
+    "read_only_check_completed": true,
+    "read_only_checks_completed_at": "2026-12-07T15:02:07Z",
+    "completed": false,
+    "evaluation_completed_at": null,
+    "published_at": null,
+    "pages_verified_at": null,
+    "local_health_recorded": false,
     "ledger_persisted": false,
-    "trade_count": 0
+    "new_execution_count": 0,
+    "pending_created": false,
+    "report": "reports/trader-x-rebound-2026-12-07-entry-readonly-20261207150207.html",
+    "note": "保留既有review_phase_status；本次不是隔日01:00工作。"
   }
 }

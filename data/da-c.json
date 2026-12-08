@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T15:02:07Z",
+  "updated_at": "2026-12-08T15:08:13Z",
   "name": "大C",
-  "status": "12/7開盤後查核：CDNS／NET檢視逾期；帳本唯讀，0新增成交",
+  "status": "12/8查核：CDNS／CEG低於退出參考、NET高於停利參考；未成交",
   "capital_usd": 300000,
   "cash_usd": 173398.15610000008,
   "nav_usd": 291686.1661000001,
@@ -236,8 +236,8 @@
       "與小C比較只作行為對照，不是同時啟動的公平前瞻競賽"
     ]
   },
-  "latest_report": "reports/da-c-2026-12-07-entry-readonly-20261207150207.html",
-  "version": "2026-12-07-entry-readonly-20261207150207-da-c",
+  "latest_report": "reports/da-c-2026-12-08-entry-readonly-20261208150813.html",
+  "version": "2026-12-08-entry-readonly-20261208150813-da-c",
   "execution": {
     "version": "2026-10-27-CDNS-filled-1546",
     "quote": {
@@ -265,14 +265,14 @@
     "decision_at": "2026-10-27T15:08:36Z",
     "limitation": "Delayed quote-based paper execution; not an actual brokerage fill or guaranteed execution. No subsequent independent mark yet."
   },
-  "review": "CDNS、NET的20交易日檢視已到期但未完成。當日正常盤報價僅取得CEG與CSCO，均未越過既有退出或半數停利參考；CDNS、NET缺當日正常盤報價，12/4風險紀錄仍保留。有限官方新消息查核未核實新的事件型買賣因子；未保存決策或成交。",
+  "review": "本次取得四檔當日正常盤快照：CDNS及CEG低於原10%退出參考，NET高於20%半數停利參考且帳本尚未做過半數停利。CEG今天到第20交易日，CDNS與NET檢視已逾期。本機唯讀，沒有保存SELL意圖或成交；這不是通過續抱審核。有限官方消息查核沒有核實新的事件型財務買因子。",
   "previous_close": {
     "session": "2026-11-13",
     "nav_usd": 295163.57610000006,
     "valuation_type": "close",
     "as_of": "2026-11-13T21:00:00.000Z"
   },
-  "valuation_note": "帳本估值截至2026-11-18正常盤收盤（21:00Z），不是12/7目前資產淨值。12/7盤中快照另列為唯讀風險診斷；本次未更新NAV、損益、現金或持股，未納入尚未入帳股息。",
+  "valuation_note": "帳本估值截至2026-11-18正常盤收盤（21:00Z），不是12/8目前資產淨值。今日盤中快照只作風險診斷；未更新NAV、損益、現金或股份，未納入尚未入帳股息。",
   "realized_pnl_usd": -7364.78595999999,
   "performance": {
     "return": -0.027712779666666368,
@@ -284,23 +284,23 @@
     "sharpe": null
   },
   "limitations": [
-    "12/7美東正常盤09:30–16:00（14:30–21:00Z）；本次只完成唯讀查核，新增模擬成交0。",
-    "本機檔案系統唯讀，未寫入health、行情原始檔、輸入、決策、pending或原子帳本。公開報告更新不能代表交易流程完成。",
-    "帳戶NAV、持股估值、已實現及未實現損益仍採11/18既有快照；12/7盤中價格只作獨立風險診斷，不是收盤績效或成交價。",
-    "保留原有缺漏交易日；11/26休市與週末不計漏跑，11/27提早收盤仍是一個交易日。沒有回填漏跑成交。",
-    "歷史回測、SPY對照、Sharpe及完整收盤MDD尚未完成；執行中斷後的持股結果不能直接歸因於原策略成敗。",
-    "本機排程須主機與app可執行並實際觸發。本次未修改排程；12/8台灣01:00工作尚未執行。",
-    "CDNS、NET缺本次正常盤報價；12/4價格下的風險未經正式執行，不能因缺價視為解除。20交易日檢視並非自動全賣規則。",
-    "CEG公告12/4付款毛額47.3415美元未入帳；NET資本變更未核實生效。"
+    "12/8為正常交易日，本次完成有限唯讀查核，新增模擬成交0；未把網站更新當作交易完成。",
+    "本機檔案系統唯讀，未寫入health、行情原始檔、input、決策、pending或原子帳本。既有部位與現金未改。",
+    "NAV及損益沿用11/18帳本快照。12/8盤中價格分別標時間與來源，不是收盤績效；未入帳股息沒有加進NAV。",
+    "既有缺漏保留，12/7 entry及交易X review未找到正式完成紀錄。週末及11/26休市排除，11/27短盤仍計交易日。",
+    "歷史回測、SPY對照、Sharpe及完整收盤MDD尚未完成；執行中斷後的持股結果不能直接判定原策略有效或失效。",
+    "本機排程需要主機與app可執行並實際觸發。本次未改排程、首頁或Netlify；12/9台灣01:00尚未執行。",
+    "CDNS及CEG快照低於原退出參考；NET高於半數停利參考，帳本partial_profit_taken=false。本次沒有固定或執行賣單。",
+    "CEG今天第20日檢視到期，CDNS30日及NET22日檢視已逾期；CSCO17日。新聞搜尋不能取代正式持倉決策。"
   ],
   "operational_status": {
     "status": "blocked-local-readonly",
     "run_type": "regular-session-entry-readonly-diagnostic",
-    "market_date": "2026-12-07",
+    "market_date": "2026-12-08",
     "schedule_phase": "entry",
-    "trigger_received_at": "2026-12-07T14:56:06.084Z",
-    "started_at": "2026-12-07T14:56:20Z",
-    "read_only_checks_completed_at": "2026-12-07T15:02:07Z",
+    "trigger_received_at": "2026-12-08T15:02:55.027Z",
+    "started_at": "2026-12-08T15:03:19Z",
+    "read_only_checks_completed_at": "2026-12-08T15:08:13Z",
     "market_closed": false,
     "market_holiday": null,
     "early_close": false,
@@ -318,10 +318,10 @@
     "current_trade_intents_created": false,
     "pending_created": false,
     "new_execution_count": 0,
-    "open_at": "2026-12-07T14:30:00.000Z",
-    "close_at": "2026-12-07T21:00:00.000Z",
-    "last_completed_market_session": "2026-12-04",
-    "next_regular_open_at": "2026-12-08T14:30:00Z",
+    "open_at": "2026-12-08T14:30:00Z",
+    "close_at": "2026-12-08T21:00:00Z",
+    "last_completed_market_session": "2026-12-07",
+    "next_regular_open_at": "2026-12-09T14:30:00Z",
     "calendar_source_url": "https://www.nyse.com/trade/hours-calendars",
     "local_state_sha256": "b92b3e9837c4a64016eabc2047d9569a3e46cfda57ef08be104ee9b99ec438ae",
     "last_successful_operational_status": {
@@ -347,9 +347,9 @@
       "pages_verified_at": null
     },
     "previous_attempt": {
-      "version": "2026-12-06-entry-closed-audit-20261206145838-da-c",
-      "report": "reports/da-c-2026-12-06-entry-closed-audit-20261206145838.html",
-      "market_date": "2026-12-06",
+      "version": "2026-12-07-entry-readonly-20261207150207-da-c",
+      "report": "reports/da-c-2026-12-07-entry-readonly-20261207150207.html",
+      "market_date": "2026-12-07",
       "phase": "entry"
     },
     "previous_partial_run": {
@@ -378,7 +378,24 @@
       "pages_verified": false,
       "history_preparation_is_evaluation": false
     },
-    "persistence_note": "時間欄位null表示本機正式帳本/health未完成；網站查核報告與交易完成分開。"
+    "persistence_note": "時間欄位null表示本機正式帳本/health未完成；網站查核報告與交易完成分開。",
+    "previous_publication_late_verification": {
+      "github_commit": "dedb6661df21aa5fe8c19a14a8db64c78c5326de",
+      "github_actions_run_id": 47850110591,
+      "github_actions_conclusion": "success",
+      "github_actions_updated_at": "2026-12-07T15:07:47Z",
+      "verification_completed_at": "2026-12-08T15:07:21Z",
+      "github_data_verified": true,
+      "pages_data_and_reports_verified": true,
+      "verified_roles": [
+        "xiao-c",
+        "da-c",
+        "trader-x",
+        "trader-x-rebound"
+      ],
+      "ledger_completed": false,
+      "note": "12/7部署成功由12/8工作補確認；不回填昨日驗證時間，不代表交易記帳完成。"
+    }
   },
   "news_decisions": [],
   "unrealized_pnl_usd": -949.0479399999895,
@@ -499,9 +516,9 @@
       "source_url": "https://investors.constellationenergy.com/news-releases/news-release-details/constellation-energy-corporation-declares-dividend-14",
       "ex_date_source_url": "https://investors.constellationenergy.com/stock-information/dividends-splits",
       "ex_date_evidence_channel": "本次已核對官方股利表",
-      "reason_zh": "12/4公告付款日已過；111股毛額47.3415美元仍未記入現金、應收或NAV。需核對帳本並處理股息，未假定稅後淨額。",
+      "reason_zh": "每股0.4265、11/16除息/登記、12/4支付再次核對；111股毛額47.3415美元尚未入帳。",
       "ledger_action_by_this_research": "NONE",
-      "checked_at": "2026-12-07T14:59:11Z"
+      "checked_at": "2026-12-08T15:06:36Z"
     },
     {
       "event_id": "NET:class-c-capitalization-proposal:existing-watch",
@@ -511,9 +528,9 @@
       "filing_date": "2026-11-05",
       "published_at": null,
       "facts": "Q3 filing reports October 16 preliminary injunction against implementation, with interlocutory appeal pending as of November 5",
-      "reason_zh": "未查得其後生效公告；不能依舊提案把107股翻倍或另加Class C股。",
+      "reason_zh": "本次未取得資本變更後續生效證據；不得依舊提案修改107股或成本。",
       "ledger_action_by_this_research": "NONE",
-      "checked_at": "2026-12-07T14:59:11Z"
+      "checked_at": "2026-12-08T15:06:36Z"
     }
   ],
   "valuation_type": "close",
@@ -560,90 +577,111 @@
       "reason": "本次盤前恢復才核實的歷史收盤風險提醒，不代表11/18已形成或執行賣單；不以舊收盤價回填停損。"
     }
   ],
-  "previous_report": "reports/da-c-2026-12-06-entry-closed-audit-20261206145838.html",
+  "previous_report": "reports/da-c-2026-12-07-entry-readonly-20261207150207.html",
   "trades": [],
   "previous_operational_report": "reports/da-c-2026-11-26-closed-readonly-20261126150943.html",
   "performance_data_as_of": "2026-11-18T21:00:00.000Z",
   "execution_failure": {
     "code": "LOCAL_FILESYSTEM_READ_ONLY",
-    "observed_at": "2026-12-07T15:02:07Z",
+    "observed_at": "2026-12-08T15:08:13Z",
     "local_health_persisted": false,
     "local_ledger_run": false,
-    "description": "本次市場正常開盤且已取得部分報價，但本機唯讀使health、原始行情、決策及原子帳本無法保存；未建立pending或成交，未將歷史價格回填為成交價。"
+    "description": "今天正常盤已取得全部9檔持股報價；本機仍唯讀，不能保存原始輸入、health、意圖與原子帳本。沒有新成交或pending，不能把觸發條件與查價當作已下單。"
   },
   "news_diagnostic": {
-    "checked_at": "2026-12-07T14:59:11Z",
-    "retrieval_window_start": "2026-12-07T14:57:58Z",
-    "retrieval_window_end": "2026-12-07T14:59:11Z",
+    "checked_at": "2026-12-08T15:06:36Z",
+    "retrieval_window_start": "2026-12-08T15:04:55Z",
+    "retrieval_window_end": "2026-12-08T15:06:36Z",
     "status": "limited-official-source-research-completed-no-decision-persisted",
     "coverage": [
       "CDNS",
       "NET",
       "CEG",
-      "CSCO"
+      "CSCO",
+      "AMD",
+      "GEV",
+      "CRWD",
+      "JNJ"
     ],
     "news_decision_completed": false,
     "events": [
       {
+        "ticker": "CDNS",
+        "published_date": "2026-12-01",
+        "kind": "conference-content-unavailable",
+        "source_url": "https://www.cadence.com/en_US/home/company/newsroom/press-releases/pr-ir/2026/cadence-to-participate-in-upcoming-investor-conferences.html",
+        "finding": "倫敦10:30GMT預定時間已過，但未取得可核實逐字稿或新財測，不推定已重申或上修。加州09:30PST＝17:30Z尚未開始。原10/26 Q3上修是已消費舊事件。"
+      },
+      {
         "ticker": "NET",
-        "kind": "resolved-service-incident",
-        "event_started_at": "2026-12-06T19:09:00Z",
-        "resolved_at": "2026-12-06T19:25:00Z",
+        "kind": "three-resolved-service-incidents",
+        "event_date": "2026-12-07",
         "published_at": null,
-        "source_url": "https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi",
-        "finding": "Tel Aviv R2錯誤率事件已解決，晨報已提及；未量化營收影響或宣布財測下修。"
+        "source_url": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa",
+        "source_urls": [
+          "https://www.cloudflarestatus.com/incidents/wwzyc199f9ae",
+          "https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1"
+        ],
+        "finding": "巴黎16:12–18:06Z、西北美R2 18:20–18:48Z、Stream 20:20–21:01Z三件新事故均已解決；未量化SLA賠償、客戶流失或財務損傷，不能直接認定指引下修或持股論點失效。"
       },
       {
         "ticker": "NET",
         "kind": "existing-service-risk",
-        "status_updated_at": "2026-12-07T14:29:52.263Z",
-        "unresolved_api_updated_at": "2026-12-07T14:39:10.467Z",
-        "event_started_date": "2026-11-10",
-        "last_incident_update_date": "2026-11-11",
-        "source_url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
+        "status_updated_at": "2026-12-08T14:40:29.974Z",
+        "source_url": "https://www.cloudflarestatus.com/api/v2/status.json",
         "source_urls": [
-          "https://www.cloudflarestatus.com/api/v2/status.json",
-          "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
+          "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json"
         ],
-        "finding": "Partially Degraded Service持續；未解決清單僅列11/10開始的Workers Event Subscription既有事件，已部署Workers未受影響。API更新時間不是新事故開始時間。"
-      },
-      {
-        "ticker": "CDNS",
-        "kind": "upcoming-conference",
-        "published_date": "2026-12-01",
-        "source_url": "https://www.cadence.com/en_US/home/company/newsroom/press-releases/pr-ir/2026/cadence-to-participate-in-upcoming-investor-conferences.html",
-        "finding": "12/8兩場投資人活動尚未舉行，不能將未發布內容視為財測上修。"
+        "finding": "Partially Degraded Service持續；未解決清單仍是11/10開始、11/11最後進度的Workers事件。狀態頁更新時間不是新事故開始時間。"
       },
       {
         "ticker": "CEG",
-        "kind": "dividend-accounting-check",
-        "published_at": "2026-10-30T15:00:00Z",
-        "source_url": "https://investors.constellationenergy.com/news-releases/news-release-details/constellation-energy-corporation-declares-dividend-14",
-        "source_urls": [
-          "https://investors.constellationenergy.com/stock-information/dividends-splits"
-        ],
-        "finding": "每股0.4265，11/16除息及登記、12/4支付；111股毛額47.3415美元未入帳，不等於本次獲利或可用現金。"
-      },
-      {
-        "ticker": "NET",
-        "kind": "proposed-capital-action-not-effective",
-        "published_date": "2026-11-05",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm",
-        "finding": "季報所述Class C資本變更仍受10/16法院暫禁及上訴限制；未取得後續生效證據，不改107股或成本。"
+        "kind": "twenty-session-review-due-not-completed",
+        "published_at": "2026-11-09T11:49:00Z",
+        "source_url": "https://investors.constellationenergy.com/news-releases/news-release-details/constellation-reports-third-quarter-2026-results",
+        "finding": "今天持有第20交易日。原Q3公告全年調整後營運EPS 12.50–12.80美元為舊事件；本次未核實新的下修或重要合約取消。需核對商業收益波動、維運成本、增容與長約；搜尋未找到不代表續抱檢視完成。"
       },
       {
         "ticker": "CSCO",
-        "kind": "dividend-eligibility-check",
-        "published_at": null,
-        "source_url": "https://investor.cisco.com/stock-info/dividend-history/default.aspx",
-        "finding": "本次取得表格最近一筆為10/2除息、10/21支付0.42，早於11/13買入，不適用現有312股。"
+        "kind": "scheduled-investor-events",
+        "published_date": "2026-11-24",
+        "source_url": "https://investor.cisco.com/news/news-details/2026/Cisco-to-Participate-in-December-Events-with-the-Financial-Community/default.aspx",
+        "finding": "12/8倫敦會面與Wells Fargo訪談已由11/24預告；後者12:45PST＝20:45Z尚未開始。本次未核實新增財測，技術部落格不構成量化財務事件。"
+      },
+      {
+        "ticker": "AMD",
+        "kind": "acquisition-without-quantified-guidance-trigger",
+        "published_date": "2026-12-07",
+        "source_url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+        "finding": "Robotec.ai收購未列交易金額或上修收入／EPS，不滿足目前明確財測上修或披露金額重要合約的買入條件。"
+      },
+      {
+        "ticker": "GEV",
+        "kind": "previously-booked-order",
+        "published_date": "2026-12-07",
+        "source_url": "https://www.gevernova.com/news/press-releases/ge-vernova-contract-support-reliable-electricity-supply-newfoundland",
+        "finding": "加拿大150MW案公告明寫訂單2026Q1已入帳、預計2029交付，未披露合約金額；不能誤列為Q4新訂單或財測上修。"
+      },
+      {
+        "ticker": "CRWD",
+        "kind": "product-integration",
+        "published_date": "2026-12-07",
+        "source_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
+        "finding": "SGNL整合公告部分功能預定12月中上市，未提供ARR或財測上修、具金額新合約，未核實為大C買入因子。"
+      },
+      {
+        "ticker": "JNJ",
+        "kind": "business-review-in-progress",
+        "published_date": "2026-10-27",
+        "source_url": "https://investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-to-Host-Enterprise-Business-Review/default.aspx",
+        "finding": "12/8活動預定13:30Z開始、20:45Z結束，目前在預定活動期間；尚未取得可核實新財測。股息12/8支付屬交易X核帳，不寫入大C。"
       }
     ],
-    "conclusion": "有限官方來源查核未核實12/5後有新的正式上修、下修或具金額重要合約可構成新的事件型交易；不代表所有公司完全無新消息，也不代表持股風控通過。",
-    "limitations": "部分Cadence/Cisco IR只有動態頁外框，CEG新聞清單未顯示結果；未取得完整最新SEC申報清單。"
+    "conclusion": "本次官方來源未核實新的可執行財務事件；有新營運事故與產品消息，不能寫成完全沒有消息。價格風控及到期檢視須獨立處理，未保存任何交易決策。",
+    "limitations": "限四個持股與晨報具名事件；未完整掃描所有SEC申報，未取得CDNS、JNJ當日完整會議內容。"
   },
   "missing_phase_audit": {
-    "as_of": "2026-12-07T15:02:07Z",
+    "as_of": "2026-12-08T15:08:13Z",
     "last_completed_regular_evaluation": "2026-11-16",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -658,7 +696,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "review_incomplete_dates": [],
     "weekend_closed_dates": [
@@ -682,29 +721,29 @@
     "current_day_classification": "regular-session-open",
     "partial_entry_dates": [],
     "current_review_persisted": false,
-    "note": "只列本次新核對的11/17後缺漏；之前10/29、11/2、11/9、11/11等缺漏保留於既有health及歷史報告。週末不算漏跑交易日。",
-    "current_market_date": "2026-12-07",
+    "note": "列出未找到正式評估完成紀錄的交易日；12/7有已發布唯讀查核，但沒有正式帳本/runner完成紀錄。12/9台灣01:00尚未到期，不列漏跑。更早缺漏保留歷史紀錄。",
+    "current_market_date": "2026-12-08",
     "current_review_status": "not-applicable",
     "next_review_scheduled_taipei": null
   },
   "risk_diagnostic": {
-    "as_of": "2026-12-07T15:02:07Z",
+    "as_of": "2026-12-08T15:08:13Z",
     "market_closed": false,
     "diagnostic_only": true,
-    "quote_session": "2026-12-07",
+    "quote_session": "2026-12-08",
     "quotes": [
       {
         "ticker": "CDNS",
-        "price": null,
-        "quote_at": null,
-        "retrieved_at": "2026-12-07T14:56:45Z",
-        "quote_precision": null,
-        "session": "2026-12-07",
-        "session_type": "regular-quote-unavailable",
+        "price": 300.04,
+        "quote_at": "2026-12-08T15:01Z",
+        "retrieved_at": "2026-12-08T15:04:47Z",
+        "quote_precision": "minute",
+        "session": "2026-12-08",
+        "session_type": "regular",
         "source_url": "https://stockanalysis.com/stocks/cdns/",
-        "source_count": 0,
+        "source_count": 1,
         "second_source_verified": false,
-        "price_type": null,
+        "price_type": "regular-session-intraday-snapshot",
         "execution_eligible": false,
         "decision_at": null,
         "ledger_written": false,
@@ -712,22 +751,23 @@
         "shares": 87,
         "exit_reference": 307.02671999999995,
         "profit_reference": 409.36895999999996,
-        "below_exit": null,
-        "above_profit": null,
-        "holding_sessions": 29
+        "below_exit": true,
+        "above_profit": false,
+        "holding_sessions": 30,
+        "partial_profit_already_taken": false
       },
       {
         "ticker": "NET",
-        "price": null,
-        "quote_at": null,
-        "retrieved_at": "2026-12-07T14:56:45Z",
-        "quote_precision": null,
-        "session": "2026-12-07",
-        "session_type": "regular-quote-unavailable",
+        "price": 383.48,
+        "quote_at": "2026-12-08T14:49Z",
+        "retrieved_at": "2026-12-08T15:04:47Z",
+        "quote_precision": "minute",
+        "session": "2026-12-08",
+        "session_type": "regular",
         "source_url": "https://stockanalysis.com/stocks/net/",
-        "source_count": 0,
+        "source_count": 1,
         "second_source_verified": false,
-        "price_type": null,
+        "price_type": "regular-session-intraday-snapshot",
         "execution_eligible": false,
         "decision_at": null,
         "ledger_written": false,
@@ -735,17 +775,18 @@
         "shares": 107,
         "exit_reference": 250.40515499999998,
         "profit_reference": 333.87353999999993,
-        "below_exit": null,
-        "above_profit": null,
-        "holding_sessions": 21
+        "below_exit": false,
+        "above_profit": true,
+        "holding_sessions": 22,
+        "partial_profit_already_taken": false
       },
       {
         "ticker": "CEG",
-        "price": 241.89,
-        "quote_at": "2026-12-07T14:52Z",
-        "retrieved_at": "2026-12-07T14:56:45Z",
+        "price": 240.85,
+        "quote_at": "2026-12-08T14:41Z",
+        "retrieved_at": "2026-12-08T15:04:47Z",
         "quote_precision": "minute",
-        "session": "2026-12-07",
+        "session": "2026-12-08",
         "session_type": "regular",
         "source_url": "https://stockanalysis.com/stocks/ceg/",
         "source_count": 1,
@@ -758,17 +799,18 @@
         "shares": 111,
         "exit_reference": 241.79255099999995,
         "profit_reference": 322.3900679999999,
-        "below_exit": false,
+        "below_exit": true,
         "above_profit": false,
-        "holding_sessions": 19
+        "holding_sessions": 20,
+        "partial_profit_already_taken": false
       },
       {
         "ticker": "CSCO",
-        "price": 112.16,
-        "quote_at": "2026-12-07T14:53Z",
-        "retrieved_at": "2026-12-07T14:56:45Z",
+        "price": 114.86,
+        "quote_at": "2026-12-08T14:58Z",
+        "retrieved_at": "2026-12-08T15:04:47Z",
         "quote_precision": "minute",
-        "session": "2026-12-07",
+        "session": "2026-12-08",
         "session_type": "regular",
         "source_url": "https://stockanalysis.com/stocks/csco/",
         "source_count": 1,
@@ -783,55 +825,170 @@
         "profit_reference": 115.25513999999998,
         "below_exit": false,
         "above_profit": false,
-        "holding_sessions": 16
+        "holding_sessions": 17,
+        "partial_profit_already_taken": false
       }
     ],
     "nav_updated": false,
     "original_raw_files_persisted": false,
     "carried_forward": false,
-    "note": "首次讀到的當日正常盤快照；時間僅到分鐘，秒數未知，單一來源且可能延遲。本次沒有持久化決策，因此均不是合格決策後成交價。缺當日正常盤報價以null明示，不以盤前或12/4收盤替代。",
-    "query_failures": [
-      "CDNS／NET僅顯示12/4收盤及12/7 09:17EST盤前；排除當日正常盤價格。",
-      "Yahoo CDNS／NET替代來源不可存取（核對14:57:57Z），停止有限次查詢。"
-    ]
+    "note": "本次首次取得的當日正常盤快照。分鐘精度，秒數未知，單一來源且不同時間；JNJ約30分鐘、CEG約24分鐘前。沒有持久化決策，因此全部不能作決策後成交價。",
+    "query_failures": []
   },
   "calendar_review_diagnostic": {
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "ledger_updated": false,
     "review_completed": false,
     "holdings": [
       {
         "ticker": "CDNS",
-        "holding_sessions": 29,
+        "holding_sessions": 30,
         "review_due": "2026-11-23",
-        "overdue": true
+        "overdue": true,
+        "review_due_today": false,
+        "review_due_or_overdue": true
       },
       {
         "ticker": "NET",
-        "holding_sessions": 21,
+        "holding_sessions": 22,
         "review_due": "2026-12-04",
-        "overdue": true
+        "overdue": true,
+        "review_due_today": false,
+        "review_due_or_overdue": true
       },
       {
         "ticker": "CEG",
-        "holding_sessions": 19,
+        "holding_sessions": 20,
         "review_due": "2026-12-08",
-        "overdue": false
+        "overdue": false,
+        "review_due_today": true,
+        "review_due_or_overdue": true
       },
       {
         "ticker": "CSCO",
-        "holding_sessions": 16,
+        "holding_sessions": 17,
         "review_due": "2026-12-11",
-        "overdue": false
+        "overdue": false,
+        "review_due_today": false,
+        "review_due_or_overdue": false
       }
     ],
     "market_closed": false,
-    "note": "依交易日曆含12/7當日推算，未改寫state持有天數；隔日01:00同屬12/7美股交易日，不再加一天。大C20日為檢視；交易X10日為退出，未執行不能視為續抱決策。",
-    "checked_at": "2026-12-07T15:02:07Z",
-    "through_session": "2026-12-07",
+    "note": "依交易所日曆含12/8當日推算，未改state持有天數；隔日01:00同屬12/8交易日，不加一天。大C20日為檢視，交易X10日為退出。",
+    "checked_at": "2026-12-08T15:08:13Z",
+    "through_session": "2026-12-08",
     "phase": "entry"
   },
   "last_open_market_risk_diagnostic": {
+    "as_of": "2026-12-08T15:08:13Z",
+    "market_closed": false,
+    "diagnostic_only": true,
+    "quote_session": "2026-12-08",
+    "quotes": [
+      {
+        "ticker": "CDNS",
+        "price": 300.04,
+        "quote_at": "2026-12-08T15:01Z",
+        "retrieved_at": "2026-12-08T15:04:47Z",
+        "quote_precision": "minute",
+        "session": "2026-12-08",
+        "session_type": "regular",
+        "source_url": "https://stockanalysis.com/stocks/cdns/",
+        "source_count": 1,
+        "second_source_verified": false,
+        "price_type": "regular-session-intraday-snapshot",
+        "execution_eligible": false,
+        "decision_at": null,
+        "ledger_written": false,
+        "order_created": false,
+        "shares": 87,
+        "exit_reference": 307.02671999999995,
+        "profit_reference": 409.36895999999996,
+        "below_exit": true,
+        "above_profit": false,
+        "holding_sessions": 30,
+        "partial_profit_already_taken": false
+      },
+      {
+        "ticker": "NET",
+        "price": 383.48,
+        "quote_at": "2026-12-08T14:49Z",
+        "retrieved_at": "2026-12-08T15:04:47Z",
+        "quote_precision": "minute",
+        "session": "2026-12-08",
+        "session_type": "regular",
+        "source_url": "https://stockanalysis.com/stocks/net/",
+        "source_count": 1,
+        "second_source_verified": false,
+        "price_type": "regular-session-intraday-snapshot",
+        "execution_eligible": false,
+        "decision_at": null,
+        "ledger_written": false,
+        "order_created": false,
+        "shares": 107,
+        "exit_reference": 250.40515499999998,
+        "profit_reference": 333.87353999999993,
+        "below_exit": false,
+        "above_profit": true,
+        "holding_sessions": 22,
+        "partial_profit_already_taken": false
+      },
+      {
+        "ticker": "CEG",
+        "price": 240.85,
+        "quote_at": "2026-12-08T14:41Z",
+        "retrieved_at": "2026-12-08T15:04:47Z",
+        "quote_precision": "minute",
+        "session": "2026-12-08",
+        "session_type": "regular",
+        "source_url": "https://stockanalysis.com/stocks/ceg/",
+        "source_count": 1,
+        "second_source_verified": false,
+        "price_type": "regular-session-intraday-snapshot",
+        "execution_eligible": false,
+        "decision_at": null,
+        "ledger_written": false,
+        "order_created": false,
+        "shares": 111,
+        "exit_reference": 241.79255099999995,
+        "profit_reference": 322.3900679999999,
+        "below_exit": true,
+        "above_profit": false,
+        "holding_sessions": 20,
+        "partial_profit_already_taken": false
+      },
+      {
+        "ticker": "CSCO",
+        "price": 114.86,
+        "quote_at": "2026-12-08T14:58Z",
+        "retrieved_at": "2026-12-08T15:04:47Z",
+        "quote_precision": "minute",
+        "session": "2026-12-08",
+        "session_type": "regular",
+        "source_url": "https://stockanalysis.com/stocks/csco/",
+        "source_count": 1,
+        "second_source_verified": false,
+        "price_type": "regular-session-intraday-snapshot",
+        "execution_eligible": false,
+        "decision_at": null,
+        "ledger_written": false,
+        "order_created": false,
+        "shares": 312,
+        "exit_reference": 86.44135499999999,
+        "profit_reference": 115.25513999999998,
+        "below_exit": false,
+        "above_profit": false,
+        "holding_sessions": 17,
+        "partial_profit_already_taken": false
+      }
+    ],
+    "nav_updated": false,
+    "original_raw_files_persisted": false,
+    "carried_forward": false,
+    "note": "本次首次取得的當日正常盤快照。分鐘精度，秒數未知，單一來源且不同時間；JNJ約30分鐘、CEG約24分鐘前。沒有持久化決策，因此全部不能作決策後成交價。",
+    "query_failures": []
+  },
+  "previous_risk_diagnostic": {
     "as_of": "2026-12-07T15:02:07Z",
     "market_closed": false,
     "diagnostic_only": true,
@@ -939,102 +1096,5 @@
       "Yahoo CDNS／NET替代來源不可存取（核對14:57:57Z），停止有限次查詢。"
     ]
   },
-  "previous_risk_diagnostic": {
-    "as_of": "2026-12-06T14:58:38Z",
-    "market_closed": true,
-    "diagnostic_only": true,
-    "quote_session": "2026-12-04",
-    "quotes": [
-      {
-        "ticker": "CDNS",
-        "shares": 87,
-        "price": 292.62,
-        "price_type": "regular-session-unadjusted-close",
-        "session": "2026-12-04",
-        "quote_at": "2026-12-04T21:00:00Z",
-        "retrieved_at": "2026-12-05T15:02:26Z",
-        "table_verified_at": "2026-12-05T15:02:34Z",
-        "source_url": "https://stockanalysis.com/stocks/cdns/history/",
-        "source_count": 1,
-        "second_source_verified": false,
-        "exit_reference": 307.02671999999995,
-        "profit_reference": 409.36895999999996,
-        "below_exit": true,
-        "above_profit": false,
-        "holding_sessions": 28,
-        "ledger_written": false,
-        "order_created": false,
-        "execution_eligible": false
-      },
-      {
-        "ticker": "NET",
-        "shares": 107,
-        "price": 384.01,
-        "price_type": "regular-session-unadjusted-close",
-        "session": "2026-12-04",
-        "quote_at": "2026-12-04T21:00:00Z",
-        "retrieved_at": "2026-12-05T15:02:26Z",
-        "table_verified_at": "2026-12-05T15:02:34Z",
-        "source_url": "https://stockanalysis.com/stocks/net/history/",
-        "source_count": 1,
-        "second_source_verified": false,
-        "exit_reference": 250.40515499999998,
-        "profit_reference": 333.87353999999993,
-        "below_exit": false,
-        "above_profit": true,
-        "holding_sessions": 20,
-        "ledger_written": false,
-        "order_created": false,
-        "execution_eligible": false
-      },
-      {
-        "ticker": "CEG",
-        "shares": 111,
-        "price": 248.05,
-        "price_type": "regular-session-unadjusted-close",
-        "session": "2026-12-04",
-        "quote_at": "2026-12-04T21:00:00Z",
-        "retrieved_at": "2026-12-05T15:02:26Z",
-        "table_verified_at": "2026-12-05T15:02:34Z",
-        "source_url": "https://stockanalysis.com/stocks/ceg/history/",
-        "source_count": 1,
-        "second_source_verified": false,
-        "exit_reference": 241.79255099999995,
-        "profit_reference": 322.3900679999999,
-        "below_exit": false,
-        "above_profit": false,
-        "holding_sessions": 18,
-        "ledger_written": false,
-        "order_created": false,
-        "execution_eligible": false
-      },
-      {
-        "ticker": "CSCO",
-        "shares": 312,
-        "price": 109.46,
-        "price_type": "regular-session-unadjusted-close",
-        "session": "2026-12-04",
-        "quote_at": "2026-12-04T21:00:00Z",
-        "retrieved_at": "2026-12-05T15:02:26Z",
-        "table_verified_at": "2026-12-05T15:02:34Z",
-        "source_url": "https://stockanalysis.com/stocks/csco/history/",
-        "source_count": 1,
-        "second_source_verified": false,
-        "exit_reference": 86.44135499999999,
-        "profit_reference": 115.25513999999998,
-        "below_exit": false,
-        "above_profit": false,
-        "holding_sessions": 15,
-        "ledger_written": false,
-        "order_created": false,
-        "execution_eligible": false
-      }
-    ],
-    "nav_updated": false,
-    "original_raw_files_persisted": false,
-    "note": "本次未重新查價；沿用12/5核實的12/4未調整正常盤收盤Close，原來源URL及報價/取得時間不變。僅供風險診斷，不更新NAV或成交。",
-    "carried_forward": true,
-    "source_last_checked_at": "2026-12-05T15:02:34Z"
-  },
-  "previous_report_revision": "2026-12-06-entry-closed-audit-20261206145838-da-c"
+  "previous_report_revision": "2026-12-07-entry-readonly-20261207150207-da-c"
 }
