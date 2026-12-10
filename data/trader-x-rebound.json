@@ -1,6 +1,5 @@
 {
   "schema_version": 1,
-  "version": "2026-12-08-entry-readonly-20261208150813-trader-x-rebound",
   "name": "交易X跌深反彈",
   "strategy_kind": "rebound",
   "strategy_label": "跌深反彈實驗",
@@ -8,571 +7,7 @@
   "report_prefix": "trader-x-rebound",
   "configuration_revision": "2026-11-13-cross-sector-40-v1",
   "configuration_updated_at": "2026-11-13T15:52:05.661Z",
-  "updated_at": "2026-12-08T15:08:13Z",
   "activated_at": "2026-11-13T15:52:05.661Z",
-  "status": "12/8查核：獨立全現金；40檔掃描未完成，帳本唯讀",
-  "capital_usd": 300000,
-  "cash_usd": 300000,
-  "nav_usd": 300000,
-  "pnl_usd": 0,
-  "realized_pnl_usd": 0,
-  "unrealized_pnl_usd": 0,
-  "positions": [],
-  "pending_orders": [],
-  "latest_executions": [],
-  "scan_results": [
-    {
-      "ticker": "AMD",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "ASML",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "GEV",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "MSFT",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "AMZN",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "CRWD",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "GE",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "LMT",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "JNJ",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "GOOGL",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "CDNS",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "NET",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "NVDA",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "AAPL",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "AVGO",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "META",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "TSLA",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "ORCL",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "QCOM",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "PLD",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "MU",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "LIN",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "JPM",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "BAC",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "GS",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "V",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "MA",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "UNH",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "LLY",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "ABBV",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "XOM",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "CVX",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "COST",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "WMT",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "HD",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "MCD",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "CAT",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "HON",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "NEE",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    },
-    {
-      "ticker": "DUK",
-      "action": "NOT_EVALUATED_PERSISTENCE_BLOCKED",
-      "scanned": false,
-      "signal_matched": null,
-      "signal_session": null,
-      "expected_signal_session": "2026-12-07",
-      "decision_at": null,
-      "source_url": null,
-      "rule_checks": null,
-      "not_bought_reason": "12/8完整21日日K、公司行動及runner評估未完成；本機唯讀未保存輸入或決策。不是策略無買訊。"
-    }
-  ],
-  "universe_evaluation": {
-    "effective_at": "2026-11-13T15:52:05.661Z",
-    "revision": "2026-11-13-cross-sector-40-v1",
-    "selection_note": "前瞻固定的跨產業大型股觀察名單：保留原12檔，補充28檔常見美股標的，包括NVDA。這是人工擴大覆蓋的實驗名單，並非全市場市值或流動性排名；不依後續報酬增刪，不承諾充分分散。後續更動另存版本與實際生效時間。",
-    "tickers": [
-      "AMD",
-      "ASML",
-      "GEV",
-      "MSFT",
-      "AMZN",
-      "CRWD",
-      "GE",
-      "LMT",
-      "JNJ",
-      "GOOGL",
-      "CDNS",
-      "NET",
-      "NVDA",
-      "AAPL",
-      "AVGO",
-      "META",
-      "TSLA",
-      "ORCL",
-      "QCOM",
-      "PLD",
-      "MU",
-      "LIN",
-      "JPM",
-      "BAC",
-      "GS",
-      "V",
-      "MA",
-      "UNH",
-      "LLY",
-      "ABBV",
-      "XOM",
-      "CVX",
-      "COST",
-      "WMT",
-      "HD",
-      "MCD",
-      "CAT",
-      "HON",
-      "NEE",
-      "DUK"
-    ],
-    "as_of": "2026-12-08T15:08:13Z",
-    "coverage": {
-      "total": 40,
-      "scanned": 0,
-      "not_scanned": 40
-    },
-    "evaluation_type": "not-evaluated-persistence-blocked",
-    "evaluated_at": null,
-    "scanned_count": 0,
-    "universe_count": 40,
-    "signal_session": null,
-    "current_scan_completed": false,
-    "phase": "entry",
-    "expected_signal_session": "2026-12-07",
-    "market_closed": false
-  },
-  "performance": {
-    "return": 0,
-    "exposure": 0,
-    "closed_trade_count": 0,
-    "winning_trade_count": 0,
-    "win_rate": null,
-    "max_drawdown": null,
-    "sharpe": null
-  },
   "rules": {
     "strategy_kind": "rebound",
     "max_positions": 10,
@@ -642,1449 +77,64 @@
     "frozen_at": "2026-11-10T16:26:29.925Z",
     "note": "沿用建立角色前已保存12檔晨間觀察清單，只取股票名單，不沿用WATCH限制，不依後來報酬選股"
   },
-  "latest_report": "reports/trader-x-rebound-2026-12-08-entry-readonly-20261208150813.html",
-  "review": "維持獨立300000美元現金、無持股與pending。今日40檔完整日K、反彈條件與成交量雙來源核對尚未完成；signal_matched為null，不等於沒有買訊，也不繼承突破帳戶退出或股息。",
-  "valuation_note": "帳本估值截至2026-11-18正常盤收盤（21:00Z），不是12/8目前資產淨值。今日盤中快照只作風險診斷；未更新NAV、損益、現金或股份，未納入尚未入帳股息。",
-  "limitations": [
-    "12/8為正常交易日，本次完成有限唯讀查核，新增模擬成交0；未把網站更新當作交易完成。",
-    "本機檔案系統唯讀，未寫入health、行情原始檔、input、決策、pending或原子帳本。既有部位與現金未改。",
-    "NAV及損益沿用11/18帳本快照。12/8盤中價格分別標時間與來源，不是收盤績效；未入帳股息沒有加進NAV。",
-    "既有缺漏保留，12/7 entry及交易X review未找到正式完成紀錄。週末及11/26休市排除，11/27短盤仍計交易日。",
-    "歷史回測、SPY對照、Sharpe及完整收盤MDD尚未完成；執行中斷後的持股結果不能直接判定原策略有效或失效。",
-    "本機排程需要主機與app可執行並實際觸發。本次未改排程、首頁或Netlify；12/9台灣01:00尚未執行。",
-    "實際配置為已生效40檔觀察池，含NVDA；今日0/40完成正式掃描，signal_matched=null。兩X各自獨立資金，不混帳。",
-    "反彈帳戶全現金，沒有突破帳戶的股息、時間退出或持股風險；完整訊號尚未評估。"
-  ],
+  "planned_risk_usd": 0,
+  "version": "2026-12-10-entry-diagnostic-20261210150241-trader-x-rebound",
+  "updated_at": "2026-12-10T15:16:49Z",
+  "status": "12/10唯讀查核；正式記帳受阻，12/9交易已補發布",
+  "capital_usd": 300000,
+  "cash_usd": 300000,
+  "nav_usd": 300000,
+  "pnl_usd": 0,
+  "realized_pnl_usd": 0,
+  "unrealized_pnl_usd": 0,
+  "positions": [],
+  "pending_orders": [],
+  "latest_executions": [],
+  "trades": [],
+  "recent_executions": [],
+  "recent_execution_session": "2026-12-09",
+  "latest_report": "reports/trader-x-rebound-2026-12-10-entry-diagnostic-20261210150241.html",
+  "previous_trading_report": "reports/trader-x-rebound-2026-12-09-recovery-20261209150451.html",
+  "previous_trading_evaluated_at": "2026-12-09T15:16:37.858Z",
+  "previous_report": "reports/trader-x-rebound-2026-12-08-entry-readonly-20261208150813.html",
+  "review": "12/9 runner有執行，但40檔都缺少合格的第二來源成交量對照，因此有效訊號掃描為0/40；不是40檔都不符合。帳戶仍全現金30萬美元，零損益不能解讀成反彈策略勝過突破。需取得可核對的完整成交量資料後才能正式評估，不降低驗證條件湊成交。",
+  "scenario": {
+    "type": "forward-paper",
+    "note": "12/9正式成交另存歷史報告；12/10行情診斷未記帳"
+  },
+  "valuation_type": "intraday",
+  "valuation_session": "2026-12-10",
+  "valuation_retrieved_at": "2026-12-10T15:03:16Z",
+  "valuation_note": "現金及股數沿用12/9帳本；持股按12/10不同截點的延遲正常盤報價估值。此為唯讀參考，尚未寫回本機state，非收盤總報酬。",
   "operational_status": {
-    "status": "blocked-local-readonly",
-    "run_type": "regular-session-entry-readonly-diagnostic",
-    "market_date": "2026-12-08",
-    "schedule_phase": "entry",
-    "trigger_received_at": "2026-12-08T15:02:55.027Z",
-    "started_at": "2026-12-08T15:03:19Z",
-    "read_only_checks_completed_at": "2026-12-08T15:08:13Z",
-    "market_closed": false,
-    "market_holiday": null,
-    "early_close": false,
-    "normal_trading_applicable": true,
-    "regular_session_evaluation_required": true,
-    "local_health_recorded": false,
-    "scheduled_evaluation_completed": false,
-    "scheduled_review_completed": false,
-    "regular_session_evaluation_completed": false,
-    "evaluated_at": null,
-    "evaluation_completed_at": null,
+    "status": "readonly-diagnostic-ledger-blocked",
+    "started_at": "2026-12-10T15:02:41Z",
+    "triggered_at": "2026-12-10T15:02:03.628Z",
+    "evaluated_at": "2026-12-09T15:16:37.858Z",
+    "current_evaluation_completed_at": null,
+    "diagnostic_completed_at": "2026-12-10T15:16:49Z",
     "published_at": null,
     "pages_verified_at": null,
-    "current_run_trade_ledger_persisted": false,
-    "current_trade_intents_created": false,
-    "pending_created": false,
-    "new_execution_count": 0,
-    "open_at": "2026-12-08T14:30:00Z",
-    "close_at": "2026-12-08T21:00:00Z",
-    "last_completed_market_session": "2026-12-07",
-    "next_regular_open_at": "2026-12-09T14:30:00Z",
-    "calendar_source_url": "https://www.nyse.com/trade/hours-calendars",
-    "local_state_sha256": "6989e94f095360fbbf907390f3b3c9abb753e1db81bdb2152147f5a9d2de08eb",
-    "last_successful_operational_status": {
-      "status": "off-schedule-preopen-recovery",
-      "run_type": "off-schedule-recovery",
-      "schedule_phase": "entry",
-      "market_date": "2026-11-19",
-      "intended_market_session": "2026-11-18",
-      "regular_session": false,
-      "market_closed": false,
-      "trigger_received_at": "2026-11-18T19:14:56.554Z",
-      "recovery_evaluated_at": "2026-11-19T13:48:00.892Z",
-      "evaluated_at": "2026-11-16T15:29:52.574Z",
-      "last_regular_session_evaluation": {
-        "evaluated_at": "2026-11-16T15:29:52.574Z",
-        "report": "reports/trader-x-rebound-2026-11-16-entry-intent-20261116152952574-reviewed.html"
-      },
-      "scheduled_evaluation_completed": false,
-      "scheduled_review_completed": false,
-      "open_at": "2026-11-19T14:30:00.000Z",
-      "close_at": "2026-11-19T21:00:00.000Z",
-      "published_at": null,
-      "pages_verified_at": null
-    },
-    "previous_attempt": {
-      "version": "2026-12-07-entry-readonly-20261207150207-trader-x-rebound",
-      "report": "reports/trader-x-rebound-2026-12-07-entry-readonly-20261207150207.html",
-      "market_date": "2026-12-07",
-      "phase": "entry"
-    },
-    "previous_partial_run": {
-      "session": "2026-12-04",
-      "started_at": "2026-12-04T15:09:35.477Z",
-      "group_completed": false,
-      "xiao_c": {
-        "evaluation_recorded": true,
-        "evaluated_at": "2026-12-04T15:09:57.416Z",
-        "trade_count": 0,
-        "source_execution_allowed": false,
-        "original_0800_report": false,
-        "evidence_path": "outputs/xiao-c-sim/runs/20261204T150957416Z.json",
-        "evidence_sha256": "774fb7bab6a199920aa52cf0171dc4e15a29ad1ab95afc6f5f529a9c100884b2"
-      },
-      "da_c": {
-        "evaluation_recorded": false
-      },
-      "trader_x": {
-        "evaluation_recorded": false
-      },
-      "trader_x_rebound": {
-        "evaluation_recorded": false
-      },
-      "published": false,
-      "pages_verified": false,
-      "history_preparation_is_evaluation": false
-    },
-    "persistence_note": "時間欄位null表示本機正式帳本/health未完成；網站查核報告與交易完成分開。",
-    "previous_publication_late_verification": {
-      "github_commit": "dedb6661df21aa5fe8c19a14a8db64c78c5326de",
-      "github_actions_run_id": 47850110591,
-      "github_actions_conclusion": "success",
-      "github_actions_updated_at": "2026-12-07T15:07:47Z",
-      "verification_completed_at": "2026-12-08T15:07:21Z",
-      "github_data_verified": true,
-      "pages_data_and_reports_verified": true,
-      "verified_roles": [
-        "xiao-c",
-        "da-c",
-        "trader-x",
-        "trader-x-rebound"
-      ],
-      "ledger_completed": false,
-      "note": "12/7部署成功由12/8工作補確認；不回填昨日驗證時間，不代表交易記帳完成。"
-    }
+    "local_health_updated": false,
+    "publication_receipt": "reports/portfolio-run-20261210T150241.json"
   },
-  "planned_risk_usd": 0,
-  "strategy_comparison": {
-    "status": "updated",
-    "started_at": "2026-11-13T15:52:05.661Z",
-    "as_of": "2026-11-18T21:00:00.000Z",
-    "valuation_type": "close",
-    "note": "同一11/18 Close估值；從已封存共同基準NAV起算，原突破帳戶期初已有GE、反彈全現金，曝險不同。缺漏交易不回填，並非完整含息回測或風險調整後alpha。",
-    "accounts": [
-      {
-        "name": "順勢突破",
-        "href": "./trader-x.html",
-        "baseline_nav_usd": 299766.81194,
-        "nav_usd": 298856.698005,
-        "return_fraction": -0.0030360730366046917,
-        "exposure": 0.21374341089364265,
-        "valuation_at": "2026-11-18T21:00:00.000Z",
-        "position_count": 5,
-        "baseline_positions": [
-          {
-            "ticker": "GE",
-            "shares": 37,
-            "cost_usd": 12495.54306
-          }
-        ]
-      },
-      {
-        "name": "跌深反彈",
-        "href": "./trader-x-rebound.html",
-        "baseline_nav_usd": 300000,
-        "nav_usd": 300000,
-        "return_fraction": 0,
-        "exposure": 0,
-        "valuation_at": "2026-11-18T21:00:00.000Z",
-        "position_count": 0,
-        "baseline_positions": []
-      }
-    ]
-  },
-  "valuation_type": "close",
-  "valuation_session": "2026-11-18",
-  "valuation_ended_at": "2026-11-18T21:00:00.000Z",
-  "valuation_retrieved_at": "2026-11-19T13:47:19.941Z",
-  "previous_operational_report": "reports/trader-x-rebound-2026-11-26-review-closed-readonly-20261126170151.html",
-  "previous_trading_report": "reports/trader-x-rebound-2026-11-16-entry-intent-20261116152952574-reviewed.html",
-  "previous_trading_evaluated_at": "2026-11-16T15:29:52.574Z",
-  "last_completed_signal_evaluation": {
-    "as_of": "2026-11-16T15:29:52.574Z",
-    "session": "2026-11-16",
-    "signal_session": "2026-11-13",
-    "coverage": {
-      "total": 40,
-      "scanned": 31,
-      "not_scanned": 9
-    },
-    "scan_results": [
-      {
-        "ticker": "AAPL",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 356.27,
-            "prior20_high": 359.37,
-            "prior_close": 354.88,
-            "prior_high": 359.37,
-            "prior_drawdown_fraction": 0.012494086874252242,
-            "signal_volume": 40027467,
-            "prior20_average_volume": 48203269.4,
-            "atr14": 9.45571428571429,
-            "stop_distance": 18.91142857142858
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/aapl/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.884Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:AAPL:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "ABBV",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 295.03,
-            "prior20_high": 302.93,
-            "prior_close": 294.45,
-            "prior_high": 300.42,
-            "prior_drawdown_fraction": 0.027993265770970277,
-            "signal_volume": 3262104,
-            "prior20_average_volume": 5279490.05,
-            "atr14": 7.424285714285714,
-            "stop_distance": 14.848571428571429
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/abbv/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.412Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:ABBV:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "AMD",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 534.06,
-            "prior20_high": 594,
-            "prior_close": 585.3,
-            "prior_high": 594,
-            "prior_drawdown_fraction": 0.014646464646464685,
-            "signal_volume": 49387598,
-            "prior20_average_volume": 33352234.8,
-            "atr14": 47.88285714285713,
-            "stop_distance": 95.76571428571425
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": true
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/amd/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.613Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:AMD:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "AMZN",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 266.66,
-            "prior20_high": 275.34,
-            "prior_close": 267.44,
-            "prior_high": 273.6,
-            "prior_drawdown_fraction": 0.028691799230042725,
-            "signal_volume": 31148510,
-            "prior20_average_volume": 50501433.4,
-            "atr14": 10.745000000000001,
-            "stop_distance": 21.490000000000002
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/amzn/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.688Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:AMZN:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "ASML",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 1495.16,
-            "prior20_high": 1690.1,
-            "prior_close": 1497.12,
-            "prior_high": 1530.95,
-            "prior_drawdown_fraction": 0.11418259274599141,
-            "signal_volume": 1365713,
-            "prior20_average_volume": 1710262.8,
-            "atr14": 72.04285714285716,
-            "stop_distance": 144.08571428571432
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/asml/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.646Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:ASML:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "AVGO",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 347.01,
-            "prior20_high": 369.82,
-            "prior_close": 364.36,
-            "prior_high": 369.82,
-            "prior_drawdown_fraction": 0.014763939213671473,
-            "signal_volume": 31654184,
-            "prior20_average_volume": 26761205.8,
-            "atr14": 20.24785714285714,
-            "stop_distance": 40.49571428571428
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": true
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/avgo/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.938Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:AVGO:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "BAC",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 51.02,
-            "prior20_high": 53.03,
-            "prior_close": 50.51,
-            "prior_high": 50.93,
-            "prior_drawdown_fraction": 0.047520271544408854,
-            "signal_volume": 20008105,
-            "prior20_average_volume": 37279753.7,
-            "atr14": 1.1678571428571425,
-            "stop_distance": 2.335714285714285
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": true,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/bac/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.332Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:BAC:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "CAT",
-        "action": "NO_SIGNAL",
-        "reason": "收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 600.2,
-            "prior20_high": 745,
-            "prior_close": 605.28,
-            "prior_high": 613.57,
-            "prior_drawdown_fraction": 0.18754362416107384,
-            "signal_volume": 2293033,
-            "prior20_average_volume": 3857919.8,
-            "atr14": 31.68,
-            "stop_distance": 63.36
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": true,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/cat/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.488Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:CAT:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "CDNS",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 323.01,
-            "prior20_high": 348.8,
-            "prior_close": 333.32,
-            "prior_high": 334.55,
-            "prior_drawdown_fraction": 0.04438073394495423,
-            "signal_volume": 1547475,
-            "prior20_average_volume": 2454346.6,
-            "atr14": 15.315714285714279,
-            "stop_distance": 30.631428571428557
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/cdns/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.223Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:CDNS:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "COST",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 1106.21,
-            "prior20_high": 1102.84,
-            "prior_close": 1092.21,
-            "prior_high": 1102.84,
-            "prior_drawdown_fraction": 0.009638750861412193,
-            "signal_volume": 1875259,
-            "prior20_average_volume": 2385142.1,
-            "atr14": 21.573571428571395,
-            "stop_distance": 43.14714285714279
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": true,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/cost/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.416Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:COST:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "CRWD",
-        "action": "DATA_MISSING",
-        "reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "scanned": false,
-        "signal_matched": null,
-        "not_bought_reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": null,
-          "conditions": null
-        },
-        "source_url": "https://stockanalysis.com/stocks/crwd/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.700Z",
-        "signal_session": null,
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z"
-      },
-      {
-        "ticker": "CVX",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 219.89,
-            "prior20_high": 236.48,
-            "prior_close": 216.35,
-            "prior_high": 218.09,
-            "prior_drawdown_fraction": 0.08512347767253048,
-            "signal_volume": 7579317,
-            "prior20_average_volume": 8354024.3,
-            "atr14": 5.300714285714286,
-            "stop_distance": 10.601428571428572
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": true,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/cvx/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.438Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:CVX:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "DUK",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 129.16,
-            "prior20_high": 132.99,
-            "prior_close": 128.59,
-            "prior_high": 129.97,
-            "prior_drawdown_fraction": 0.033085194375517046,
-            "signal_volume": 7585597,
-            "prior20_average_volume": 4332090.6,
-            "atr14": 2.2635714285714266,
-            "stop_distance": 4.527142857142853
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": true
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/duk/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.994Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:DUK:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "GE",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 331.81,
-            "prior20_high": 343.59,
-            "prior_close": 330.86,
-            "prior_high": 343.59,
-            "prior_drawdown_fraction": 0.03704997235076679,
-            "signal_volume": 3375782,
-            "prior20_average_volume": 5656811.65,
-            "atr14": 11.715714285714276,
-            "stop_distance": 23.43142857142855
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/ge/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.715Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:GE:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "GEV",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 803.13,
-            "prior20_high": 951,
-            "prior_close": 818.49,
-            "prior_high": 842,
-            "prior_drawdown_fraction": 0.13933753943217664,
-            "signal_volume": 3002010,
-            "prior20_average_volume": 4287195.45,
-            "atr14": 62.68500000000002,
-            "stop_distance": 125.37000000000003
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/gev/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.658Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:GEV:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "GOOGL",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 295.77,
-            "prior20_high": 350.66,
-            "prior_close": 298.7,
-            "prior_high": 302.56,
-            "prior_drawdown_fraction": 0.14817772200992418,
-            "signal_volume": 30798617,
-            "prior20_average_volume": 40687928.95,
-            "atr14": 11.910714285714294,
-            "stop_distance": 23.821428571428587
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/googl/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.812Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:GOOGL:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "GS",
-        "action": "DATA_MISSING",
-        "reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "scanned": false,
-        "signal_matched": null,
-        "not_bought_reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": null,
-          "conditions": null
-        },
-        "source_url": "https://stockanalysis.com/stocks/gs/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.335Z",
-        "signal_session": null,
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z"
-      },
-      {
-        "ticker": "HD",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 348.69,
-            "prior20_high": 362.44,
-            "prior_close": 348.26,
-            "prior_high": 356.46,
-            "prior_drawdown_fraction": 0.039123717029025507,
-            "signal_volume": 4473578,
-            "prior20_average_volume": 4538944.95,
-            "atr14": 9.943571428571422,
-            "stop_distance": 19.887142857142845
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/hd/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.461Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:HD:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "HON",
-        "action": "DATA_MISSING",
-        "reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "scanned": false,
-        "signal_matched": null,
-        "not_bought_reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": null,
-          "conditions": null
-        },
-        "source_url": "https://stockanalysis.com/stocks/hon/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.515Z",
-        "signal_session": null,
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z"
-      },
-      {
-        "ticker": "JNJ",
-        "action": "DATA_MISSING",
-        "reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "scanned": false,
-        "signal_matched": null,
-        "not_bought_reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": null,
-          "conditions": null
-        },
-        "source_url": "https://stockanalysis.com/stocks/jnj/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.742Z",
-        "signal_session": null,
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z"
-      },
-      {
-        "ticker": "JPM",
-        "action": "DATA_MISSING",
-        "reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "scanned": false,
-        "signal_matched": null,
-        "not_bought_reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": null,
-          "conditions": null
-        },
-        "source_url": "https://stockanalysis.com/stocks/jpm/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.308Z",
-        "signal_session": null,
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z"
-      },
-      {
-        "ticker": "LIN",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 526.06,
-            "prior20_high": 533.39,
-            "prior_close": 522.49,
-            "prior_high": 530.2,
-            "prior_drawdown_fraction": 0.020435328746320702,
-            "signal_volume": 1251113,
-            "prior20_average_volume": 2091659.65,
-            "atr14": 9.922142857142868,
-            "stop_distance": 19.844285714285736
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/lin/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.303Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:LIN:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "LLY",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 1443.5,
-            "prior20_high": 1460,
-            "prior_close": 1427.28,
-            "prior_high": 1460,
-            "prior_drawdown_fraction": 0.0224109589041096,
-            "signal_volume": 2084331,
-            "prior20_average_volume": 3003239.65,
-            "atr14": 51.03142857142864,
-            "stop_distance": 102.06285714285728
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/lly/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.393Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:LLY:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "LMT",
-        "action": "DATA_MISSING",
-        "reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "scanned": false,
-        "signal_matched": null,
-        "not_bought_reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": null,
-          "conditions": null
-        },
-        "source_url": "https://stockanalysis.com/stocks/lmt/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.723Z",
-        "signal_session": null,
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z"
-      },
-      {
-        "ticker": "MA",
-        "action": "DATA_MISSING",
-        "reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "scanned": false,
-        "signal_matched": null,
-        "not_bought_reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": null,
-          "conditions": null
-        },
-        "source_url": "https://stockanalysis.com/stocks/ma/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.367Z",
-        "signal_session": null,
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z"
-      },
-      {
-        "ticker": "MCD",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 271.97,
-            "prior20_high": 283.53,
-            "prior_close": 273.63,
-            "prior_high": 279.8,
-            "prior_drawdown_fraction": 0.034916940006348485,
-            "signal_volume": 4672732,
-            "prior20_average_volume": 5643064.35,
-            "atr14": 7.028571428571423,
-            "stop_distance": 14.057142857142846
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/mcd/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.491Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:MCD:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "META",
-        "action": "NO_SIGNAL",
-        "reason": "成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 641.69,
-            "prior20_high": 738.49,
-            "prior_close": 623.61,
-            "prior_high": 630.32,
-            "prior_drawdown_fraction": 0.15556067109913474,
-            "signal_volume": 15150951,
-            "prior20_average_volume": 24035763.15,
-            "atr14": 20.958571428571435,
-            "stop_distance": 41.91714285714287
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": true,
-            "close_above_prior_high": true,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/meta/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.910Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:META:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "MSFT",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 523.88,
-            "prior20_high": 559.15,
-            "prior_close": 523,
-            "prior_high": 529.66,
-            "prior_drawdown_fraction": 0.06465170347849414,
-            "signal_volume": 26189242,
-            "prior20_average_volume": 26173095.2,
-            "atr14": 17.553571428571416,
-            "stop_distance": 35.10714285714283
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": true
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/msft/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.669Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:MSFT:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "MU",
-        "action": "NO_SIGNAL",
-        "reason": "收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 778.31,
-            "prior20_high": 990,
-            "prior_close": 798.44,
-            "prior_high": 799.7,
-            "prior_drawdown_fraction": 0.1934949494949494,
-            "signal_volume": 27921006,
-            "prior20_average_volume": 30791853.85,
-            "atr14": 64.86071428571428,
-            "stop_distance": 129.72142857142856
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": true,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/mu/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.253Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:MU:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "NEE",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 85.12,
-            "prior20_high": 90.04,
-            "prior_close": 85.29,
-            "prior_high": 87.08,
-            "prior_drawdown_fraction": 0.05275433140826302,
-            "signal_volume": 11748220,
-            "prior20_average_volume": 13410208.45,
-            "atr14": 1.7907142857142873,
-            "stop_distance": 3.5814285714285745
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/nee/history/",
-        "history_retrieved_at": "2026-11-16T15:28:10.042Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:NEE:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "NET",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 305.81,
-            "prior20_high": 337,
-            "prior_close": 318.5,
-            "prior_high": 322.61,
-            "prior_drawdown_fraction": 0.054896142433234374,
-            "signal_volume": 4172380,
-            "prior20_average_volume": 4304616.85,
-            "atr14": 22.731428571428577,
-            "stop_distance": 45.46285714285715
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/net/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.838Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:NET:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "NVDA",
-        "action": "NO_SIGNAL",
-        "reason": "收盤未嚴格高於前日最高價",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "收盤未嚴格高於前日最高價",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 162.85,
-            "prior20_high": 222.19,
-            "prior_close": 166.19,
-            "prior_high": 167.14,
-            "prior_drawdown_fraction": 0.2520365452990684,
-            "signal_volume": 365796552,
-            "prior20_average_volume": 196617350,
-            "atr14": 11.004999999999995,
-            "stop_distance": 22.00999999999999
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": true,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": true
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/nvda/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.863Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:NVDA:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "ORCL",
-        "action": "DATA_MISSING",
-        "reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "scanned": false,
-        "signal_matched": null,
-        "not_bought_reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": null,
-          "conditions": null
-        },
-        "source_url": "https://stockanalysis.com/stocks/orcl/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.987Z",
-        "signal_session": null,
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z"
-      },
-      {
-        "ticker": "PLD",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 128.67,
-            "prior20_high": 132.6,
-            "prior_close": 128.55,
-            "prior_high": 130.06,
-            "prior_drawdown_fraction": 0.030542986425339258,
-            "signal_volume": 2919092,
-            "prior20_average_volume": 3854756.05,
-            "atr14": 2.5214285714285745,
-            "stop_distance": 5.042857142857149
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/pld/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.281Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:PLD:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "QCOM",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 172.47,
-            "prior20_high": 185.59,
-            "prior_close": 177.14,
-            "prior_high": 183.4,
-            "prior_drawdown_fraction": 0.045530470391723754,
-            "signal_volume": 10425341,
-            "prior20_average_volume": 13859667.05,
-            "atr14": 10.49357142857143,
-            "stop_distance": 20.98714285714286
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/qcom/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.279Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:QCOM:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "TSLA",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 390.22,
-            "prior20_high": 414.23,
-            "prior_close": 397.45,
-            "prior_high": 401.22,
-            "prior_drawdown_fraction": 0.04050889602394814,
-            "signal_volume": 32392965,
-            "prior20_average_volume": 40913833.5,
-            "atr14": 18.162857142857153,
-            "stop_distance": 36.325714285714305
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/tsla/history/",
-        "history_retrieved_at": "2026-11-16T15:28:08.963Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:TSLA:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "UNH",
-        "action": "DATA_MISSING",
-        "reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "scanned": false,
-        "signal_matched": null,
-        "not_bought_reason": "反彈成交量跨來源比對缺少、未匹配或晚於決策，尚不可評估訊號",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": null,
-          "conditions": null
-        },
-        "source_url": "https://stockanalysis.com/stocks/unh/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.389Z",
-        "signal_session": null,
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z"
-      },
-      {
-        "ticker": "V",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 425.76,
-            "prior20_high": 442.23,
-            "prior_close": 420.31,
-            "prior_high": 430.18,
-            "prior_drawdown_fraction": 0.04956696741514599,
-            "signal_volume": 4642475,
-            "prior20_average_volume": 7084284.4,
-            "atr14": 10.373571428571422,
-            "stop_distance": 20.747142857142844
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/v/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.365Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:V:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "WMT",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 128.09,
-            "prior20_high": 131.82,
-            "prior_close": 126.19,
-            "prior_high": 127.66,
-            "prior_drawdown_fraction": 0.042709755727507126,
-            "signal_volume": 16639010,
-            "prior20_average_volume": 22018578.2,
-            "atr14": 3.0242857142857127,
-            "stop_distance": 6.048571428571425
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": true,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/wmt/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.466Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:WMT:2026-11-13:rebound15"
-      },
-      {
-        "ticker": "XOM",
-        "action": "NO_SIGNAL",
-        "reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "scanned": true,
-        "signal_matched": false,
-        "not_bought_reason": "前收較此前20日高點回落不足15%；收盤未嚴格高於前日最高價；成交量未達有效此前20日均量",
-        "rule_checks": {
-          "strategy_kind": "rebound",
-          "metrics": {
-            "signal_close": 170.59,
-            "prior20_high": 188.5,
-            "prior_close": 169.78,
-            "prior_high": 170.92,
-            "prior_drawdown_fraction": 0.09931034482758616,
-            "signal_volume": 11480103,
-            "prior20_average_volume": 14270890.15,
-            "atr14": 4.782142857142858,
-            "stop_distance": 9.564285714285717
-          },
-          "conditions": {
-            "prior_drawdown_at_least_15_percent": false,
-            "close_above_prior_high": false,
-            "positive_prior20_average_volume": true,
-            "volume_at_least_prior20_average": false
-          }
-        },
-        "source_url": "https://stockanalysis.com/stocks/xom/history/",
-        "history_retrieved_at": "2026-11-16T15:28:09.435Z",
-        "signal_session": "2026-11-13",
-        "expected_signal_session": "2026-11-13",
-        "decision_at": "2026-11-16T15:29:52.574Z",
-        "universe_effective_at": "2026-11-13T15:52:05.661Z",
-        "signal_id": "trader-x-rebound-v1:XOM:2026-11-13:rebound15"
-      }
-    ]
-  },
-  "trades": [],
-  "close_risk_reference_breaches": [],
-  "performance_data_as_of": "2026-11-18T21:00:00.000Z",
   "execution_failure": {
-    "code": "LOCAL_FILESYSTEM_READ_ONLY",
-    "observed_at": "2026-12-08T15:08:13Z",
-    "local_health_persisted": false,
-    "local_ledger_run": false,
-    "description": "今天正常盤已取得全部9檔持股報價；本機仍唯讀，不能保存原始輸入、health、意圖與原子帳本。沒有新成交或pending，不能把觸發條件與查價當作已下單。"
+    "code": "WORKSPACE_READ_ONLY",
+    "scope": "2026-12-10-ledger-and-health-write",
+    "message": "工作目錄唯讀，不能保存新意圖、成交或完成health；既有12/9成交不變。"
+  },
+  "performance": {
+    "return": 0,
+    "exposure": 0,
+    "closed_trade_count": 0,
+    "winning_trade_count": 0,
+    "win_rate": null,
+    "max_drawdown": null,
+    "sharpe": null
   },
   "missing_phase_audit": {
-    "as_of": "2026-12-08T15:08:13Z",
-    "last_completed_regular_evaluation": "2026-11-16",
+    "as_of": "2026-12-10T15:02:41Z",
+    "last_completed_regular_evaluation": "2026-12-09-runner-completed-scan-blocked",
     "entry_incomplete_dates": [
       "2026-11-17",
       "2026-11-18",
@@ -2099,7 +149,8 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
     "review_incomplete_dates": [
       "2026-11-16",
@@ -2116,7 +167,9 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
     ],
     "weekend_closed_dates": [
       "2026-11-21",
@@ -2136,155 +189,404 @@
     "next_review_completed": false,
     "older_gap_records_preserved_in_previous_reports": true,
     "current_review_persisted": false,
-    "current_entry_status": "open-readonly-diagnostic-completed-ledger-blocked",
+    "current_entry_status": "readonly-diagnostic-ledger-blocked",
     "current_day_classification": "regular-session-open",
     "partial_entry_dates": [],
-    "note": "列出未找到正式評估完成紀錄的交易日；12/7有已發布唯讀查核，但沒有正式帳本/runner完成紀錄。12/9台灣01:00尚未到期，不列漏跑。更早缺漏保留歷史紀錄。",
+    "note": "日期以美股交易日表示。12/9實際恢復成交已保存，延至12/10補發布；12/8、12/9交易X第二時段未找到正式完成紀錄。今日唯讀查核或網站發布不等於帳本評估完成，更早缺漏原樣保留。",
     "current_review_status": "upcoming-not-run",
-    "current_market_date": "2026-12-08",
-    "next_review_scheduled_taipei": "2026-12-09T01:00:00+08:00"
+    "current_market_date": "2026-12-10",
+    "next_review_scheduled_taipei": "2026-12-11T01:00:00+08:00"
   },
-  "risk_diagnostic": {
-    "as_of": "2026-12-08T15:08:13Z",
-    "market_closed": false,
-    "diagnostic_only": true,
-    "quote_session": "2026-12-08",
-    "quotes": [],
-    "nav_updated": false,
-    "original_raw_files_persisted": false,
-    "carried_forward": false,
-    "note": "本次首次取得的當日正常盤快照。分鐘精度，秒數未知，單一來源且不同時間；JNJ約30分鐘、CEG約24分鐘前。沒有持久化決策，因此全部不能作決策後成交價。",
-    "query_failures": []
+  "limitations": [
+    "僅為獨立虛擬帳戶。盤中延遲報價截點不同，不是同步收盤績效。",
+    "12/10工作目錄唯讀；可查核現有帳本及發布報告，但不能保存新意圖、成交或本機health完成時間。候選不是pending。",
+    "12/9成交在當日實際執行並保存，12/10補發布；沒有以後來行情回填漏跑時段。",
+    "佣金假設0、單邊不利滑價10bps；未完整建模稅費、現金利息與股息，損益不是完整含息總報酬。",
+    "前瞻模擬與歷史回測分開；尚無完整收盤最大回撤、Sharpe或SPY對照。漏跑與資料缺口影響結果。",
+    "本機排程需要主機與app可執行並實際觸發；本次不修改排程，不把23:00當成隔日01:00已完成。"
+  ],
+  "risk_diagnostic": [],
+  "source_state_sha256": "464fcb8937ad91d4e33c83a5488c3f442b45364a29c15b75e7e8492f65f455c9",
+  "run_kind": "entry-readonly-diagnostic",
+  "methodology": "前瞻紙上模擬；不回填缺漏成交",
+  "universe_evaluation": {
+    "evaluation_type": "diagnostic-only",
+    "tickers": [
+      "AMD",
+      "ASML",
+      "GEV",
+      "MSFT",
+      "AMZN",
+      "CRWD",
+      "GE",
+      "LMT",
+      "JNJ",
+      "GOOGL",
+      "CDNS",
+      "NET",
+      "NVDA",
+      "AAPL",
+      "AVGO",
+      "META",
+      "TSLA",
+      "ORCL",
+      "QCOM",
+      "PLD",
+      "MU",
+      "LIN",
+      "JPM",
+      "BAC",
+      "GS",
+      "V",
+      "MA",
+      "UNH",
+      "LLY",
+      "ABBV",
+      "XOM",
+      "CVX",
+      "COST",
+      "WMT",
+      "HD",
+      "MCD",
+      "CAT",
+      "HON",
+      "NEE",
+      "DUK"
+    ],
+    "signal_session": "2026-12-09",
+    "coverage": {
+      "total": 40,
+      "scanned": 0,
+      "not_scanned": 40
+    }
   },
-  "calendar_review_diagnostic": {
-    "as_of": "2026-12-08",
-    "checked_at": "2026-12-08T15:08:13Z",
-    "phase": "entry",
-    "market_closed": false,
-    "ledger_updated": false,
-    "holdings": [],
-    "note": "依交易所日曆含12/8當日推算，未改state持有天數；隔日01:00同屬12/8交易日，不加一天。大C20日為檢視，交易X10日為退出。",
-    "through_session": "2026-12-08",
-    "review_completed": false
-  },
+  "scan_results": [
+    {
+      "ticker": "AMD",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/amd/history/"
+    },
+    {
+      "ticker": "ASML",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/asml/history/"
+    },
+    {
+      "ticker": "GEV",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/gev/history/"
+    },
+    {
+      "ticker": "MSFT",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/msft/history/"
+    },
+    {
+      "ticker": "AMZN",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/amzn/history/"
+    },
+    {
+      "ticker": "CRWD",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/crwd/history/"
+    },
+    {
+      "ticker": "GE",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/ge/history/"
+    },
+    {
+      "ticker": "LMT",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/lmt/history/"
+    },
+    {
+      "ticker": "JNJ",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/jnj/history/"
+    },
+    {
+      "ticker": "GOOGL",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/googl/history/"
+    },
+    {
+      "ticker": "CDNS",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/cdns/history/"
+    },
+    {
+      "ticker": "NET",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/net/history/"
+    },
+    {
+      "ticker": "NVDA",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/nvda/history/"
+    },
+    {
+      "ticker": "AAPL",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/aapl/history/"
+    },
+    {
+      "ticker": "AVGO",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/avgo/history/"
+    },
+    {
+      "ticker": "META",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/meta/history/"
+    },
+    {
+      "ticker": "TSLA",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/tsla/history/"
+    },
+    {
+      "ticker": "ORCL",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/orcl/history/"
+    },
+    {
+      "ticker": "QCOM",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/qcom/history/"
+    },
+    {
+      "ticker": "PLD",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/pld/history/"
+    },
+    {
+      "ticker": "MU",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/mu/history/"
+    },
+    {
+      "ticker": "LIN",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/lin/history/"
+    },
+    {
+      "ticker": "JPM",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/jpm/history/"
+    },
+    {
+      "ticker": "BAC",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/bac/history/"
+    },
+    {
+      "ticker": "GS",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/gs/history/"
+    },
+    {
+      "ticker": "V",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/v/history/"
+    },
+    {
+      "ticker": "MA",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/ma/history/"
+    },
+    {
+      "ticker": "UNH",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/unh/history/"
+    },
+    {
+      "ticker": "LLY",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/lly/history/"
+    },
+    {
+      "ticker": "ABBV",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/abbv/history/"
+    },
+    {
+      "ticker": "XOM",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/xom/history/"
+    },
+    {
+      "ticker": "CVX",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/cvx/history/"
+    },
+    {
+      "ticker": "COST",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/cost/history/"
+    },
+    {
+      "ticker": "WMT",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/wmt/history/"
+    },
+    {
+      "ticker": "HD",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/hd/history/"
+    },
+    {
+      "ticker": "MCD",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/mcd/history/"
+    },
+    {
+      "ticker": "CAT",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/cat/history/"
+    },
+    {
+      "ticker": "HON",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/hon/history/"
+    },
+    {
+      "ticker": "NEE",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/nee/history/"
+    },
+    {
+      "ticker": "DUK",
+      "scanned": false,
+      "signal_matched": null,
+      "not_bought_reason": "尚未完成合格第二來源成交量對照；本次無正式記帳",
+      "source_url": "https://stockanalysis.com/stocks/duk/history/"
+    }
+  ],
   "entry_phase_status": {
+    "session": "2026-12-10",
     "phase": "entry",
-    "status": "open-readonly-diagnostic-completed-ledger-blocked",
-    "scheduled_taipei": "2026-12-08T23:00:00+08:00",
-    "trigger_received_at": "2026-12-08T15:02:55.027Z",
-    "started_at": "2026-12-08T15:03:19Z",
-    "market_date": "2026-12-08",
-    "market_closed": false,
-    "read_only_check_completed": true,
-    "read_only_checks_completed_at": "2026-12-08T15:08:13Z",
-    "completed": false,
-    "evaluation_completed_at": null,
-    "published_at": null,
-    "pages_verified_at": null,
-    "local_health_recorded": false,
-    "ledger_persisted": false,
-    "new_execution_count": 0,
-    "pending_created": false,
-    "report": "reports/trader-x-rebound-2026-12-08-entry-readonly-20261208150813.html",
-    "note": "保留既有review_phase_status；本次不是隔日01:00工作。"
+    "status": "diagnostic-only-ledger-blocked"
   },
   "review_phase_status": {
+    "session": "2026-12-10",
     "phase": "review",
-    "status": "closed-readonly-check-completed-ledger-blocked",
-    "scheduled_taipei": "2026-12-07T01:00:00+08:00",
-    "trigger_received_at": "2026-12-06T16:57:49.250Z",
-    "review_started_at": "2026-12-06T16:58:03Z",
-    "market_date": "2026-12-06",
-    "market_closed": true,
-    "read_only_check_completed": true,
-    "read_only_checks_completed_at": "2026-12-06T17:00:25Z",
-    "completed": false,
-    "evaluation_completed_at": null,
-    "published_at": null,
-    "pages_verified_at": null,
-    "local_health_recorded": false,
-    "ledger_persisted": false,
-    "new_execution_count": 0,
-    "pending_created": false,
-    "report": "reports/trader-x-rebound-2026-12-07-review-closed-20261206170025.html",
-    "note": "週末唯讀查核完成；帳本runner與本機health仍受限，不能標正式買賣評估或整個排程已完成。前晚entry紀錄完整保留。"
+    "status": "upcoming-not-run"
   },
-  "previous_review_phase_status": {
-    "phase": "review",
-    "status": "started-readonly-not-completed",
-    "scheduled_taipei": "2026-12-06T01:00:00+08:00",
-    "trigger_received_at": "2026-12-05T17:02:00.155Z",
-    "review_started_at": "2026-12-05T17:02:11Z",
-    "market_date": "2026-12-05",
-    "market_closed": true,
-    "completed": false,
-    "evaluation_completed_at": null,
-    "local_health_recorded": false,
-    "ledger_persisted": false,
-    "new_execution_count": 0,
-    "pending_created": false,
-    "recorded_at": "2026-12-06T14:58:38Z",
-    "report": "reports/trader-x-rebound-2026-12-06-review-incomplete-recorded-20261206145838.html",
-    "note": "01:00觸發後只完成讀取；尚未完成評估/報告/發布時，時鐘已到12/6晚間。本紀錄由當前c工作補記，不宣稱01:00準時完成。"
-  },
-  "corporate_action_diagnostic": {
-    "as_of": "2026-11-24",
-    "diagnostic_only": true,
-    "actions": [],
-    "gross_qualified_unbooked_usd": 0,
-    "cash_credited": false,
-    "receivable_recorded_in_ledger": false,
-    "included_in_nav": false,
-    "stop_or_cost_adjusted": false,
-    "note": "本帳戶沒有持股，沒有已識別股息權益。",
-    "checked_at": "2026-12-05T15:05:03Z",
-    "not_reverified_from_issuer_today": true
-  },
-  "last_open_market_risk_diagnostic": {
-    "as_of": "2026-12-08T15:08:13Z",
-    "market_closed": false,
-    "diagnostic_only": true,
-    "quote_session": "2026-12-08",
-    "quotes": [],
-    "nav_updated": false,
-    "original_raw_files_persisted": false,
-    "carried_forward": false,
-    "note": "本次首次取得的當日正常盤快照。分鐘精度，秒數未知，單一來源且不同時間；JNJ約30分鐘、CEG約24分鐘前。沒有持久化決策，因此全部不能作決策後成交價。",
-    "query_failures": []
-  },
-  "previous_report": "reports/trader-x-rebound-2026-12-07-entry-readonly-20261207150207.html",
-  "previous_risk_diagnostic": {
-    "as_of": "2026-12-07T15:02:07Z",
-    "market_closed": false,
-    "diagnostic_only": true,
-    "quote_session": "2026-12-07",
-    "quotes": [],
-    "nav_updated": false,
-    "original_raw_files_persisted": false,
-    "carried_forward": false,
-    "note": "首次讀到的當日正常盤快照；時間僅到分鐘，秒數未知，單一來源且可能延遲。本次沒有持久化決策，因此均不是合格決策後成交價。缺當日正常盤報價以null明示，不以盤前或12/4收盤替代。",
-    "query_failures": []
-  },
-  "previous_report_revision": "2026-12-07-entry-readonly-20261207150207-trader-x-rebound",
-  "previous_entry_phase_status": {
-    "phase": "entry",
-    "status": "open-readonly-diagnostic-completed-ledger-blocked",
-    "scheduled_taipei": "2026-12-07T23:00:00+08:00",
-    "trigger_received_at": "2026-12-07T14:56:06.084Z",
-    "started_at": "2026-12-07T14:56:20Z",
-    "market_date": "2026-12-07",
-    "market_closed": false,
-    "read_only_check_completed": true,
-    "read_only_checks_completed_at": "2026-12-07T15:02:07Z",
-    "completed": false,
-    "evaluation_completed_at": null,
-    "published_at": null,
-    "pages_verified_at": null,
-    "local_health_recorded": false,
-    "ledger_persisted": false,
-    "new_execution_count": 0,
-    "pending_created": false,
-    "report": "reports/trader-x-rebound-2026-12-07-entry-readonly-20261207150207.html",
-    "note": "保留既有review_phase_status；本次不是隔日01:00工作。"
+  "strategy_comparison": {
+    "status": "updated",
+    "started_at": "2026-11-13T15:52:05.661Z",
+    "as_of": "2026-12-10T15:03:16Z",
+    "valuation_type": "intraday",
+    "note": "共同起點不同曝險：突破含GE期初持股，反彈從全現金開始。本次為唯讀盤中估值；存在漏跑、股息未入帳及反彈成交量驗證缺口，不能據此判定策略優劣。",
+    "accounts": [
+      {
+        "name": "順勢突破",
+        "href": "./trader-x.html",
+        "baseline_nav_usd": 299766.81194,
+        "nav_usd": 296959.968915,
+        "return_fraction": -0.009363421543682526,
+        "exposure": 0.03606735291336767,
+        "valuation_at": "2026-12-10T15:03:16Z",
+        "position_count": 1,
+        "baseline_positions": [
+          {
+            "ticker": "GE",
+            "shares": 37,
+            "cost_usd": 12495.54306
+          }
+        ]
+      },
+      {
+        "name": "跌深反彈",
+        "href": "./trader-x-rebound.html",
+        "baseline_nav_usd": 300000,
+        "nav_usd": 300000,
+        "return_fraction": 0,
+        "exposure": 0,
+        "valuation_at": "2026-12-10T15:03:16Z",
+        "position_count": 0,
+        "baseline_positions": []
+      }
+    ]
   }
 }

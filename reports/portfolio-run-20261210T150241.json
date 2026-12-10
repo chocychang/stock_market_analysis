@@ -1,0 +1,48 @@
+{
+  "run_id": "20261210T150241",
+  "triggered_at": "2026-12-10T15:02:03.628Z",
+  "started_at": "2026-12-10T15:02:41Z",
+  "phase": "entry",
+  "session": "2026-12-10",
+  "diagnostic_completed_at": "2026-12-10T15:16:49Z",
+  "evaluation_completed_at": null,
+  "published_at": null,
+  "pages_verified_at": null,
+  "local_health_updated": false,
+  "local_health_failure": "WORKSPACE_READ_ONLY",
+  "publication_status": "awaiting-publication-verification",
+  "accounts": {
+    "xiao-c": {
+      "version": "2026-12-10-entry-diagnostic-20261210150241-xiao-c",
+      "last_saved_evaluation_at": "2026-12-09T15:04:51.098Z",
+      "current_evaluation_completed_at": null,
+      "diagnostic_completed_at": "2026-12-10T15:16:49Z",
+      "published_at": null,
+      "pages_verified_at": null
+    },
+    "da-c": {
+      "version": "2026-12-10-entry-diagnostic-20261210150241-da-c",
+      "last_saved_evaluation_at": "2026-12-09T15:17:36.621Z",
+      "current_evaluation_completed_at": null,
+      "diagnostic_completed_at": "2026-12-10T15:16:49Z",
+      "published_at": null,
+      "pages_verified_at": null
+    },
+    "trader-x": {
+      "version": "2026-12-10-entry-diagnostic-20261210150241-trader-x",
+      "last_saved_evaluation_at": "2026-12-09T15:16:37.858Z",
+      "current_evaluation_completed_at": null,
+      "diagnostic_completed_at": "2026-12-10T15:16:49Z",
+      "published_at": null,
+      "pages_verified_at": null
+    },
+    "trader-x-rebound": {
+      "version": "2026-12-10-entry-diagnostic-20261210150241-trader-x-rebound",
+      "last_saved_evaluation_at": "2026-12-09T15:16:37.858Z",
+      "current_evaluation_completed_at": null,
+      "diagnostic_completed_at": "2026-12-10T15:16:49Z",
+      "published_at": null,
+      "pages_verified_at": null
+    }
+  }
+}
