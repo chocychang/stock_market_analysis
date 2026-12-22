@@ -1,8 +1,9 @@
 {
+  "schema_version": 1,
+  "version": "2026-12-22-entry-diagnostic-20261222T145829-xiao-c",
+  "updated_at": "2026-12-22T15:01:51Z",
   "name": "小C",
-  "version": "2026-12-10-entry-diagnostic-20261210150241-xiao-c",
-  "updated_at": "2026-12-10T15:16:49Z",
-  "status": "12/10唯讀查核；正式記帳受阻，12/9交易已補發布",
+  "status": "12/22唯讀查核完成，正式記帳受阻",
   "capital_usd": 300000,
   "cash_usd": 300000,
   "nav_usd": 300000,
@@ -12,47 +13,19 @@
   "positions": [],
   "pending_orders": [],
   "latest_executions": [],
-  "trades": [],
-  "recent_executions": [],
-  "recent_execution_session": "2026-12-09",
-  "latest_report": "reports/xiao-c-2026-12-10-entry-diagnostic-20261210150241.html",
   "previous_trading_report": "reports/xiao-c-2026-12-09-recovery-20261209150451.html",
   "previous_trading_evaluated_at": "2026-12-09T15:04:51.098Z",
-  "previous_report": "reports/xiao-c-2026-12-08-entry-readonly-20261208150813.html",
-  "review": "12/9正式評估及12/10晨報均為12檔WATCH，沒有符合條件的開盤買單。零損益來自全現金，不能當作選股能力的證明；與已承擔股價風險的大C、交易X比較時需同時看曝險。",
-  "scenario": {
-    "type": "forward-paper",
-    "note": "12/9正式成交另存歷史報告；12/10行情診斷未記帳"
-  },
+  "recent_execution_session": "2026-12-09",
+  "recent_executions": [],
+  "previous_report": "reports/xiao-c-2026-12-10-entry-diagnostic-20261210150241.html",
+  "latest_report": "reports/xiao-c-2026-12-22-entry-diagnostic-20261222T145829.html",
+  "review": "本機未找到12/22開盤前封存的晨間訊號，GitHub主分支也沒有當日晨報封存。12/11以前的封存不可用來補開盤交易。帳戶仍是全現金，12/22無法完成正式評估。",
   "valuation_type": "intraday",
-  "valuation_session": "2026-12-10",
-  "valuation_retrieved_at": "2026-12-10T15:03:16Z",
-  "valuation_note": "現金及股數沿用12/9帳本；持股按12/10不同截點的延遲正常盤報價估值。此為唯讀參考，尚未寫回本機state，非收盤總報酬。",
-  "operational_status": {
-    "status": "readonly-diagnostic-ledger-blocked",
-    "started_at": "2026-12-10T15:02:41Z",
-    "triggered_at": "2026-12-10T15:02:03.628Z",
-    "evaluated_at": "2026-12-09T15:04:51.098Z",
-    "current_evaluation_completed_at": null,
-    "diagnostic_completed_at": "2026-12-10T15:16:49Z",
-    "published_at": null,
-    "pages_verified_at": null,
-    "local_health_updated": false,
-    "publication_receipt": "reports/portfolio-run-20261210T150241.json"
-  },
-  "execution_failure": {
-    "code": "WORKSPACE_READ_ONLY",
-    "scope": "2026-12-10-ledger-and-health-write",
-    "message": "工作目錄唯讀，不能保存新意圖、成交或完成health；既有12/9成交不變。"
-  },
-  "performance": {
-    "return": 0,
-    "exposure": 0,
-    "max_drawdown": null,
-    "sharpe": null
-  },
+  "valuation_session": "2026-12-22",
+  "valuation_retrieved_at": null,
+  "valuation_note": "持股按12/22正常盤分鐘報價估值。現金與股數沿用既有帳本，各股估值時間不同。",
   "missing_phase_audit": {
-    "as_of": "2026-12-10T15:02:41Z",
+    "as_of": "2026-12-22T15:01:51Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -68,7 +41,15 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21"
     ],
     "review_incomplete_dates": [],
     "weekend_closed_dates": [
@@ -77,7 +58,11 @@
       "2026-11-28",
       "2026-11-29",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-19",
+      "2026-12-20"
     ],
     "holiday_closed_dates": [
       {
@@ -94,163 +79,44 @@
       "2026-12-04"
     ],
     "current_review_persisted": false,
-    "note": "日期以美股交易日表示。12/9實際恢復成交已保存，延至12/10補發布；12/8、12/9交易X第二時段未找到正式完成紀錄。今日唯讀查核或網站發布不等於帳本評估完成，更早缺漏原樣保留。",
-    "current_market_date": "2026-12-10",
+    "note": "缺漏以未找到本機完成紀錄判定。已發布的唯讀查核不算完成正式評估。",
+    "current_market_date": "2026-12-22",
     "current_review_status": "not-applicable",
     "next_review_scheduled_taipei": null
   },
-  "limitations": [
-    "僅為獨立虛擬帳戶。盤中延遲報價截點不同，不是同步收盤績效。",
-    "12/10工作目錄唯讀；可查核現有帳本及發布報告，但不能保存新意圖、成交或本機health完成時間。候選不是pending。",
-    "12/9成交在當日實際執行並保存，12/10補發布；沒有以後來行情回填漏跑時段。",
-    "佣金假設0、單邊不利滑價10bps；未完整建模稅費、現金利息與股息，損益不是完整含息總報酬。",
-    "前瞻模擬與歷史回測分開；尚無完整收盤最大回撤、Sharpe或SPY對照。漏跑與資料缺口影響結果。",
-    "本機排程需要主機與app可執行並實際觸發；本次不修改排程，不把23:00當成隔日01:00已完成。"
-  ],
-  "risk_diagnostic": [],
-  "source_state_sha256": "c808895fd81d4c2b7d3ae556754d612689a3f4d4f844ba9e7dd11f97af692950",
-  "run_kind": "entry-readonly-diagnostic",
-  "methodology": "前瞻紙上模擬；不回填缺漏成交",
-  "morning_signal_diagnostic": {
-    "signal": {
-      "keys": [
-        "schema_version",
-        "session_date",
-        "signal_published_at_local",
-        "frozen_at",
-        "source_commit",
-        "source_content_sha",
-        "source_sha256",
-        "pre_open_archive",
-        "missed_preopen",
-        "execution_allowed",
-        "market_session",
-        "market_closed",
-        "market_closed_note",
-        "session_is_trading_day",
-        "calendar_holiday",
-        "regular_session_open_now",
-        "regular_open_at",
-        "regular_close_at",
-        "regular_open_at_local",
-        "overnight_starts_at_local",
-        "next_eligible_session",
-        "source_archive",
-        "config",
-        "data_as_of",
-        "expiry",
-        "report_type",
-        "sources",
-        "information_cutoff",
-        "report_generated_at_local",
-        "report_published_at_local",
-        "routine_scheduled_run",
-        "triggered_at_utc",
-        "retrospective",
-        "not_an_original_signal",
-        "calendar_source",
-        "extended_session_source",
-        "signals"
-      ],
-      "session_date": "2026-12-10",
-      "source_commit": "c3637b7a86e47ce4cb65cad14d0eb3fb8c4a02d8",
-      "source_archive": "archives/2026-12-10-morning.html",
-      "source_content_sha": "7de290d5bcdbd3ad63117fede8a0934dc0d680f9",
-      "execution_allowed": false,
-      "pre_open_archive": true,
-      "frozen_at": "2026-12-10T00:15:08.298116+00:00",
-      "signal_published_at_local": "2026-12-10T08:15:08.298116+08:00",
-      "signals": [
-        {
-          "ticker": "AMD",
-          "signal": "WATCH",
-          "conditions_verified": false
-        },
-        {
-          "ticker": "ASML",
-          "signal": "WATCH",
-          "conditions_verified": false
-        },
-        {
-          "ticker": "GEV",
-          "signal": "WATCH",
-          "conditions_verified": false
-        },
-        {
-          "ticker": "MSFT",
-          "signal": "WATCH",
-          "conditions_verified": false
-        },
-        {
-          "ticker": "AMZN",
-          "signal": "WATCH",
-          "conditions_verified": false
-        },
-        {
-          "ticker": "CRWD",
-          "signal": "WATCH",
-          "conditions_verified": false
-        },
-        {
-          "ticker": "GE",
-          "signal": "WATCH",
-          "conditions_verified": false
-        },
-        {
-          "ticker": "LMT",
-          "signal": "WATCH",
-          "conditions_verified": false
-        },
-        {
-          "ticker": "JNJ",
-          "signal": "WATCH",
-          "conditions_verified": false
-        },
-        {
-          "ticker": "GOOGL",
-          "signal": "WATCH",
-          "conditions_verified": false
-        },
-        {
-          "ticker": "CDNS",
-          "signal": "WATCH",
-          "conditions_verified": false
-        },
-        {
-          "ticker": "NET",
-          "signal": "WATCH",
-          "conditions_verified": false
-        }
-      ]
-    },
-    "archive": {
-      "git_blob_sha": "7de290d5bcdbd3ad63117fede8a0934dc0d680f9",
-      "links": [
-        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-        "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
-        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-        "https://www.gevernova.com/news/press-releases/ge-vernova-modernize-shin-oita-power-station-advanced-gas-turbine-technology-japan",
-        "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch",
-        "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
-        "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-participate-upcoming-investor-conferences-8",
-        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-        "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-participate-upcoming-investor-conferences-8",
-        "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch",
-        "https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/",
-        "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
-        "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
-        "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
-        "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
-        "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial/",
-        "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-participate-upcoming-investor-conferences-8",
-        "https://www.sec.gov/Archives/edgar/data/40545/000004054526000063/ge3q2026earningsrelease.htm",
-        "https://www.jnj.com/media-center/press-releases/johnson-johnsons-2026-enterprise-business-review-ceo-and-cfo-opening-remarks",
-        "https://www.cloudflare.com/es-la/press/press-releases/2026/cloudflare-announces-third-quarter-2026-financial-results/"
-      ]
-    }
+  "operation_phase": "entry",
+  "operational_status": {
+    "status": "readonly-diagnostic-ledger-blocked",
+    "started_at": "2026-12-22T14:58:29Z",
+    "diagnostic_completed_at": "2026-12-22T15:01:51Z",
+    "evaluated_at": "2026-12-09T15:04:51.098Z",
+    "current_evaluation_completed_at": null,
+    "published_at": null,
+    "pages_verified_at": null,
+    "local_health_updated": false
   },
-  "signal_archive_valid": true,
+  "performance": {
+    "return": 0,
+    "exposure": 0,
+    "max_drawdown": null,
+    "sharpe": null
+  },
+  "execution_failure": {
+    "code": "WORKSPACE_READ_ONLY",
+    "scope": "ledger-and-health",
+    "message": "工作目錄唯讀，未保存新意圖、成交或本機健康紀錄"
+  },
+  "limitations": [
+    "僅紙上前瞻模擬。",
+    "盤中估值與收盤績效分開。成交成本模型為10bps單邊不利滑價及0美元佣金。",
+    "尚無完整股息入帳、歷史回測、SPY比較、收盤最大回撤或Sharpe。"
+  ],
+  "signal_archive_valid": false,
   "source_execution_allowed": false,
-  "source_commit": "c3637b7a86e47ce4cb65cad14d0eb3fb8c4a02d8"
+  "morning_signal_diagnostic": {
+    "session": "2026-12-22",
+    "local_signal_found": false,
+    "github_archive_found": false,
+    "reason": "無當日開盤前封存證據"
+  }
 }
