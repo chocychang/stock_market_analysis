@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "version": "2026-12-23-entry-diagnostic-20261223T150121-trader-x",
-  "updated_at": "2026-12-23T15:04:02Z",
+  "version": "2026-12-23-review-diagnostic-20261224T0100-trader-x",
+  "updated_at": "2026-12-23T17:00:08Z",
   "name": "交易X",
-  "status": "12/23唯讀查核完成，正式記帳受阻",
+  "status": "01:00唯讀查核完成，正式記帳受阻",
   "capital_usd": 300000,
   "cash_usd": 286249.408915,
-  "nav_usd": 297938.20891499997,
-  "pnl_usd": -2061.7910850000335,
+  "nav_usd": 297873.408915,
+  "pnl_usd": -2126.591085000022,
   "realized_pnl_usd": -3187.398445,
-  "unrealized_pnl_usd": 1125.60736,
+  "unrealized_pnl_usd": 1060.8073600000007,
   "positions": [
     {
       "ticker": "META",
       "shares": 16,
       "average_cost": 660.19954,
       "cost_usd": 10563.19264,
-      "mark_price": 730.55,
-      "mark_at": "2026-12-23T14:36:00Z",
-      "retrieved_at": "2026-12-23T15:01:40Z",
+      "mark_price": 726.5,
+      "mark_at": "2026-12-23T16:37:00Z",
+      "retrieved_at": "2026-12-23T17:00:08Z",
       "source_url": "https://stockanalysis.com/stocks/meta/",
       "timestamp_precision": "minute",
-      "market_value_usd": 11688.8,
-      "unrealized_pnl_usd": 1125.60736,
+      "market_value_usd": 11624,
+      "unrealized_pnl_usd": 1060.8073600000007,
       "stop_reference": 607.1681114285713,
       "target_reference": 766.2623971428569,
       "partial_profit_taken": null,
@@ -239,15 +239,15 @@
       "planned_risk_usd": 858.21754693
     }
   ],
-  "previous_report": "reports/trader-x-2026-12-22-review-diagnostic-20261223T0100.html",
-  "latest_report": "reports/trader-x-2026-12-23-entry-diagnostic-20261223T150121.html",
-  "review": "META仍持有16股，今日為第11個美股交易日，已逾10日退出上限。本機唯讀，未建立退出委託。730.55美元為盤中參考價。12/22收盤的40檔單一來源初查中，只有AMZN收盤272.83高於前20日最高270.20。供應商列出的最近拆股日是2022/6/6，價格口徑第二來源未完成核對，未建立買單。先前執行中斷造成持有期超標，後續結果會受到延遲退出影響。",
+  "previous_report": "reports/trader-x-2026-12-23-entry-diagnostic-20261223T150121.html",
+  "latest_report": "reports/trader-x-2026-12-23-review-diagnostic-20261224T0100.html",
+  "review": "META 16股在同一美股交易日仍為持有第11日，已超過10日退出上限。工作目錄唯讀，未保存模擬賣單。40檔初查僅AMZN收盤272.83高於前20日高點270.20，仍缺合格第二來源價格核對。兩個帳戶均未使用12/22訊號。",
   "valuation_type": "intraday",
   "valuation_session": "2026-12-23",
-  "valuation_retrieved_at": "2026-12-23T15:01:40Z",
-  "valuation_note": "現金與持股沿用本機帳本。持股以12/23正常盤分鐘報價估值，收盤參考值另列於日報。",
+  "valuation_retrieved_at": "2026-12-23T17:00:08Z",
+  "valuation_note": "沿用原帳本現金與持股。盤中參考價只供估值；收盤參考值另列。",
   "missing_phase_audit": {
-    "as_of": "2026-12-23T15:04:02Z",
+    "as_of": "2026-12-23T17:00:08Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -328,28 +328,31 @@
     "current_entry_status": "readonly-diagnostic-ledger-blocked",
     "current_day_classification": "regular-session-open",
     "partial_entry_dates": [],
-    "note": "缺漏依本機正式完成紀錄判定。12/22兩時段有唯讀查核，無正式記帳完成紀錄。",
-    "current_review_status": "upcoming-not-run",
+    "note": "本日23:00與01:00各自留下唯讀報告，本機沒有兩時段的正式完成紀錄。",
+    "current_review_status": "readonly-diagnostic-ledger-blocked",
     "current_market_date": "2026-12-23",
     "next_review_scheduled_taipei": "2026-12-24T01:00:00+08:00"
   },
-  "operation_phase": "entry",
+  "operation_phase": "review",
   "operational_status": {
     "status": "readonly-diagnostic-ledger-blocked",
-    "phase": "entry",
+    "phase": "review",
     "session": "2026-12-23",
-    "started_at": "2026-12-23T15:01:21Z",
-    "triggered_at": "2026-12-23T15:01:04.312Z",
-    "diagnostic_completed_at": "2026-12-23T15:04:02Z",
+    "started_at": "2026-12-23T17:00:06Z",
+    "triggered_at": "2026-12-23T16:58:06.007Z",
+    "diagnostic_completed_at": "2026-12-23T17:00:08Z",
     "current_evaluation_completed_at": null,
     "evaluated_at": "2026-12-09T15:16:37.858Z",
     "published_at": null,
     "pages_verified_at": null,
-    "local_health_updated": false
+    "local_health_updated": false,
+    "review_started_at": "2026-12-23T17:00:06Z",
+    "precheck_started_at": "2026-12-23T16:58:21Z",
+    "evaluation_completed_at": null
   },
   "performance": {
-    "return": -0.006872636950000066,
-    "exposure": 0.03923229599374663,
+    "return": -0.007088636950000073,
+    "exposure": 0.03902328859209108,
     "closed_trade_count": 5,
     "winning_trade_count": 1,
     "win_rate": 0.2,
@@ -1226,7 +1229,9 @@
     "limitations": [
       "價格與拆股第二來源未完成交叉核對。",
       "反彈缺合格第二來源成交量。"
-    ]
+    ],
+    "review_recomputed_at": "2026-12-23T17:00:08Z",
+    "evidence_reused_from": "reports/trader-x-2026-12-23-entry-diagnostic-20261223T150121.html"
   },
   "entry_phase_status": {
     "session": "2026-12-23",
@@ -1235,9 +1240,12 @@
     "diagnostic_completed_at": "2026-12-23T15:04:02Z"
   },
   "review_phase_status": {
-    "session": "2026-12-23",
     "phase": "review",
-    "status": "upcoming-not-run"
+    "session": "2026-12-23",
+    "status": "diagnostic-only-ledger-blocked",
+    "started_at": "2026-12-23T17:00:06Z",
+    "diagnostic_completed_at": "2026-12-23T17:00:08Z",
+    "entry_report": "reports/trader-x-2026-12-23-entry-diagnostic-20261223T150121.html"
   },
   "exit_diagnostic": {
     "ticker": "META",
@@ -1246,9 +1254,9 @@
     "rule": "TIME_EXIT",
     "decision_at": null,
     "recorded_pending": false,
-    "reference_price": 730.55,
-    "quote_at": "2026-12-23T14:36:00Z",
-    "retrieved_at": "2026-12-23T15:01:40Z",
+    "reference_price": 726.5,
+    "quote_at": "2026-12-23T16:37:00Z",
+    "retrieved_at": "2026-12-23T17:00:08Z",
     "source_url": "https://stockanalysis.com/stocks/meta/",
     "corporate_action": {
       "cash_dividend_per_share": 0.525,
@@ -1256,12 +1264,28 @@
       "pay_date": "2026-12-22",
       "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
       "booked": false
-    }
+    },
+    "quote_attempts": [
+      {
+        "price": 726.5,
+        "quote_at": "2026-12-23T16:37:00Z",
+        "retrieved_at": "2026-12-23T17:00:08Z",
+        "source_url": "https://stockanalysis.com/stocks/meta/",
+        "status": "valuation-only"
+      },
+      {
+        "price": 724.78,
+        "quote_at": "2026-12-23T16:32:00Z",
+        "retrieved_at": "2026-12-23T17:00:08Z",
+        "source_url": "https://stockanalysis.com/stocks/meta/history/",
+        "status": "older-reference-only"
+      }
+    ]
   },
   "strategy_comparison": {
     "status": "incomplete",
     "started_at": "2026-11-13T15:52:05.661Z",
-    "as_of": "2026-12-23T15:01:40Z",
+    "as_of": "2026-12-23T17:00:08Z",
     "valuation_type": "intraday",
     "note": "本次為唯讀盤中估值。兩個策略的起點曝險不同，且執行、股息與成交量驗證尚有缺口。",
     "accounts": [
@@ -1269,10 +1293,10 @@
         "name": "順勢突破",
         "href": "./trader-x.html",
         "baseline_nav_usd": 299766.81194,
-        "nav_usd": 297938.20891499997,
+        "nav_usd": 297873.408915,
         "return_fraction": null,
-        "exposure": 0.03923229599374663,
-        "valuation_at": "2026-12-23T15:01:40Z",
+        "exposure": 0.03902328859209108,
+        "valuation_at": "2026-12-23T17:00:08Z",
         "position_count": 1,
         "baseline_positions": [
           {
