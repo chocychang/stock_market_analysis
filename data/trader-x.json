@@ -1,33 +1,34 @@
 {
   "schema_version": 1,
-  "version": "2026-12-22-review-diagnostic-20261223T0100-trader-x",
-  "updated_at": "2026-12-22T17:00:13Z",
+  "version": "2026-12-23-entry-diagnostic-20261223T150121-trader-x",
+  "updated_at": "2026-12-23T15:04:02Z",
   "name": "交易X",
-  "status": "01:00唯讀查核完成，正式記帳受阻",
+  "status": "12/23唯讀查核完成，正式記帳受阻",
   "capital_usd": 300000,
   "cash_usd": 286249.408915,
-  "nav_usd": 297975.168915,
-  "pnl_usd": -2024.8310850000125,
+  "nav_usd": 297938.20891499997,
+  "pnl_usd": -2061.7910850000335,
   "realized_pnl_usd": -3187.398445,
-  "unrealized_pnl_usd": 1162.567360000001,
+  "unrealized_pnl_usd": 1125.60736,
   "positions": [
     {
       "ticker": "META",
       "shares": 16,
-      "cost_usd": 10563.19264,
       "average_cost": 660.19954,
-      "mark_price": 732.86,
-      "mark_at": "2026-12-22T16:47:00Z",
-      "retrieved_at": "2026-12-22T17:00:13Z",
+      "cost_usd": 10563.19264,
+      "mark_price": 730.55,
+      "mark_at": "2026-12-23T14:36:00Z",
+      "retrieved_at": "2026-12-23T15:01:40Z",
       "source_url": "https://stockanalysis.com/stocks/meta/",
-      "timestamp_precision": "minute-lower-bound",
-      "market_value_usd": 11725.76,
-      "unrealized_pnl_usd": 1162.567360000001,
+      "timestamp_precision": "minute",
+      "market_value_usd": 11688.8,
+      "unrealized_pnl_usd": 1125.60736,
       "stop_reference": 607.1681114285713,
       "target_reference": 766.2623971428569,
       "partial_profit_taken": null,
       "entry_session": "2026-12-09",
-      "holding_sessions": 10,
+      "entry_at": "2026-12-09T15:14:00Z",
+      "holding_sessions": 11,
       "valuation_type": "intraday"
     }
   ],
@@ -238,15 +239,15 @@
       "planned_risk_usd": 858.21754693
     }
   ],
-  "previous_report": "reports/trader-x-2026-12-22-entry-diagnostic-20261222T145829.html",
-  "latest_report": "reports/trader-x-2026-12-22-review-diagnostic-20261223T0100.html",
-  "review": "META持有第10個交易日，觸發時間退出。工作目錄唯讀，無法保存退出委託，帳本仍持有16股。12/21收盤的突破初查有AMZN、GE、NET、AVGO及META共5檔。META已持有，依規則不加碼。其餘4檔缺價格口徑交叉核對，尚無正式買單。兩帳本皆未消費12/21訊號。",
+  "previous_report": "reports/trader-x-2026-12-22-review-diagnostic-20261223T0100.html",
+  "latest_report": "reports/trader-x-2026-12-23-entry-diagnostic-20261223T150121.html",
+  "review": "META仍持有16股，今日為第11個美股交易日，已逾10日退出上限。本機唯讀，未建立退出委託。730.55美元為盤中參考價。12/22收盤的40檔單一來源初查中，只有AMZN收盤272.83高於前20日最高270.20。供應商列出的最近拆股日是2022/6/6，價格口徑第二來源未完成核對，未建立買單。先前執行中斷造成持有期超標，後續結果會受到延遲退出影響。",
   "valuation_type": "intraday",
-  "valuation_session": "2026-12-22",
-  "valuation_retrieved_at": "2026-12-22T17:00:13Z",
-  "valuation_note": "現金與股數沿用本機帳本。META採12/22正常盤快照，未寫回帳本。盤中估值與收盤結果分開。",
+  "valuation_session": "2026-12-23",
+  "valuation_retrieved_at": "2026-12-23T15:01:40Z",
+  "valuation_note": "現金與持股沿用本機帳本。持股以12/23正常盤分鐘報價估值，收盤參考值另列於日報。",
   "missing_phase_audit": {
-    "as_of": "2026-12-22T17:00:13Z",
+    "as_of": "2026-12-23T15:04:02Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -271,7 +272,8 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "review_incomplete_dates": [
       "2026-11-16",
@@ -298,7 +300,8 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "weekend_closed_dates": [
       "2026-11-21",
@@ -325,29 +328,28 @@
     "current_entry_status": "readonly-diagnostic-ledger-blocked",
     "current_day_classification": "regular-session-open",
     "partial_entry_dates": [],
-    "note": "保留23:00及01:00各自結果。兩筆均為唯讀查核，本交易日無正式完成紀錄。",
-    "current_review_status": "readonly-diagnostic-ledger-blocked",
-    "current_market_date": "2026-12-22",
-    "next_review_scheduled_taipei": "2026-12-23T01:00:00+08:00"
+    "note": "缺漏依本機正式完成紀錄判定。12/22兩時段有唯讀查核，無正式記帳完成紀錄。",
+    "current_review_status": "upcoming-not-run",
+    "current_market_date": "2026-12-23",
+    "next_review_scheduled_taipei": "2026-12-24T01:00:00+08:00"
   },
-  "operation_phase": "review",
+  "operation_phase": "entry",
   "operational_status": {
     "status": "readonly-diagnostic-ledger-blocked",
-    "phase": "review",
-    "session": "2026-12-22",
-    "review_started_at": "2026-12-22T17:00:04Z",
-    "diagnostic_completed_at": "2026-12-22T17:00:13Z",
-    "evaluation_completed_at": null,
+    "phase": "entry",
+    "session": "2026-12-23",
+    "started_at": "2026-12-23T15:01:21Z",
+    "triggered_at": "2026-12-23T15:01:04.312Z",
+    "diagnostic_completed_at": "2026-12-23T15:04:02Z",
     "current_evaluation_completed_at": null,
     "evaluated_at": "2026-12-09T15:16:37.858Z",
     "published_at": null,
     "pages_verified_at": null,
-    "local_health_updated": false,
-    "precheck_started_at": "2026-12-22T16:56:14Z"
+    "local_health_updated": false
   },
   "performance": {
-    "return": -0.006749436950000076,
-    "exposure": 0.03935146691147569,
+    "return": -0.006872636950000066,
+    "exposure": 0.03923229599374663,
     "closed_trade_count": 5,
     "winning_trade_count": 1,
     "win_rate": 0.2,
@@ -356,8 +358,7 @@
   },
   "execution_failure": {
     "code": "WORKSPACE_READ_ONLY",
-    "scope": "ledger-and-health",
-    "message": "工作目錄唯讀，未保存新意圖、成交或本機健康紀錄"
+    "message": "工作目錄唯讀，未寫入新委託、成交或本機執行紀錄"
   },
   "limitations": [
     "僅紙上前瞻模擬。",
@@ -444,767 +445,726 @@
     {
       "ticker": "AMD",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/amd/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/amd/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 504.94,
+          "signal_close": 475.64,
           "prior20_high": 515.64
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "ASML",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/asml/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/asml/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 1408.56,
+          "signal_close": 1350,
           "prior20_high": 1441.13
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "GEV",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/gev/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/gev/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 822.17,
+          "signal_close": 799.2,
           "prior20_high": 869.93
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "MSFT",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/msft/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/msft/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 458.76,
+          "signal_close": 458.91,
           "prior20_high": 509.15
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "AMZN",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/amzn/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": true,
+      "source_url": "https://stockanalysis.com/stocks/amzn/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 269.62,
-          "prior20_high": 267
+          "signal_close": 272.83,
+          "prior20_high": 270.2
         },
         "conditions": {
           "close_above_prior20_high": true
         }
       },
-      "not_bought_reason": "符合價格條件，未完成第二來源核對與正式記帳"
+      "not_bought_reason": "價格門檻符合，缺第二來源核對與正式記帳"
     },
     {
       "ticker": "CRWD",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/crwd/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/crwd/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 256.12,
+          "signal_close": 253.46,
           "prior20_high": 278.37
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "GE",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
+      "signal_matched": false,
       "source_url": "https://stockanalysis.com/stocks/ge/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
-      "signal_matched": true,
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 349.22,
-          "prior20_high": 349.15
+          "signal_close": 347.91,
+          "prior20_high": 349.88
         },
         "conditions": {
-          "close_above_prior20_high": true
+          "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "符合價格條件，未完成第二來源核對與正式記帳"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "LMT",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/lmt/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/lmt/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 609.81,
+          "signal_close": 614.74,
           "prior20_high": 628.76
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "JNJ",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/jnj/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/jnj/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 254.43,
+          "signal_close": 254.42,
           "prior20_high": 279.88
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "GOOGL",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/googl/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/googl/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 290.16,
+          "signal_close": 289.92,
           "prior20_high": 301.68
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "CDNS",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/cdns/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/cdns/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 322.41,
+          "signal_close": 277.71,
           "prior20_high": 329.64
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "NET",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
+      "signal_matched": false,
       "source_url": "https://stockanalysis.com/stocks/net/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
-      "signal_matched": true,
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 398,
-          "prior20_high": 389
+          "signal_close": 388.59,
+          "prior20_high": 398
         },
         "conditions": {
-          "close_above_prior20_high": true
+          "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "符合價格條件，未完成第二來源核對與正式記帳"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "NVDA",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/nvda/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/nvda/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 141.44,
+          "signal_close": 134.93,
           "prior20_high": 171.5
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "AAPL",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/aapl/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/aapl/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 342.01,
+          "signal_close": 341.54,
           "prior20_high": 359.5
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "AVGO",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
+      "signal_matched": false,
       "source_url": "https://stockanalysis.com/stocks/avgo/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
-      "signal_matched": true,
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 399.79,
-          "prior20_high": 395
+          "signal_close": 388.94,
+          "prior20_high": 403
         },
         "conditions": {
-          "close_above_prior20_high": true
+          "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "符合價格條件，未完成第二來源核對與正式記帳"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "META",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
+      "signal_matched": false,
       "source_url": "https://stockanalysis.com/stocks/meta/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
-      "signal_matched": true,
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 722.49,
-          "prior20_high": 716.38
+          "signal_close": 732.04,
+          "prior20_high": 735.88
         },
         "conditions": {
-          "close_above_prior20_high": true
+          "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "已持有16股，不加碼。第10日時間退出待記帳"
+      "not_bought_reason": "已持有16股且逾期。12/22收盤也未突破門檻。"
     },
     {
       "ticker": "TSLA",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/tsla/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/tsla/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 391.54,
+          "signal_close": 392.16,
           "prior20_high": 430.5
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "ORCL",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/orcl/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/orcl/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 120.98,
-          "prior20_high": 121.47
+          "signal_close": 118.06,
+          "prior20_high": 126
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "QCOM",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/qcom/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/qcom/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 165.15,
+          "signal_close": 161.79,
           "prior20_high": 181.46
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "PLD",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/pld/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/pld/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 128.76,
+          "signal_close": 129.81,
           "prior20_high": 130.75
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "MU",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/mu/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/mu/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 800,
+          "signal_close": 773.92,
           "prior20_high": 877
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "LIN",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/lin/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/lin/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 500.5,
+          "signal_close": 502.56,
           "prior20_high": 533.94
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "JPM",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/jpm/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/jpm/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 305.93,
+          "signal_close": 307.5,
           "prior20_high": 329.91
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "BAC",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/bac/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/bac/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 46.9,
+          "signal_close": 46.53,
           "prior20_high": 49.35
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "GS",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/gs/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/gs/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 820.7,
+          "signal_close": 811.48,
           "prior20_high": 859.2
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "V",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/v/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/v/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 432.7,
+          "signal_close": 438.72,
           "prior20_high": 441.49
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "MA",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/ma/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/ma/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 658.99,
+          "signal_close": 669.88,
           "prior20_high": 682.16
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "UNH",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/unh/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/unh/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 348.73,
+          "signal_close": 344.11,
           "prior20_high": 370.83
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "LLY",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/lly/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/lly/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 1314.47,
+          "signal_close": 1321.72,
           "prior20_high": 1451.26
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "ABBV",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/abbv/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/abbv/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 287.33,
+          "signal_close": 288.17,
           "prior20_high": 302.98
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "XOM",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/xom/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/xom/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 155.9,
+          "signal_close": 158.67,
           "prior20_high": 166.03
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "CVX",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/cvx/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/cvx/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 204.29,
+          "signal_close": 208.29,
           "prior20_high": 217.83
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "COST",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/cost/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/cost/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 1030.56,
-          "prior20_high": 1122.81
+          "signal_close": 1047.7,
+          "prior20_high": 1118.45
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "WMT",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/wmt/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/wmt/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 121.66,
+          "signal_close": 122.94,
           "prior20_high": 133.19
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "HD",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/hd/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/hd/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 327.56,
+          "signal_close": 330.44,
           "prior20_high": 363.65
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "MCD",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/mcd/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/mcd/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 281.54,
+          "signal_close": 283.91,
           "prior20_high": 288.88
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "CAT",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/cat/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/cat/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 581.44,
+          "signal_close": 574.32,
           "prior20_high": 604.67
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "HON",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/hon/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/hon/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 229.6,
+          "signal_close": 229.11,
           "prior20_high": 238.45
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "NEE",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/nee/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/nee/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 82.23,
+          "signal_close": 83.04,
           "prior20_high": 88.58
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     },
     {
       "ticker": "DUK",
       "scanned": true,
-      "signal_session": "2026-12-21",
-      "bars_count": 21,
-      "source_url": "https://stockanalysis.com/stocks/duk/history/",
-      "retrieved_at": "2026-12-22T14:59:41Z",
       "signal_matched": false,
+      "source_url": "https://stockanalysis.com/stocks/duk/history/",
+      "retrieved_at": "2026-12-23T15:02:12Z",
+      "signal_session": "2026-12-22",
       "rule_checks": {
         "metrics": {
-          "signal_close": 125.64,
+          "signal_close": 126.88,
           "prior20_high": 133.12
         },
         "conditions": {
           "close_above_prior20_high": false
         }
       },
-      "not_bought_reason": "主來源收盤未突破前20日最高價"
+      "not_bought_reason": "單一來源價格初查未突破"
     }
   ],
   "universe_evaluation": {
     "evaluation_type": "diagnostic-only",
-    "signal_session": "2026-12-21",
     "tickers": [
       "AMD",
       "ASML",
@@ -1247,88 +1207,61 @@
       "NEE",
       "DUK"
     ],
+    "configuration_revision": "2026-11-13-cross-sector-40-v1",
+    "observed_at": "2026-12-23T15:04:02Z",
+    "signal_session": "2026-12-22",
+    "history_window": {
+      "start": "2026-11-23",
+      "end": "2026-12-22",
+      "bar_count": 21
+    },
     "coverage": {
       "total": 40,
       "scanned": 40,
       "not_scanned": 0,
-      "signal_matched": 5,
+      "signal_matched": 1,
       "formal_validated": 0
     },
+    "primary_source_rebound_count": 0,
     "limitations": [
-      "日K截止12/21收盤。突破檢查採單一來源，未完成獨立價格及公司行動核對。"
-    ],
-    "history_window": {
-      "start": "2026-11-20",
-      "end": "2026-12-21",
-      "bar_count": 21
-    },
-    "primary_source_breakout_count": 5,
-    "primary_source_rebound_count": 0
+      "價格與拆股第二來源未完成交叉核對。",
+      "反彈缺合格第二來源成交量。"
+    ]
   },
   "entry_phase_status": {
-    "status": "diagnostic-only-ledger-blocked",
+    "session": "2026-12-23",
     "phase": "entry",
-    "session": "2026-12-22"
+    "status": "diagnostic-only-ledger-blocked",
+    "diagnostic_completed_at": "2026-12-23T15:04:02Z"
   },
   "review_phase_status": {
+    "session": "2026-12-23",
     "phase": "review",
-    "session": "2026-12-22",
-    "status": "diagnostic-only-ledger-blocked",
-    "diagnostic_completed_at": "2026-12-22T17:00:13Z",
-    "entry_report": "reports/trader-x-2026-12-22-entry-diagnostic-20261222T145829.html",
-    "started_at": "2026-12-22T17:00:04Z"
+    "status": "upcoming-not-run"
   },
   "exit_diagnostic": {
     "ticker": "META",
     "shares": 16,
-    "holding_sessions": 10,
+    "holding_sessions": 11,
     "rule": "TIME_EXIT",
     "decision_at": null,
-    "quote_at": "2026-12-22T16:47:00Z",
-    "retrieved_at": "2026-12-22T17:00:13Z",
-    "source_url": "https://stockanalysis.com/stocks/meta/",
     "recorded_pending": false,
+    "reference_price": 730.55,
+    "quote_at": "2026-12-23T14:36:00Z",
+    "retrieved_at": "2026-12-23T15:01:40Z",
+    "source_url": "https://stockanalysis.com/stocks/meta/",
     "corporate_action": {
       "cash_dividend_per_share": 0.525,
       "gross_if_eligible": 8.4,
       "pay_date": "2026-12-22",
       "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
       "booked": false
-    },
-    "new_order_saved": false,
-    "reference_price": 732.86,
-    "return_fraction": 0.1100583317583046,
-    "cost_model": {
-      "slippage_bps": 10,
-      "commission_usd": 0,
-      "applied": false
-    },
-    "quote_attempts": [
-      {
-        "price": 733.5,
-        "quote_at": "2026-12-22T16:41:00Z",
-        "retrieved_at": "2026-12-22T17:00:06Z",
-        "source_url": "https://stockanalysis.com/stocks/meta/history/",
-        "status": "older-reference-only"
-      },
-      {
-        "price": 732.86,
-        "quote_at": "2026-12-22T16:47:00Z",
-        "retrieved_at": "2026-12-22T17:00:13Z",
-        "source_url": "https://stockanalysis.com/stocks/meta/",
-        "status": "valuation-only"
-      },
-      {
-        "retrieved_at": "2026-12-22T17:00:13Z",
-        "source_url": "https://www.nasdaq.com/market-activity/stocks/meta",
-        "status": "data-unavailable"
-      }
-    ]
+    }
   },
   "strategy_comparison": {
     "status": "incomplete",
     "started_at": "2026-11-13T15:52:05.661Z",
-    "as_of": "2026-12-22T17:00:13Z",
+    "as_of": "2026-12-23T15:01:40Z",
     "valuation_type": "intraday",
     "note": "本次為唯讀盤中估值。兩個策略的起點曝險不同，且執行、股息與成交量驗證尚有缺口。",
     "accounts": [
@@ -1336,10 +1269,10 @@
         "name": "順勢突破",
         "href": "./trader-x.html",
         "baseline_nav_usd": 299766.81194,
-        "nav_usd": 297975.168915,
+        "nav_usd": 297938.20891499997,
         "return_fraction": null,
-        "exposure": 0.03935146691147569,
-        "valuation_at": "2026-12-22T17:00:13Z",
+        "exposure": 0.03923229599374663,
+        "valuation_at": "2026-12-23T15:01:40Z",
         "position_count": 1,
         "baseline_positions": [
           {
@@ -1367,31 +1300,30 @@
       "ticker": "AMZN",
       "last_split_date": "2022-06-06",
       "source_url": "https://stockanalysis.com/stocks/amzn/statistics/",
-      "status": "before-window"
-    },
-    {
-      "ticker": "GE",
-      "last_split_date": "2021-08-02",
-      "source_url": "https://stockanalysis.com/stocks/ge/statistics/",
-      "status": "before-window"
-    },
-    {
-      "ticker": "NET",
-      "last_split_date": null,
-      "source_url": "https://stockanalysis.com/stocks/net/statistics/",
-      "status": "provider-no-record"
-    },
-    {
-      "ticker": "AVGO",
-      "last_split_date": "2024-07-15",
-      "source_url": "https://stockanalysis.com/stocks/avgo/statistics/",
-      "status": "before-window"
-    },
-    {
-      "ticker": "META",
-      "last_split_date": null,
-      "source_url": "https://stockanalysis.com/stocks/meta/statistics/",
-      "status": "provider-no-record"
+      "independent_cross_check": false
     }
-  ]
+  ],
+  "previous_close_diagnostic": {
+    "session": "2026-12-22",
+    "nav_usd": 297962.048915,
+    "account_basis": "沿用既有帳本持股與現金",
+    "positions": [
+      {
+        "ticker": "META",
+        "price": 732.04,
+        "shares": 16,
+        "source_url": "https://stockanalysis.com/stocks/meta/history/"
+      }
+    ],
+    "retrieved_at": "2026-12-23T15:02:12Z"
+  },
+  "source_state_sha256": "64527d3928feb17a6cbc1be1d42e2baf7d3f479625fed80753f3e88a72e784c8",
+  "previous_review_phase_status": {
+    "phase": "review",
+    "session": "2026-12-22",
+    "status": "diagnostic-only-ledger-blocked",
+    "diagnostic_completed_at": "2026-12-22T17:00:13Z",
+    "entry_report": "reports/trader-x-2026-12-22-entry-diagnostic-20261222T145829.html",
+    "started_at": "2026-12-22T17:00:04Z"
+  }
 }

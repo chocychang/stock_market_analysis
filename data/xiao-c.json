@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "2026-12-22-entry-diagnostic-20261222T145829-xiao-c",
-  "updated_at": "2026-12-22T15:01:51Z",
+  "version": "2026-12-23-entry-diagnostic-20261223T150121-xiao-c",
+  "updated_at": "2026-12-23T15:04:02Z",
   "name": "小C",
-  "status": "12/22唯讀查核完成，正式記帳受阻",
+  "status": "12/23唯讀查核完成，正式記帳受阻",
   "capital_usd": 300000,
   "cash_usd": 300000,
   "nav_usd": 300000,
@@ -17,15 +17,15 @@
   "previous_trading_evaluated_at": "2026-12-09T15:04:51.098Z",
   "recent_execution_session": "2026-12-09",
   "recent_executions": [],
-  "previous_report": "reports/xiao-c-2026-12-10-entry-diagnostic-20261210150241.html",
-  "latest_report": "reports/xiao-c-2026-12-22-entry-diagnostic-20261222T145829.html",
-  "review": "本機未找到12/22開盤前封存的晨間訊號，GitHub主分支也沒有當日晨報封存。12/11以前的封存不可用來補開盤交易。帳戶仍是全現金，12/22無法完成正式評估。",
+  "previous_report": "reports/xiao-c-2026-12-22-entry-diagnostic-20261222T145829.html",
+  "latest_report": "reports/xiao-c-2026-12-23-entry-diagnostic-20261223T150121.html",
+  "review": "未找到12/23開盤前封存的晨間訊號或對應網站存檔。現金維持30萬美元，沒有合格開盤委託。缺少當日有效訊號，無法評估未發生的交易成敗。",
   "valuation_type": "intraday",
-  "valuation_session": "2026-12-22",
+  "valuation_session": "2026-12-23",
   "valuation_retrieved_at": null,
-  "valuation_note": "持股按12/22正常盤分鐘報價估值。現金與股數沿用既有帳本，各股估值時間不同。",
+  "valuation_note": "現金與持股沿用本機帳本。持股以12/23正常盤分鐘報價估值，收盤參考值另列於日報。",
   "missing_phase_audit": {
-    "as_of": "2026-12-22T15:01:51Z",
+    "as_of": "2026-12-23T15:04:02Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -49,7 +49,8 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "review_incomplete_dates": [],
     "weekend_closed_dates": [
@@ -79,18 +80,21 @@
       "2026-12-04"
     ],
     "current_review_persisted": false,
-    "note": "缺漏以未找到本機完成紀錄判定。已發布的唯讀查核不算完成正式評估。",
-    "current_market_date": "2026-12-22",
+    "note": "缺漏依本機正式完成紀錄判定。12/22兩時段有唯讀查核，無正式記帳完成紀錄。",
+    "current_market_date": "2026-12-23",
     "current_review_status": "not-applicable",
     "next_review_scheduled_taipei": null
   },
   "operation_phase": "entry",
   "operational_status": {
     "status": "readonly-diagnostic-ledger-blocked",
-    "started_at": "2026-12-22T14:58:29Z",
-    "diagnostic_completed_at": "2026-12-22T15:01:51Z",
-    "evaluated_at": "2026-12-09T15:04:51.098Z",
+    "phase": "entry",
+    "session": "2026-12-23",
+    "started_at": "2026-12-23T15:01:21Z",
+    "triggered_at": "2026-12-23T15:01:04.312Z",
+    "diagnostic_completed_at": "2026-12-23T15:04:02Z",
     "current_evaluation_completed_at": null,
+    "evaluated_at": "2026-12-09T15:04:51.098Z",
     "published_at": null,
     "pages_verified_at": null,
     "local_health_updated": false
@@ -103,8 +107,7 @@
   },
   "execution_failure": {
     "code": "WORKSPACE_READ_ONLY",
-    "scope": "ledger-and-health",
-    "message": "工作目錄唯讀，未保存新意圖、成交或本機健康紀錄"
+    "message": "工作目錄唯讀，未寫入新委託、成交或本機執行紀錄"
   },
   "limitations": [
     "僅紙上前瞻模擬。",
@@ -114,9 +117,18 @@
   "signal_archive_valid": false,
   "source_execution_allowed": false,
   "morning_signal_diagnostic": {
-    "session": "2026-12-22",
+    "session": "2026-12-23",
     "local_signal_found": false,
     "github_archive_found": false,
-    "reason": "無當日開盤前封存證據"
-  }
+    "archive_path": "archives/2026-12-23-morning.html"
+  },
+  "previous_close_diagnostic": {
+    "session": "2026-12-22",
+    "nav_usd": 300000,
+    "account_basis": "沿用既有帳本持股與現金",
+    "positions": [],
+    "retrieved_at": "2026-12-23T15:02:12Z"
+  },
+  "source_state_sha256": "c808895fd81d4c2b7d3ae556754d612689a3f4d4f844ba9e7dd11f97af692950",
+  "source_commit": null
 }

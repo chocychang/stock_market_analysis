@@ -1,52 +1,54 @@
 {
   "schema_version": 1,
-  "version": "2026-12-22-entry-diagnostic-20261222T145829-da-c",
-  "updated_at": "2026-12-22T15:01:51Z",
+  "version": "2026-12-23-entry-diagnostic-20261223T150121-da-c",
+  "updated_at": "2026-12-23T15:04:02Z",
   "name": "大C",
-  "status": "12/22唯讀查核完成，正式記帳受阻",
+  "status": "12/23唯讀查核完成，正式記帳受阻",
   "capital_usd": 300000,
   "cash_usd": 264443.0201000001,
-  "nav_usd": 305580.7001000001,
-  "pnl_usd": 5580.700100000075,
+  "nav_usd": 305866.4801000001,
+  "pnl_usd": 5866.4801000001025,
   "realized_pnl_usd": -5549.502399999976,
-  "unrealized_pnl_usd": 11130.202500000003,
+  "unrealized_pnl_usd": 11415.982500000002,
   "positions": [
     {
       "ticker": "NET",
       "shares": 54,
-      "cost_usd": 15024.309299999999,
       "average_cost": 278.22794999999996,
-      "mark_price": 386.6,
-      "mark_at": "2026-12-22T14:30:00Z",
-      "retrieved_at": "2026-12-22T14:58:43Z",
+      "cost_usd": 15024.309299999999,
+      "mark_price": 386.49,
+      "mark_at": "2026-12-23T14:35:00Z",
+      "retrieved_at": "2026-12-23T15:01:40Z",
       "source_url": "https://stockanalysis.com/stocks/net/",
-      "timestamp_precision": "minute-lower-bound",
-      "market_value_usd": 20876.4,
-      "unrealized_pnl_usd": 5852.0907000000025,
+      "timestamp_precision": "minute",
+      "market_value_usd": 20870.46,
+      "unrealized_pnl_usd": 5846.1507,
       "stop_reference": 250.40515499999998,
       "target_reference": null,
       "partial_profit_taken": true,
       "entry_session": "2026-11-06",
-      "holding_sessions": 32,
+      "entry_at": "2026-11-06T15:03:00Z",
+      "holding_sessions": 33,
       "valuation_type": "intraday"
     },
     {
       "ticker": "CSCO",
       "shares": 156,
-      "cost_usd": 14983.168199999998,
       "average_cost": 96.04594999999999,
-      "mark_price": 129.88,
-      "mark_at": "2026-12-22T14:30:00Z",
-      "retrieved_at": "2026-12-22T14:58:43Z",
+      "cost_usd": 14983.168199999998,
+      "mark_price": 131.75,
+      "mark_at": "2026-12-23T14:52:00Z",
+      "retrieved_at": "2026-12-23T15:01:40Z",
       "source_url": "https://stockanalysis.com/stocks/csco/",
-      "timestamp_precision": "minute-lower-bound",
-      "market_value_usd": 20261.28,
-      "unrealized_pnl_usd": 5278.111800000001,
+      "timestamp_precision": "minute",
+      "market_value_usd": 20553,
+      "unrealized_pnl_usd": 5569.831800000002,
       "stop_reference": 86.44135499999999,
       "target_reference": null,
       "partial_profit_taken": true,
       "entry_session": "2026-11-13",
-      "holding_sessions": 27,
+      "entry_at": "2026-11-13T17:22:05.000Z",
+      "holding_sessions": 28,
       "valuation_type": "intraday"
     }
   ],
@@ -217,15 +219,15 @@
       "realized_pnl_usd": -3185.5434899999927
     }
   ],
-  "previous_report": "reports/da-c-2026-12-10-entry-diagnostic-20261210150241.html",
-  "latest_report": "reports/da-c-2026-12-22-entry-diagnostic-20261222T145829.html",
-  "review": "Cloudflare於12/14公布七年逾86億美元合約及約23億美元新增資本支出。公告符合具金額重大合約的初步條件。這是漏跑期間的事件，尚無對應已保存的決策或成交，需按當下證據重新評估。NET與CSCO各已半售獲利一次，本次觀察價均高於停損。CSCO仍需確認後續指引及投資人活動的有關揭露。",
+  "previous_report": "reports/da-c-2026-12-22-entry-diagnostic-20261222T145829.html",
+  "latest_report": "reports/da-c-2026-12-23-entry-diagnostic-20261223T150121.html",
+  "review": "NET與CSCO的盤中觀察價都高於退出門檻。兩檔已在12/9分別半售獲利，剩餘部位視後續公告複核。NET於12/14公布的七年逾86億美元合約是先前已辨識的事件。約23億美元新增資本支出與部署進度仍需追蹤。本次查核公司公告與投資人關係頁面，未核到新的下修或合約取消，亦無完整市場消息覆蓋。兩檔都已超過20交易日複核點。",
   "valuation_type": "intraday",
-  "valuation_session": "2026-12-22",
-  "valuation_retrieved_at": "2026-12-22T14:58:43Z",
-  "valuation_note": "持股按12/22正常盤分鐘報價估值。現金與股數沿用既有帳本，各股估值時間不同。",
+  "valuation_session": "2026-12-23",
+  "valuation_retrieved_at": "2026-12-23T15:01:40Z",
+  "valuation_note": "現金與持股沿用本機帳本。持股以12/23正常盤分鐘報價估值，收盤參考值另列於日報。",
   "missing_phase_audit": {
-    "as_of": "2026-12-22T15:01:51Z",
+    "as_of": "2026-12-23T15:04:02Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -250,7 +252,8 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "review_incomplete_dates": [],
     "weekend_closed_dates": [
@@ -278,32 +281,34 @@
     "current_day_classification": "regular-session-open",
     "partial_entry_dates": [],
     "current_review_persisted": false,
-    "note": "缺漏以未找到本機完成紀錄判定。已發布的唯讀查核不算完成正式評估。",
-    "current_market_date": "2026-12-22",
+    "note": "缺漏依本機正式完成紀錄判定。12/22兩時段有唯讀查核，無正式記帳完成紀錄。",
+    "current_market_date": "2026-12-23",
     "current_review_status": "not-applicable",
     "next_review_scheduled_taipei": null
   },
   "operation_phase": "entry",
   "operational_status": {
     "status": "readonly-diagnostic-ledger-blocked",
-    "started_at": "2026-12-22T14:58:29Z",
-    "diagnostic_completed_at": "2026-12-22T15:01:51Z",
-    "evaluated_at": "2026-12-09T15:17:36.621Z",
+    "phase": "entry",
+    "session": "2026-12-23",
+    "started_at": "2026-12-23T15:01:21Z",
+    "triggered_at": "2026-12-23T15:01:04.312Z",
+    "diagnostic_completed_at": "2026-12-23T15:04:02Z",
     "current_evaluation_completed_at": null,
+    "evaluated_at": "2026-12-09T15:17:36.621Z",
     "published_at": null,
     "pages_verified_at": null,
     "local_health_updated": false
   },
   "performance": {
-    "return": 0.018602333666666915,
-    "exposure": 0.13462132911711328,
+    "return": 0.01955493366666694,
+    "exposure": 0.1354298777246104,
     "max_drawdown": null,
     "sharpe": null
   },
   "execution_failure": {
     "code": "WORKSPACE_READ_ONLY",
-    "scope": "ledger-and-health",
-    "message": "工作目錄唯讀，未保存新意圖、成交或本機健康紀錄"
+    "message": "工作目錄唯讀，未寫入新委託、成交或本機執行紀錄"
   },
   "limitations": [
     "僅紙上前瞻模擬。",
@@ -315,7 +320,7 @@
     "note": "12/9正式成交另存歷史報告；12/10行情診斷未記帳"
   },
   "news_diagnostic": {
-    "scope": "持股與可核對正式公告",
+    "scope": "NET、CSCO與先前已辨識事件的公司公告查核",
     "events": [
       {
         "ticker": "NET",
@@ -323,12 +328,57 @@
         "published_date": "2026-12-14",
         "published_at": null,
         "source_url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
-        "retrieved_at": "2026-12-22T15:01:51Z",
-        "classification": "material-contract-candidate",
+        "classification": "previously-identified-material-contract",
         "decision_at": null,
         "fill": null
       }
     ],
-    "holding_review": "NET及CSCO既有半售保留。需持續核對Cloudflare的資本支出、客戶集中和部署進度。"
-  }
+    "checked_at": "2026-12-23T15:04:02Z",
+    "sources": [
+      "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+      "https://investor.cisco.com/overview/default.aspx",
+      "https://www.cloudflare.com/press/press-releases/"
+    ]
+  },
+  "previous_close_diagnostic": {
+    "session": "2026-12-22",
+    "nav_usd": 305803.6001000001,
+    "account_basis": "沿用既有帳本持股與現金",
+    "positions": [
+      {
+        "ticker": "NET",
+        "price": 388.59,
+        "shares": 54,
+        "source_url": "https://stockanalysis.com/stocks/net/history/",
+        "retrieved_at": "2026-12-23T15:04:16Z"
+      },
+      {
+        "ticker": "CSCO",
+        "price": 130.62,
+        "shares": 156,
+        "source_url": "https://stockanalysis.com/stocks/csco/history/",
+        "retrieved_at": "2026-12-23T15:04:16Z"
+      }
+    ],
+    "retrieved_at": "2026-12-23T15:04:16Z"
+  },
+  "source_state_sha256": "6caf3a3ff335a5d70aea167a2f7ab39944acfc0bbd132891aad76d151b4f98ed",
+  "risk_diagnostic": [
+    {
+      "ticker": "NET",
+      "holding_sessions": 33,
+      "twentieth_session_review_due": true,
+      "stop_triggered": false,
+      "partial_profit_taken": true,
+      "decision_at": null
+    },
+    {
+      "ticker": "CSCO",
+      "holding_sessions": 28,
+      "twentieth_session_review_due": true,
+      "stop_triggered": false,
+      "partial_profit_taken": true,
+      "decision_at": null
+    }
+  ]
 }
