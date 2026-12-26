@@ -1,55 +1,55 @@
 {
   "schema_version": 1,
-  "version": "2026-12-23-entry-diagnostic-20261223T150121-da-c",
-  "updated_at": "2026-12-23T15:04:02Z",
+  "version": "2026-12-26-closed-recovery-20261226T201010-da-c",
+  "updated_at": "2026-12-26T20:11:22Z",
   "name": "大C",
-  "status": "12/23唯讀查核完成，正式記帳受阻",
+  "status": "休市補觸發，已核對最近收盤估值",
   "capital_usd": 300000,
   "cash_usd": 264443.0201000001,
-  "nav_usd": 305866.4801000001,
-  "pnl_usd": 5866.4801000001025,
+  "nav_usd": 306660.5801000001,
+  "pnl_usd": 6660.580100000079,
   "realized_pnl_usd": -5549.502399999976,
-  "unrealized_pnl_usd": 11415.982500000002,
+  "unrealized_pnl_usd": 12210.0825,
   "positions": [
     {
       "ticker": "NET",
       "shares": 54,
       "average_cost": 278.22794999999996,
       "cost_usd": 15024.309299999999,
-      "mark_price": 386.49,
-      "mark_at": "2026-12-23T14:35:00Z",
-      "retrieved_at": "2026-12-23T15:01:40Z",
-      "source_url": "https://stockanalysis.com/stocks/net/",
+      "mark_price": 396.92,
+      "mark_at": "2026-12-24T18:00:00Z",
+      "retrieved_at": "2026-12-26T20:11:22Z",
+      "source_url": "https://stockanalysis.com/stocks/net/history/",
       "timestamp_precision": "minute",
-      "market_value_usd": 20870.46,
-      "unrealized_pnl_usd": 5846.1507,
+      "market_value_usd": 21433.68,
+      "unrealized_pnl_usd": 6409.370700000001,
       "stop_reference": 250.40515499999998,
       "target_reference": null,
       "partial_profit_taken": true,
       "entry_session": "2026-11-06",
       "entry_at": "2026-11-06T15:03:00Z",
-      "holding_sessions": 33,
-      "valuation_type": "intraday"
+      "holding_sessions": 34,
+      "valuation_type": "regular-session-close"
     },
     {
       "ticker": "CSCO",
       "shares": 156,
       "average_cost": 96.04594999999999,
       "cost_usd": 14983.168199999998,
-      "mark_price": 131.75,
-      "mark_at": "2026-12-23T14:52:00Z",
-      "retrieved_at": "2026-12-23T15:01:40Z",
-      "source_url": "https://stockanalysis.com/stocks/csco/",
+      "mark_price": 133.23,
+      "mark_at": "2026-12-24T18:00:00Z",
+      "retrieved_at": "2026-12-26T20:11:22Z",
+      "source_url": "https://stockanalysis.com/stocks/csco/history/",
       "timestamp_precision": "minute",
-      "market_value_usd": 20553,
-      "unrealized_pnl_usd": 5569.831800000002,
+      "market_value_usd": 20783.879999999997,
+      "unrealized_pnl_usd": 5800.711799999999,
       "stop_reference": 86.44135499999999,
       "target_reference": null,
       "partial_profit_taken": true,
       "entry_session": "2026-11-13",
       "entry_at": "2026-11-13T17:22:05.000Z",
-      "holding_sessions": 28,
-      "valuation_type": "intraday"
+      "holding_sessions": 29,
+      "valuation_type": "regular-session-close"
     }
   ],
   "pending_orders": [],
@@ -219,15 +219,15 @@
       "realized_pnl_usd": -3185.5434899999927
     }
   ],
-  "previous_report": "reports/da-c-2026-12-22-entry-diagnostic-20261222T145829.html",
-  "latest_report": "reports/da-c-2026-12-23-entry-diagnostic-20261223T150121.html",
-  "review": "NET與CSCO的盤中觀察價都高於退出門檻。兩檔已在12/9分別半售獲利，剩餘部位視後續公告複核。NET於12/14公布的七年逾86億美元合約是先前已辨識的事件。約23億美元新增資本支出與部署進度仍需追蹤。本次查核公司公告與投資人關係頁面，未核到新的下修或合約取消，亦無完整市場消息覆蓋。兩檔都已超過20交易日複核點。",
-  "valuation_type": "intraday",
-  "valuation_session": "2026-12-23",
-  "valuation_retrieved_at": "2026-12-23T15:01:40Z",
-  "valuation_note": "現金與持股沿用本機帳本。持股以12/23正常盤分鐘報價估值，收盤參考值另列於日報。",
+  "previous_report": "reports/da-c-2026-12-23-entry-diagnostic-20261223T150121.html",
+  "latest_report": "reports/da-c-2026-12-26-closed-recovery-20261226T201010.html",
+  "review": "NET 和 CSCO 以 12/24 正常盤收盤估值，均高於各自的停損參考。兩檔已在 12/9 執行過一次半售，仍待正式持股複核。",
+  "valuation_type": "regular-session-close",
+  "valuation_session": "2026-12-24",
+  "valuation_retrieved_at": "2026-12-26T20:11:22Z",
+  "valuation_note": "用12/24提早收盤價及已存帳本估值。股息未完整入帳。",
   "missing_phase_audit": {
-    "as_of": "2026-12-23T15:04:02Z",
+    "as_of": "2026-12-26T20:11:22Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -253,7 +253,9 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24"
     ],
     "review_incomplete_dates": [],
     "weekend_closed_dates": [
@@ -266,49 +268,53 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-26"
     ],
     "holiday_closed_dates": [
       {
         "date": "2026-11-26",
         "reason": "Thanksgiving"
+      },
+      {
+        "date": "2026-12-25",
+        "reason": "Christmas"
       }
     ],
     "current_entry_persisted": false,
     "next_review_completed": false,
     "older_gap_records_preserved_in_previous_reports": true,
-    "current_entry_status": "readonly-diagnostic-ledger-blocked",
-    "current_day_classification": "regular-session-open",
+    "current_entry_status": "closed-recovery",
+    "current_day_classification": "weekend-closed",
     "partial_entry_dates": [],
     "current_review_persisted": false,
     "note": "缺漏依本機正式完成紀錄判定。12/22兩時段有唯讀查核，無正式記帳完成紀錄。",
-    "current_market_date": "2026-12-23",
+    "current_market_date": "2026-12-26",
     "current_review_status": "not-applicable",
     "next_review_scheduled_taipei": null
   },
-  "operation_phase": "entry",
+  "operation_phase": "recovery-closed",
   "operational_status": {
-    "status": "readonly-diagnostic-ledger-blocked",
-    "phase": "entry",
-    "session": "2026-12-23",
-    "started_at": "2026-12-23T15:01:21Z",
-    "triggered_at": "2026-12-23T15:01:04.312Z",
-    "diagnostic_completed_at": "2026-12-23T15:04:02Z",
-    "current_evaluation_completed_at": null,
+    "status": "closed-recovery-diagnostic",
+    "phase": "recovery-closed",
+    "session": "2026-12-26",
+    "started_at": "2026-12-26T20:10:10Z",
+    "diagnostic_completed_at": "2026-12-26T20:11:22Z",
     "evaluated_at": "2026-12-09T15:17:36.621Z",
+    "current_evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
     "local_health_updated": false
   },
   "performance": {
-    "return": 0.01955493366666694,
-    "exposure": 0.1354298777246104,
+    "return": 0.02220193366666693,
+    "exposure": 0.13766868890104206,
     "max_drawdown": null,
     "sharpe": null
   },
   "execution_failure": {
     "code": "WORKSPACE_READ_ONLY",
-    "message": "工作目錄唯讀，未寫入新委託、成交或本機執行紀錄"
+    "message": "本機工作目錄唯讀，無法寫入健康紀錄。這次為過期休市補觸發，沒有執行模擬委託。"
   },
   "limitations": [
     "僅紙上前瞻模擬。",
@@ -380,5 +386,6 @@
       "partial_profit_taken": true,
       "decision_at": null
     }
-  ]
+  ],
+  "valuation_ended_at": "2026-12-24T18:00:00Z"
 }
