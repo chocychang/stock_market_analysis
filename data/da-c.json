@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "2026-12-26-closed-recovery-20261226T201010-da-c",
-  "updated_at": "2026-12-26T20:11:22Z",
+  "version": "2026-12-27-entry-closed-20261227T145626-da-c",
+  "updated_at": "2026-12-27T14:57:08Z",
   "name": "大C",
-  "status": "休市補觸發，已核對最近收盤估值",
+  "status": "週日休市查核，沿用12/24收盤估值",
   "capital_usd": 300000,
   "cash_usd": 264443.0201000001,
   "nav_usd": 306660.5801000001,
@@ -219,15 +219,15 @@
       "realized_pnl_usd": -3185.5434899999927
     }
   ],
-  "previous_report": "reports/da-c-2026-12-23-entry-diagnostic-20261223T150121.html",
-  "latest_report": "reports/da-c-2026-12-26-closed-recovery-20261226T201010.html",
-  "review": "NET 和 CSCO 以 12/24 正常盤收盤估值，均高於各自的停損參考。兩檔已在 12/9 執行過一次半售，仍待正式持股複核。",
+  "previous_report": "reports/da-c-2026-12-26-closed-recovery-20261226T201010.html",
+  "latest_report": "reports/da-c-2026-12-27-entry-closed-20261227T145626.html",
+  "review": "NET 54 股與 CSCO 156 股沿用12/24正常盤收盤估值。休市期間無新委託。",
   "valuation_type": "regular-session-close",
   "valuation_session": "2026-12-24",
   "valuation_retrieved_at": "2026-12-26T20:11:22Z",
   "valuation_note": "用12/24提早收盤價及已存帳本估值。股息未完整入帳。",
   "missing_phase_audit": {
-    "as_of": "2026-12-26T20:11:22Z",
+    "as_of": "2026-12-27T14:57:08Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -269,7 +269,8 @@
       "2026-12-13",
       "2026-12-19",
       "2026-12-20",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "holiday_closed_dates": [
       {
@@ -284,27 +285,29 @@
     "current_entry_persisted": false,
     "next_review_completed": false,
     "older_gap_records_preserved_in_previous_reports": true,
-    "current_entry_status": "closed-recovery",
+    "current_entry_status": "weekend-closed-observation",
     "current_day_classification": "weekend-closed",
     "partial_entry_dates": [],
     "current_review_persisted": false,
     "note": "缺漏依本機正式完成紀錄判定。12/22兩時段有唯讀查核，無正式記帳完成紀錄。",
-    "current_market_date": "2026-12-26",
+    "current_market_date": "2026-12-27",
     "current_review_status": "not-applicable",
     "next_review_scheduled_taipei": null
   },
-  "operation_phase": "recovery-closed",
+  "operation_phase": "entry-closed",
   "operational_status": {
-    "status": "closed-recovery-diagnostic",
-    "phase": "recovery-closed",
-    "session": "2026-12-26",
-    "started_at": "2026-12-26T20:10:10Z",
-    "diagnostic_completed_at": "2026-12-26T20:11:22Z",
+    "status": "weekend-closed-observation",
+    "phase": "entry-closed",
+    "session": "2026-12-27",
+    "started_at": "2026-12-27T14:56:26Z",
+    "diagnostic_completed_at": "2026-12-27T14:57:08Z",
     "evaluated_at": "2026-12-09T15:17:36.621Z",
     "current_evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
-    "local_health_updated": false
+    "local_health_updated": false,
+    "triggered_at": "2026-12-27T14:56:12.113Z",
+    "evaluation_completed_at": null
   },
   "performance": {
     "return": 0.02220193366666693,
@@ -314,7 +317,7 @@
   },
   "execution_failure": {
     "code": "WORKSPACE_READ_ONLY",
-    "message": "本機工作目錄唯讀，無法寫入健康紀錄。這次為過期休市補觸發，沒有執行模擬委託。"
+    "message": "正式交易評估因休市未執行。本機唯讀，無法存入本次健康紀錄。"
   },
   "limitations": [
     "僅紙上前瞻模擬。",
