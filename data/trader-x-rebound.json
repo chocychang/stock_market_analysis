@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "2026-12-28-entry-diagnostic-20261228T2300-trader-x-rebound",
-  "updated_at": "2026-12-28T15:00:08Z",
+  "version": "2026-12-28-review-diagnostic-20261229T0103-trader-x-rebound",
+  "updated_at": "2026-12-28T17:03:20Z",
   "name": "交易X跌深反彈",
-  "status": "12/28 唯讀查核完成，正式記帳受阻",
+  "status": "01:00 唯讀查核，正式記帳受阻",
   "capital_usd": 300000,
   "cash_usd": 300000,
   "nav_usd": 300000,
@@ -17,15 +17,15 @@
   "previous_trading_evaluated_at": "2026-12-09T15:16:37.858Z",
   "recent_execution_session": "2026-12-09",
   "recent_executions": [],
-  "previous_report": "reports/trader-x-rebound-2026-12-27-review-closed-20261228T0100.html",
-  "latest_report": "reports/trader-x-rebound-2026-12-28-entry-diagnostic-20261228T2300.html",
-  "review": "40檔主來源初查無標的同時符合三項反彈條件。缺規則指定的第二來源21日成交量核對，正式判定0/40，帳本仍為全現金。",
+  "previous_report": "reports/trader-x-rebound-2026-12-28-entry-diagnostic-20261228T2300.html",
+  "latest_report": "reports/trader-x-rebound-2026-12-28-review-diagnostic-20261229T0103.html",
+  "review": "按截至 12/24 的 21 根日 K 獨立重算 40 檔，主來源初查無股票同時符合三項反彈條件。第二來源成交量未核實，正式判定 0/40。",
   "valuation_type": "intraday",
   "valuation_session": "2026-12-28",
   "valuation_retrieved_at": null,
-  "valuation_note": "持股採12/28正常盤參考價，各股報價時間不同。12/24收盤估值另列。股息未完整入帳。",
+  "valuation_note": "12/28 正常盤報價僅供估值。12/24 收盤參考值另列。股息未完整入帳。",
   "missing_phase_audit": {
-    "as_of": "2026-12-28T15:00:08Z",
+    "as_of": "2026-12-28T17:03:20Z",
     "last_completed_regular_evaluation": "2026-12-09-runner-completed-scan-blocked",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -117,25 +117,26 @@
     "current_day_classification": "regular-session-open",
     "partial_entry_dates": [],
     "note": "保留已知漏跑。12/25休市，12/26、12/27為週末。正式完成以本機紀錄為準。",
-    "current_review_status": "upcoming-not-run",
+    "current_review_status": "readonly-diagnostic-ledger-blocked",
     "current_market_date": "2026-12-28",
     "next_review_scheduled_taipei": "2026-12-29T01:00:00+08:00"
   },
-  "operation_phase": "entry",
+  "operation_phase": "review",
   "operational_status": {
     "status": "readonly-diagnostic-ledger-blocked",
-    "phase": "entry",
+    "phase": "review",
     "session": "2026-12-28",
-    "started_at": "2026-12-28T15:00:07Z",
+    "started_at": "2026-12-28T17:03:19Z",
     "precheck_started_at": "2026-12-28T14:55:49Z",
-    "triggered_at": "2026-12-28T14:55:30.232Z",
-    "diagnostic_completed_at": "2026-12-28T15:00:08Z",
+    "triggered_at": "2026-12-28T17:03:02.243Z",
+    "diagnostic_completed_at": "2026-12-28T17:03:20Z",
     "evaluated_at": "2026-12-09T15:16:37.858Z",
     "current_evaluation_completed_at": null,
     "evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
-    "local_health_updated": false
+    "local_health_updated": false,
+    "review_started_at": "2026-12-28T17:03:19Z"
   },
   "performance": {
     "return": 0,
@@ -1090,7 +1091,9 @@
       "not_scanned": 40,
       "signal_matched": null,
       "formal_validated": 0
-    }
+    },
+    "review_recomputed_at": "2026-12-28T17:03:20Z",
+    "evidence_reused_from": "reports/trader-x-rebound-2026-12-28-entry-diagnostic-20261228T2300.html"
   },
   "entry_phase_status": {
     "phase": "entry",
@@ -1099,14 +1102,17 @@
     "diagnostic_completed_at": "2026-12-28T15:00:08Z"
   },
   "review_phase_status": {
-    "phase": "review",
     "session": "2026-12-28",
-    "status": "upcoming-not-run"
+    "phase": "review",
+    "status": "diagnostic-only-ledger-blocked",
+    "started_at": "2026-12-28T17:03:19Z",
+    "diagnostic_completed_at": "2026-12-28T17:03:20Z",
+    "entry_report": "reports/trader-x-rebound-2026-12-28-entry-diagnostic-20261228T2300.html"
   },
   "strategy_comparison": {
     "status": "incomplete",
     "started_at": "2026-11-13T15:52:05.661Z",
-    "as_of": "2026-12-28T15:00:08Z",
+    "as_of": "2026-12-28T17:03:20Z",
     "valuation_type": "intraday",
     "note": "本次為唯讀盤中估值。兩個策略的起點曝險不同，且執行、股息與成交量驗證尚有缺口。",
     "accounts": [
@@ -1114,10 +1120,10 @@
         "name": "順勢突破",
         "href": "./trader-x.html",
         "baseline_nav_usd": 299766.81194,
-        "nav_usd": 297881.088915,
+        "nav_usd": 297901.088915,
         "return_fraction": null,
-        "exposure": 0.03904806458968964,
-        "valuation_at": "2026-12-28T14:50:00Z",
+        "exposure": 0.03911257942170386,
+        "valuation_at": "2026-12-28T16:57:00Z",
         "position_count": 1,
         "baseline_positions": [
           {
