@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "version": "2026-12-29-entry-diagnostic-20261229T2300-trader-x",
-  "updated_at": "2026-12-29T15:00:06Z",
+  "version": "2026-12-29-review-diagnostic-20261230T0100-trader-x",
+  "updated_at": "2026-12-29T17:00:06.579Z",
   "name": "交易X",
-  "status": "12/29唯讀查核完成，正式記帳受阻",
+  "status": "12/30 台灣 01:00 唯讀查核，正式記帳受阻",
   "capital_usd": 300000,
   "cash_usd": 286249.408915,
-  "nav_usd": 297866.848915,
-  "pnl_usd": -2133.1510850000195,
+  "nav_usd": 297857.248915,
+  "pnl_usd": -2142.7510849999962,
   "realized_pnl_usd": -3187.398445,
-  "unrealized_pnl_usd": 1054.2473600000012,
+  "unrealized_pnl_usd": 1044.6473600000008,
   "positions": [
     {
       "ticker": "META",
       "shares": 16,
       "cost_usd": 10563.19264,
       "average_cost": 660.19954,
-      "mark_price": 726.09,
-      "mark_at": "2026-12-29T14:44:00Z",
-      "retrieved_at": "2026-12-29T15:00:06Z",
+      "mark_price": 725.49,
+      "mark_at": "2026-12-29T16:54:00Z",
+      "retrieved_at": "2026-12-29T17:00:06.579Z",
       "source_url": "https://stockanalysis.com/stocks/meta/",
-      "market_value_usd": 11617.44,
-      "unrealized_pnl_usd": 1054.2473600000012,
+      "market_value_usd": 11607.84,
+      "unrealized_pnl_usd": 1044.6473600000008,
       "stop_reference": 607.1681114285713,
       "target_reference": 766.2623971428569,
       "partial_profit_taken": null,
@@ -237,13 +237,13 @@
       "planned_risk_usd": 858.21754693
     }
   ],
-  "previous_report": "reports/trader-x-2026-12-28-review-diagnostic-20261229T0103.html",
-  "latest_report": "reports/trader-x-2026-12-29-entry-diagnostic-20261229T2300.html",
-  "review": "META 16股已持有14個美股交易日，超過10日退出上限。本機唯讀，模擬賣單未能保存。40檔的單一來源價格初查僅AVGO達突破門檻，12/28收盤404.12高於前20日最高403.00。獨立來源價格口徑未核實，未建立買單。",
+  "previous_report": "reports/trader-x-2026-12-29-entry-diagnostic-20261229T2300.html",
+  "latest_report": "reports/trader-x-2026-12-29-review-diagnostic-20261230T0100.html",
+  "review": "META 16 股已持有 14 個美股交易日，觸及 10 日時間退出規則。本機帳本唯讀，未保存賣單。40 檔沿用前一時段已取得的 12/28 完整日線，重新核對唯一候選 AVGO。收盤 404.12 美元，高於前 20 日最高 403.00 美元。其他來源支持收盤和關鍵高點，11/27 最高價有 0.01 美元差異，完整價格口徑仍缺正式核驗，且本機帳本唯讀。未保存買單。",
   "valuation_type": "intraday",
   "valuation_session": "2026-12-29",
-  "valuation_retrieved_at": "2026-12-29T15:00:06Z",
-  "valuation_note": "正常盤參考估值，沿用本機股數及現金。12/28收盤估值另列，股息未完整入帳。",
+  "valuation_retrieved_at": "2026-12-29T17:00:06.579Z",
+  "valuation_note": "美東 12/29 正常盤參考估值，盤中行情僅用於估值。",
   "missing_phase_audit": {
     "as_of": "2026-12-29T15:00:06Z",
     "last_completed_regular_evaluation": "2026-12-09",
@@ -343,25 +343,26 @@
     "current_market_date": "2026-12-29",
     "next_review_scheduled_taipei": "2026-12-30T01:00:00+08:00"
   },
-  "operation_phase": "entry",
+  "operation_phase": "review",
   "operational_status": {
     "status": "readonly-diagnostic-ledger-blocked",
-    "phase": "entry",
+    "phase": "review",
     "session": "2026-12-29",
-    "started_at": "2026-12-29T15:00:05Z",
-    "precheck_started_at": "2026-12-29T14:56:07Z",
-    "triggered_at": "2026-12-29T14:55:50.806Z",
-    "diagnostic_completed_at": "2026-12-29T15:00:06Z",
-    "local_health_updated": false,
-    "evaluated_at": "2026-12-09T15:16:37.858Z",
+    "started_at": "2026-12-29T17:00:06.121Z",
+    "review_started_at": "2026-12-29T17:00:06.121Z",
+    "triggered_at": "2026-12-29T16:58:52.451Z",
+    "diagnostic_completed_at": "2026-12-29T17:00:06.579Z",
     "evaluation_completed_at": null,
-    "current_evaluation_completed_at": null,
     "published_at": null,
-    "pages_verified_at": null
+    "pages_verified_at": null,
+    "local_health_updated": false,
+    "executable_decisions": 0,
+    "pending_created": 0,
+    "trade_count": 0
   },
   "performance": {
-    "return": -0.007110503616666731,
-    "exposure": 0.03900212474908606,
+    "return": -0.007142503616666654,
+    "exposure": 0.03897115159118571,
     "closed_trade_count": 5,
     "winning_trade_count": 1,
     "win_rate": 0.2,
@@ -1241,9 +1242,20 @@
     "diagnostic_completed_at": "2026-12-29T15:00:06Z"
   },
   "review_phase_status": {
+    "status": "readonly-diagnostic-ledger-blocked",
     "phase": "review",
     "session": "2026-12-29",
-    "status": "upcoming-not-run"
+    "started_at": "2026-12-29T17:00:06.121Z",
+    "review_started_at": "2026-12-29T17:00:06.121Z",
+    "triggered_at": "2026-12-29T16:58:52.451Z",
+    "diagnostic_completed_at": "2026-12-29T17:00:06.579Z",
+    "evaluation_completed_at": null,
+    "published_at": null,
+    "pages_verified_at": null,
+    "local_health_updated": false,
+    "executable_decisions": 0,
+    "pending_created": 0,
+    "trade_count": 0
   },
   "exit_diagnostic": {
     "ticker": "META",
@@ -1252,9 +1264,9 @@
     "rule": "TIME_EXIT",
     "decision_at": null,
     "recorded_pending": false,
-    "reference_price": 726.09,
-    "quote_at": "2026-12-29T14:44:00Z",
-    "retrieved_at": "2026-12-29T15:00:06Z",
+    "reference_price": 725.49,
+    "quote_at": "2026-12-29T16:54:00Z",
+    "retrieved_at": "2026-12-29T17:00:06.579Z",
     "source_url": "https://stockanalysis.com/stocks/meta/",
     "corporate_action": {
       "cash_dividend_per_share": 0.525,
@@ -1267,18 +1279,18 @@
   "strategy_comparison": {
     "status": "incomplete",
     "started_at": "2026-11-13T15:52:05.661Z",
-    "as_of": "2026-12-29T15:00:06Z",
+    "as_of": "2026-12-29T17:00:06.579Z",
     "valuation_type": "intraday",
-    "note": "本次為唯讀盤中估值。兩個策略的起點曝險不同，且執行、股息與成交量驗證尚有缺口。",
+    "note": "01:00 唯讀盤中診斷。起點曝險、股息及完整執行紀錄仍有差異與缺口。",
     "accounts": [
       {
         "name": "順勢突破",
         "href": "./trader-x.html",
         "baseline_nav_usd": 299766.81194,
-        "nav_usd": 297866.848915,
+        "nav_usd": 297857.248915,
         "return_fraction": null,
-        "exposure": 0.03900212474908606,
-        "valuation_at": "2026-12-29T14:44:00Z",
+        "exposure": 0.03897115159118571,
+        "valuation_at": "2026-12-29T16:54:00Z",
         "position_count": 1,
         "baseline_positions": [
           {
@@ -1358,5 +1370,31 @@
     "published_at": null,
     "pages_verified_at": null,
     "local_health_updated": false
+  },
+  "review_quote_checks": [
+    {
+      "price": 725.49,
+      "quote_at": "2026-12-29T16:54:00Z",
+      "retrieved_at": "2026-12-29T17:00:06.579Z",
+      "source_url": "https://stockanalysis.com/stocks/meta/",
+      "session_type": "regular",
+      "purpose": "valuation-only"
+    },
+    {
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/meta",
+      "retrieved_at": "2026-12-29T17:00:06.579Z",
+      "result": "no-quote"
+    }
+  ],
+  "review_candidate_cross_check": {
+    "ticker": "AVGO",
+    "close": 404.12,
+    "prior20_high": 403,
+    "price_confirmation": "關鍵價位一致，21 筆完整價格口徑未正式核驗",
+    "source_urls": [
+      "https://stockanalysis.com/stocks/avgo/history/",
+      "https://www.investing.com/equities/avago-technologies-historical-data",
+      "https://ycharts.com/companies/AVGO/price"
+    ]
   }
 }
