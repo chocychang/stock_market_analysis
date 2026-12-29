@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "2026-12-28-entry-diagnostic-20261228T2300-xiao-c",
-  "updated_at": "2026-12-28T15:00:08Z",
+  "version": "2026-12-29-entry-diagnostic-20261229T2300-xiao-c",
+  "updated_at": "2026-12-29T15:00:06Z",
   "name": "小C",
-  "status": "12/28 唯讀查核完成，正式記帳受阻",
+  "status": "12/29唯讀查核完成，正式記帳受阻",
   "capital_usd": 300000,
   "cash_usd": 300000,
   "nav_usd": 300000,
@@ -17,15 +17,15 @@
   "previous_trading_evaluated_at": "2026-12-09T15:04:51.098Z",
   "recent_execution_session": "2026-12-09",
   "recent_executions": [],
-  "previous_report": "reports/xiao-c-2026-12-27-entry-closed-20261227T145626.html",
-  "latest_report": "reports/xiao-c-2026-12-28-entry-diagnostic-20261228T2300.html",
-  "review": "未找到12/28開盤前封存的晨報或結構化訊號。帳本為全現金，沒有合格開盤委託。",
+  "previous_report": "reports/xiao-c-2026-12-28-entry-diagnostic-20261228T2300.html",
+  "latest_report": "reports/xiao-c-2026-12-29-entry-diagnostic-20261229T2300.html",
+  "review": "未找到12/29開盤前封存的晨報及結構化訊號。帳本維持30萬美元現金，無合格開盤委託。",
   "valuation_type": "intraday",
-  "valuation_session": "2026-12-28",
+  "valuation_session": "2026-12-29",
   "valuation_retrieved_at": null,
-  "valuation_note": "持股採12/28正常盤參考價，各股報價時間不同。12/24收盤估值另列。股息未完整入帳。",
+  "valuation_note": "正常盤參考估值，沿用本機股數及現金。12/28收盤估值另列，股息未完整入帳。",
   "missing_phase_audit": {
-    "as_of": "2026-12-28T15:00:08Z",
+    "as_of": "2026-12-29T15:00:06Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -52,7 +52,8 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-28"
     ],
     "review_incomplete_dates": [],
     "weekend_closed_dates": [
@@ -88,8 +89,8 @@
       "2026-12-04"
     ],
     "current_review_persisted": false,
-    "note": "保留已知漏跑。12/25休市，12/26、12/27為週末。正式完成以本機紀錄為準。",
-    "current_market_date": "2026-12-28",
+    "note": "12/28公開查核有報告，但本機沒有正式完成紀錄。12/25休市，12/26與12/27為週末。",
+    "current_market_date": "2026-12-29",
     "current_review_status": "not-applicable",
     "next_review_scheduled_taipei": null
   },
@@ -97,17 +98,17 @@
   "operational_status": {
     "status": "readonly-diagnostic-ledger-blocked",
     "phase": "entry",
-    "session": "2026-12-28",
-    "started_at": "2026-12-28T15:00:07Z",
-    "precheck_started_at": "2026-12-28T14:55:49Z",
-    "triggered_at": "2026-12-28T14:55:30.232Z",
-    "diagnostic_completed_at": "2026-12-28T15:00:08Z",
+    "session": "2026-12-29",
+    "started_at": "2026-12-29T15:00:05Z",
+    "precheck_started_at": "2026-12-29T14:56:07Z",
+    "triggered_at": "2026-12-29T14:55:50.806Z",
+    "diagnostic_completed_at": "2026-12-29T15:00:06Z",
+    "local_health_updated": false,
     "evaluated_at": "2026-12-09T15:04:51.098Z",
-    "current_evaluation_completed_at": null,
     "evaluation_completed_at": null,
+    "current_evaluation_completed_at": null,
     "published_at": null,
-    "pages_verified_at": null,
-    "local_health_updated": false
+    "pages_verified_at": null
   },
   "performance": {
     "return": 0,
@@ -117,7 +118,7 @@
   },
   "execution_failure": {
     "code": "WORKSPACE_READ_ONLY",
-    "message": "本機唯讀，未保存新委託、成交或健康紀錄"
+    "message": "本機唯讀，未存新意圖、成交或健康紀錄"
   },
   "limitations": [
     "僅紙上前瞻模擬。",
@@ -127,15 +128,17 @@
   "signal_archive_valid": false,
   "source_execution_allowed": false,
   "morning_signal_diagnostic": {
-    "session": "2026-12-28",
+    "session": "2026-12-29",
     "local_signal_found": false,
-    "github_archive_found": false
+    "github_archive_found": false,
+    "archive_path": "archives/2026-12-29-morning.html"
   },
   "previous_close_diagnostic": {
-    "session": "2026-12-24",
+    "session": "2026-12-28",
     "nav_usd": 300000,
     "positions": [],
-    "ended_at": "2026-12-24T18:00:00Z"
+    "ended_at": "2026-12-28T21:00:00Z",
+    "account_basis": "沿用既有帳本的現金與股數"
   },
   "source_state_sha256": "c808895fd81d4c2b7d3ae556754d612689a3f4d4f844ba9e7dd11f97af692950",
   "source_commit": null,
