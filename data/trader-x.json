@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "version": "2026-12-31-entry-diagnostic-20261231T2300-trader-x",
-  "updated_at": "2026-12-31T15:01:05.503Z",
+  "version": "2026-12-31-review-diagnostic-20270101T0100-trader-x",
+  "updated_at": "2026-12-31T17:02:49.962Z",
   "name": "交易X",
-  "status": "12/31 唯讀查核，正式記帳受阻",
+  "status": "台灣 1/1 01:00 唯讀查核，正式記帳受阻",
   "capital_usd": 300000,
   "cash_usd": 286249.408915,
-  "nav_usd": 297412.288915,
-  "pnl_usd": -2587.711085000017,
+  "nav_usd": 297377.248915,
+  "pnl_usd": -2622.7510849999962,
   "realized_pnl_usd": -3187.398445,
-  "unrealized_pnl_usd": 599.6873599999999,
+  "unrealized_pnl_usd": 564.6473600000008,
   "positions": [
     {
       "ticker": "META",
       "shares": 16,
       "cost_usd": 10563.19264,
       "average_cost": 660.19954,
-      "mark_price": 697.68,
-      "mark_at": "2026-12-31T14:53:00Z",
-      "retrieved_at": "2026-12-31T15:00:07.602Z",
-      "source_url": "https://stockanalysis.com/stocks/meta/history/",
-      "market_value_usd": 11162.88,
-      "unrealized_pnl_usd": 599.6873599999999,
+      "mark_price": 695.49,
+      "mark_at": "2026-12-31T17:00:00Z",
+      "retrieved_at": "2026-12-31T17:02:49.962Z",
+      "source_url": "https://stockanalysis.com/stocks/meta/",
+      "market_value_usd": 11127.84,
+      "unrealized_pnl_usd": 564.6473600000008,
       "stop_reference": 607.1681114285713,
       "target_reference": 766.2623971428569,
       "partial_profit_taken": null,
@@ -237,15 +237,15 @@
       "planned_risk_usd": 858.21754693
     }
   ],
-  "previous_report": "reports/trader-x-2026-12-30-review-diagnostic-20261231T0100.html",
-  "latest_report": "reports/trader-x-2026-12-31-entry-diagnostic-20261231T2300.html",
-  "review": "META 16 股持有至第 16 個美股交易日，符合時間退出。NET 是 40 檔中唯一符合突破條件的候選，12/30 收盤 417.01 美元，高於此前 20 日最高 403.26 美元，兩來源 21 根完整日線價格一致。本機唯讀，兩筆模擬委託均無法建立。",
+  "previous_report": "reports/trader-x-2026-12-31-entry-diagnostic-20261231T2300.html",
+  "latest_report": "reports/trader-x-2026-12-31-review-diagnostic-20270101T0100.html",
+  "review": "META 16 股已持有 16 個美股交易日，超過 10 日退出上限。NET 的 21 根日線經雙來源核對，12/30 收盤 417.01 美元，高於此前 20 日最高 403.26 美元。帳本唯讀，未建立模擬賣單或買單。",
   "valuation_type": "intraday",
   "valuation_session": "2026-12-31",
-  "valuation_retrieved_at": "2026-12-31T15:00:07.602Z",
-  "valuation_note": "美東 12/31 正常盤參考估值，報價只用於估值。",
+  "valuation_retrieved_at": "2026-12-31T17:02:49.962Z",
+  "valuation_note": "美東 12/31 正常盤參考估值。12:00 美東報價僅用於盤中估值。",
   "missing_phase_audit": {
-    "as_of": "2026-12-31T15:01:05.503Z",
+    "as_of": "2026-12-31T17:02:49.962Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -343,18 +343,19 @@
     "current_day_classification": "regular-session-open",
     "partial_entry_dates": [],
     "note": "美東 12/30 的適用時段有公開查核報告，仍缺正式帳本及健康紀錄。12/25 為聖誕節休市，12/26–27 為週末。",
-    "current_review_status": "upcoming-not-run",
+    "current_review_status": "readonly-diagnostic-ledger-blocked",
     "current_market_date": "2026-12-31",
-    "next_review_scheduled_taipei": "2027-01-01T01:00:00+08:00"
+    "next_review_scheduled_taipei": null
   },
-  "operation_phase": "entry",
+  "operation_phase": "review",
   "operational_status": {
-    "status": "readonly-diagnostic-ledger-blocked",
+    "phase": "review",
     "session": "2026-12-31",
-    "phase": "entry",
-    "started_at": "2026-12-31T15:00:02.011Z",
-    "triggered_at": "2026-12-31T14:57:27.769Z",
-    "diagnostic_completed_at": "2026-12-31T15:01:05.503Z",
+    "status": "readonly-diagnostic-ledger-blocked",
+    "triggered_at": "2026-12-31T17:02:29.810Z",
+    "review_started_at": "2026-12-31T17:02:49.301Z",
+    "started_at": "2026-12-31T17:02:49.301Z",
+    "diagnostic_completed_at": "2026-12-31T17:02:49.962Z",
     "evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
@@ -363,8 +364,8 @@
     "pending_created": 0
   },
   "performance": {
-    "return": -0.008625703616666725,
-    "exposure": 0.0375333515663515,
+    "return": -0.008742503616666654,
+    "exposure": 0.037419943995718026,
     "closed_trade_count": 5,
     "winning_trade_count": 1,
     "win_rate": 0.2,
@@ -1418,7 +1419,17 @@
   "review_phase_status": {
     "phase": "review",
     "session": "2026-12-31",
-    "status": "upcoming-not-run"
+    "status": "readonly-diagnostic-ledger-blocked",
+    "triggered_at": "2026-12-31T17:02:29.810Z",
+    "review_started_at": "2026-12-31T17:02:49.301Z",
+    "started_at": "2026-12-31T17:02:49.301Z",
+    "diagnostic_completed_at": "2026-12-31T17:02:49.962Z",
+    "evaluation_completed_at": null,
+    "published_at": null,
+    "pages_verified_at": null,
+    "local_health_updated": false,
+    "trade_count": 0,
+    "pending_created": 0
   },
   "exit_diagnostic": {
     "ticker": "META",
@@ -1427,10 +1438,10 @@
     "rule": "TIME_EXIT",
     "decision_at": null,
     "recorded_pending": false,
-    "reference_price": 697.68,
-    "quote_at": "2026-12-31T14:53:00Z",
-    "retrieved_at": "2026-12-31T15:00:07.602Z",
-    "source_url": "https://stockanalysis.com/stocks/meta/history/",
+    "reference_price": 695.49,
+    "quote_at": "2026-12-31T17:00:00Z",
+    "retrieved_at": "2026-12-31T17:02:49.962Z",
+    "source_url": "https://stockanalysis.com/stocks/meta/",
     "corporate_action": {
       "cash_dividend_per_share": 0.525,
       "gross_if_eligible": 8.4,
@@ -1442,18 +1453,18 @@
   "strategy_comparison": {
     "status": "incomplete",
     "started_at": "2026-11-13T15:52:05.661Z",
-    "as_of": "2026-12-31T15:01:05.503Z",
+    "as_of": "2026-12-31T17:02:49.962Z",
     "valuation_type": "intraday",
-    "note": "唯讀盤中估值，股息、執行及完整收盤序列仍有缺口。",
+    "note": "01:00 唯讀盤中估值，股息、執行及完整收盤序列仍有缺口。",
     "accounts": [
       {
         "name": "順勢突破",
         "href": "./trader-x.html",
         "baseline_nav_usd": 299766.81194,
-        "nav_usd": 297412.288915,
+        "nav_usd": 297377.248915,
         "return_fraction": null,
-        "exposure": 0.0375333515663515,
-        "valuation_at": "2026-12-31T14:53:00Z",
+        "exposure": 0.037419943995718026,
+        "valuation_at": "2026-12-31T17:00:00Z",
         "position_count": 1,
         "baseline_positions": [
           {
@@ -1509,7 +1520,7 @@
     "trade_count": 0,
     "pending_created": 0
   },
-  "valuation_ended_at": "2026-12-31T14:53:00Z",
+  "valuation_ended_at": "2026-12-31T17:00:00Z",
   "previous_regular_entry_phase_status": {
     "session": "2026-12-23",
     "phase": "entry",
@@ -1550,20 +1561,32 @@
       "https://www.investing.com/equities/cloudflare-inc-historical-data"
     ]
   },
-  "valuation_quote_checks": [
+  "review_quote_checks": [
     {
-      "price": 703.55,
-      "quote_at": "2026-12-31T14:29:00Z",
-      "retrieved_at": "2026-12-31T15:00:02.533Z",
+      "ticker": "META",
+      "price": 695.49,
+      "quote_at": "2026-12-31T17:00:00Z",
+      "retrieved_at": "2026-12-31T17:02:49.962Z",
       "source_url": "https://stockanalysis.com/stocks/meta/",
-      "reason": "timestamp-before-regular-open"
-    },
-    {
-      "price": 697.68,
-      "quote_at": "2026-12-31T14:53:00Z",
-      "retrieved_at": "2026-12-31T15:00:07.602Z",
-      "source_url": "https://stockanalysis.com/stocks/meta/history/",
       "purpose": "valuation-only"
     }
-  ]
+  ],
+  "review_candidate_cross_check": {
+    "ticker": "NET",
+    "signal_session": "2026-12-30",
+    "close": 417.01,
+    "prior20_high": 403.26,
+    "ohlc_matched_bars": 21,
+    "atr14": 21.817857142857147,
+    "decision_at": null,
+    "recorded_pending": false,
+    "source_urls": [
+      "https://stockanalysis.com/stocks/net/history/",
+      "https://www.investing.com/equities/cloudflare-inc-historical-data"
+    ],
+    "regular_session": "2026-12-31",
+    "same_signal_session": true,
+    "previous_evidence_reused": true,
+    "primary_signal_close_rechecked_at": "2026-12-31T17:02:49.962Z"
+  }
 }
