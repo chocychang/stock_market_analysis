@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "version": "2026-12-30-entry-diagnostic-20261230T2300-da-c",
-  "updated_at": "2026-12-30T15:00:47.503Z",
+  "version": "2026-12-31-entry-diagnostic-20261231T2300-da-c",
+  "updated_at": "2026-12-31T15:01:05.503Z",
   "name": "大C",
-  "status": "12/30 唯讀查核，正式記帳受阻",
+  "status": "12/31 唯讀查核，正式記帳受阻",
   "capital_usd": 300000,
   "cash_usd": 264443.0201000001,
-  "nav_usd": 308335.12010000006,
-  "pnl_usd": 8335.120100000058,
+  "nav_usd": 308339.38010000007,
+  "pnl_usd": 8339.380100000068,
   "realized_pnl_usd": -5549.502399999976,
-  "unrealized_pnl_usd": 13884.622500000001,
+  "unrealized_pnl_usd": 13888.882500000007,
   "positions": [
     {
       "ticker": "NET",
       "shares": 54,
       "cost_usd": 15024.309299999999,
       "average_cost": 278.22794999999996,
-      "mark_price": 414.15,
-      "mark_at": "2026-12-30T14:34:00Z",
-      "retrieved_at": "2026-12-30T15:00:47.503Z",
+      "mark_price": 417.06,
+      "mark_at": "2026-12-31T14:40:00Z",
+      "retrieved_at": "2026-12-31T15:00:02.533Z",
       "source_url": "https://stockanalysis.com/stocks/net/",
-      "market_value_usd": 22364.1,
-      "unrealized_pnl_usd": 7339.7907,
+      "market_value_usd": 22521.24,
+      "unrealized_pnl_usd": 7496.930700000003,
       "stop_reference": 250.40515499999998,
       "target_reference": null,
       "partial_profit_taken": true,
-      "holding_sessions": 37,
+      "holding_sessions": 38,
       "entry_session": "2026-11-06",
       "valuation_type": "intraday"
     },
@@ -34,16 +34,16 @@
       "shares": 156,
       "cost_usd": 14983.168199999998,
       "average_cost": 96.04594999999999,
-      "mark_price": 138,
-      "mark_at": "2026-12-30T14:51:00Z",
-      "retrieved_at": "2026-12-30T15:00:47.503Z",
+      "mark_price": 137.02,
+      "mark_at": "2026-12-31T14:50:00Z",
+      "retrieved_at": "2026-12-31T15:00:02.533Z",
       "source_url": "https://stockanalysis.com/stocks/csco/",
-      "market_value_usd": 21528,
-      "unrealized_pnl_usd": 6544.831800000002,
+      "market_value_usd": 21375.120000000003,
+      "unrealized_pnl_usd": 6391.951800000004,
       "stop_reference": 86.44135499999999,
       "target_reference": null,
       "partial_profit_taken": true,
-      "holding_sessions": 32,
+      "holding_sessions": 33,
       "entry_session": "2026-11-13",
       "valuation_type": "intraday"
     }
@@ -215,15 +215,15 @@
       "realized_pnl_usd": -3185.5434899999927
     }
   ],
-  "previous_report": "reports/da-c-2026-12-29-entry-diagnostic-20261229T2300.html",
-  "latest_report": "reports/da-c-2026-12-30-entry-diagnostic-20261230T2300.html",
-  "review": "針對 NET 與 CSCO 檢視公司公告，未核實新的交易事件。兩檔均已按規則減半，盤中參考價高於停損線，20 交易日檢視已到期。",
+  "previous_report": "reports/da-c-2026-12-30-entry-diagnostic-20261230T2300.html",
+  "latest_report": "reports/da-c-2026-12-31-entry-diagnostic-20261231T2300.html",
+  "review": "NET 與 CSCO 的盤中參考價均高於停損門檻，兩檔均已按規則減半且超過 20 個交易日檢視點。有限查核未核實新的交易事件或足以否定持倉理由的公告。",
   "valuation_type": "intraday",
-  "valuation_session": "2026-12-30",
-  "valuation_retrieved_at": "2026-12-30T15:00:47.503Z",
-  "valuation_note": "美東 12/30 正常盤參考估值。報價早於保存交易決策所需的時點，僅用於估值。",
+  "valuation_session": "2026-12-31",
+  "valuation_retrieved_at": "2026-12-31T15:00:02.533Z",
+  "valuation_note": "美東 12/31 正常盤參考估值，報價只用於估值。",
   "missing_phase_audit": {
-    "as_of": "2026-12-30T15:00:47.503Z",
+    "as_of": "2026-12-31T15:01:05.503Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -253,7 +253,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "review_incomplete_dates": [],
     "weekend_closed_dates": [
@@ -287,18 +288,19 @@
     "current_day_classification": "regular-session-open",
     "partial_entry_dates": [],
     "current_review_persisted": false,
-    "note": "12/29 兩時段的適用報告為唯讀查核，正式帳本缺完成記錄。12/25 休市，12/26–27 為週末。",
-    "current_market_date": "2026-12-30",
+    "note": "美東 12/30 的適用時段有公開查核報告，仍缺正式帳本及健康紀錄。12/25 為聖誕節休市，12/26–27 為週末。",
+    "current_market_date": "2026-12-31",
     "current_review_status": "not-applicable",
     "next_review_scheduled_taipei": null
   },
   "operation_phase": "entry",
   "operational_status": {
     "status": "readonly-diagnostic-ledger-blocked",
-    "session": "2026-12-30",
+    "session": "2026-12-31",
     "phase": "entry",
-    "triggered_at": "2026-12-30T14:59:39.337Z",
-    "diagnostic_completed_at": "2026-12-30T15:00:47.503Z",
+    "started_at": "2026-12-31T15:00:02.011Z",
+    "triggered_at": "2026-12-31T14:57:27.769Z",
+    "diagnostic_completed_at": "2026-12-31T15:01:05.503Z",
     "evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
@@ -307,8 +309,8 @@
     "pending_created": 0
   },
   "performance": {
-    "return": 0.027783733666666862,
-    "exposure": 0.14235193183885378,
+    "return": 0.027797933666666892,
+    "exposure": 0.14236378105762426,
     "max_drawdown": null,
     "sharpe": null
   },
@@ -330,7 +332,7 @@
   },
   "news_diagnostic": {
     "scope": "NET與CSCO的公司公告有限查核",
-    "checked_at": "2026-12-30T15:00:47.503Z",
+    "checked_at": "2026-12-31T15:01:05.503Z",
     "sources": [
       "https://www.cloudflare.com/press/press-releases/",
       "https://investor.cisco.com/overview/default.aspx"
@@ -346,18 +348,18 @@
     }
   },
   "previous_close_diagnostic": {
-    "session": "2026-12-29",
+    "session": "2026-12-30",
     "valuation_type": "close",
-    "nav_usd": 306962.38010000007,
+    "nav_usd": 308392.8401000001,
     "positions": [
       {
         "ticker": "NET",
-        "close": 397.54,
+        "close": 417.01,
         "source_url": "https://stockanalysis.com/stocks/net/history/"
       },
       {
         "ticker": "CSCO",
-        "close": 134.95,
+        "close": 137.38,
         "source_url": "https://stockanalysis.com/stocks/csco/history/"
       }
     ]
@@ -379,5 +381,5 @@
       "decision_at": null
     }
   ],
-  "valuation_ended_at": "2026-12-30T15:00:47.503Z"
+  "valuation_ended_at": "2026-12-31T14:50:00Z"
 }

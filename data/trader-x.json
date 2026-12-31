@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "version": "2026-12-30-review-diagnostic-20261231T0100-trader-x",
-  "updated_at": "2026-12-30T17:00:02.527Z",
+  "version": "2026-12-31-entry-diagnostic-20261231T2300-trader-x",
+  "updated_at": "2026-12-31T15:01:05.503Z",
   "name": "交易X",
-  "status": "12/31 台灣 01:00 唯讀查核，正式記帳受阻",
+  "status": "12/31 唯讀查核，正式記帳受阻",
   "capital_usd": 300000,
   "cash_usd": 286249.408915,
-  "nav_usd": 297564.608915,
-  "pnl_usd": -2435.39108500001,
+  "nav_usd": 297412.288915,
+  "pnl_usd": -2587.711085000017,
   "realized_pnl_usd": -3187.398445,
-  "unrealized_pnl_usd": 752.0073600000014,
+  "unrealized_pnl_usd": 599.6873599999999,
   "positions": [
     {
       "ticker": "META",
       "shares": 16,
       "cost_usd": 10563.19264,
       "average_cost": 660.19954,
-      "mark_price": 707.2,
-      "mark_at": "2026-12-30T16:54:00Z",
-      "retrieved_at": "2026-12-30T17:00:02.527Z",
-      "source_url": "https://stockanalysis.com/stocks/meta/",
-      "market_value_usd": 11315.2,
-      "unrealized_pnl_usd": 752.0073600000014,
+      "mark_price": 697.68,
+      "mark_at": "2026-12-31T14:53:00Z",
+      "retrieved_at": "2026-12-31T15:00:07.602Z",
+      "source_url": "https://stockanalysis.com/stocks/meta/history/",
+      "market_value_usd": 11162.88,
+      "unrealized_pnl_usd": 599.6873599999999,
       "stop_reference": 607.1681114285713,
       "target_reference": 766.2623971428569,
       "partial_profit_taken": null,
-      "holding_sessions": 15,
+      "holding_sessions": 16,
       "entry_session": "2026-12-09",
       "valuation_type": "intraday"
     }
@@ -237,15 +237,15 @@
       "planned_risk_usd": 858.21754693
     }
   ],
-  "previous_report": "reports/trader-x-2026-12-30-entry-diagnostic-20261230T2300.html",
-  "latest_report": "reports/trader-x-2026-12-30-review-diagnostic-20261231T0100.html",
-  "review": "META 16 股已持有 15 個美股交易日，觸及 10 日時間退出規則。MCD 的 21 根完整日線價格已完成雙來源核對，12/29 收盤 290.14 美元，高於此前 20 日最高 289.63 美元。本機帳本唯讀，兩筆模擬委託均未建立。",
+  "previous_report": "reports/trader-x-2026-12-30-review-diagnostic-20261231T0100.html",
+  "latest_report": "reports/trader-x-2026-12-31-entry-diagnostic-20261231T2300.html",
+  "review": "META 16 股持有至第 16 個美股交易日，符合時間退出。NET 是 40 檔中唯一符合突破條件的候選，12/30 收盤 417.01 美元，高於此前 20 日最高 403.26 美元，兩來源 21 根完整日線價格一致。本機唯讀，兩筆模擬委託均無法建立。",
   "valuation_type": "intraday",
-  "valuation_session": "2026-12-30",
-  "valuation_retrieved_at": "2026-12-30T17:00:02.527Z",
-  "valuation_note": "美東 12/30 正常盤參考估值，依實際來源標示估值時間。",
+  "valuation_session": "2026-12-31",
+  "valuation_retrieved_at": "2026-12-31T15:00:07.602Z",
+  "valuation_note": "美東 12/31 正常盤參考估值，報價只用於估值。",
   "missing_phase_audit": {
-    "as_of": "2026-12-30T17:00:02.527Z",
+    "as_of": "2026-12-31T15:01:05.503Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -275,7 +275,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "review_incomplete_dates": [
       "2026-11-16",
@@ -307,7 +308,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "weekend_closed_dates": [
       "2026-11-21",
@@ -340,20 +342,19 @@
     "current_entry_status": "readonly-diagnostic-ledger-blocked",
     "current_day_classification": "regular-session-open",
     "partial_entry_dates": [],
-    "note": "12/29 兩時段的適用報告為唯讀查核，正式帳本缺完成記錄。12/25 休市，12/26–27 為週末。",
-    "current_review_status": "readonly-diagnostic-ledger-blocked",
-    "current_market_date": "2026-12-30",
-    "next_review_scheduled_taipei": null
+    "note": "美東 12/30 的適用時段有公開查核報告，仍缺正式帳本及健康紀錄。12/25 為聖誕節休市，12/26–27 為週末。",
+    "current_review_status": "upcoming-not-run",
+    "current_market_date": "2026-12-31",
+    "next_review_scheduled_taipei": "2027-01-01T01:00:00+08:00"
   },
-  "operation_phase": "review",
+  "operation_phase": "entry",
   "operational_status": {
-    "phase": "review",
-    "session": "2026-12-30",
     "status": "readonly-diagnostic-ledger-blocked",
-    "review_started_at": "2026-12-30T17:00:02.010Z",
-    "started_at": "2026-12-30T17:00:02.010Z",
-    "triggered_at": "2026-12-30T16:56:41.240Z",
-    "diagnostic_completed_at": "2026-12-30T17:00:02.527Z",
+    "session": "2026-12-31",
+    "phase": "entry",
+    "started_at": "2026-12-31T15:00:02.011Z",
+    "triggered_at": "2026-12-31T14:57:27.769Z",
+    "diagnostic_completed_at": "2026-12-31T15:01:05.503Z",
     "evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
@@ -362,8 +363,8 @@
     "pending_created": 0
   },
   "performance": {
-    "return": -0.008117970283333368,
-    "exposure": 0.038026027494527125,
+    "return": -0.008625703616666725,
+    "exposure": 0.0375333515663515,
     "closed_trade_count": 5,
     "winning_trade_count": 1,
     "win_rate": 0.2,
@@ -462,18 +463,18 @@
     {
       "ticker": "AMD",
       "source_url": "https://stockanalysis.com/stocks/amd/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 476.95,
+          "signal_close": 473.05,
           "prior20_high": 515.64,
-          "prior_high": 486.53,
-          "prior_drawdown_fraction": 0.06110852532774802,
-          "signal_volume": 10916400,
-          "prior20_average_volume": 24480564.9
+          "prior_high": 483.75,
+          "prior_drawdown_fraction": 0.07503296873787912,
+          "signal_volume": 13037795,
+          "prior20_average_volume": 23593180.75
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -484,18 +485,18 @@
     {
       "ticker": "ASML",
       "source_url": "https://stockanalysis.com/stocks/asml/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 1375.28,
+          "signal_close": 1367.67,
           "prior20_high": 1441.13,
-          "prior_high": 1406.77,
-          "prior_drawdown_fraction": 0.027075975102870853,
-          "signal_volume": 914337,
-          "prior20_average_volume": 1666352
+          "prior_high": 1395.42,
+          "prior_drawdown_fraction": 0.0456933101108159,
+          "signal_volume": 625116,
+          "prior20_average_volume": 1627765.6
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -506,18 +507,18 @@
     {
       "ticker": "GEV",
       "source_url": "https://stockanalysis.com/stocks/gev/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 809.29,
+          "signal_close": 807.05,
           "prior20_high": 869.93,
-          "prior_high": 816.5,
-          "prior_drawdown_fraction": 0.06189003712942409,
-          "signal_volume": 1827458,
-          "prior20_average_volume": 3169711.95
+          "prior_high": 817.09,
+          "prior_drawdown_fraction": 0.0697067580150127,
+          "signal_volume": 1884541,
+          "prior20_average_volume": 3053935.75
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -528,18 +529,18 @@
     {
       "ticker": "MSFT",
       "source_url": "https://stockanalysis.com/stocks/msft/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 461.84,
-          "prior20_high": 495.9,
-          "prior_high": 467.08,
-          "prior_drawdown_fraction": 0.06487194998991719,
-          "signal_volume": 11755451,
-          "prior20_average_volume": 27032143.2
+          "signal_close": 462.17,
+          "prior20_high": 484.8,
+          "prior_high": 465.3,
+          "prior_drawdown_fraction": 0.04735973597359744,
+          "signal_volume": 15205491,
+          "prior20_average_volume": 25605698.4
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -550,18 +551,18 @@
     {
       "ticker": "AMZN",
       "source_url": "https://stockanalysis.com/stocks/amzn/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 273.99,
+          "signal_close": 271.84,
           "prior20_high": 275.6,
-          "prior_high": 274.95,
-          "prior_drawdown_fraction": 0.005660377358490565,
-          "signal_volume": 18787226,
-          "prior20_average_volume": 39829746
+          "prior_high": 274.63,
+          "prior_drawdown_fraction": 0.005841799709724316,
+          "signal_volume": 25280626,
+          "prior20_average_volume": 38480685.05
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -572,18 +573,18 @@
     {
       "ticker": "CRWD",
       "source_url": "https://stockanalysis.com/stocks/crwd/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 263.13,
+          "signal_close": 272.1,
           "prior20_high": 278.37,
-          "prior_high": 259.69,
-          "prior_drawdown_fraction": 0.06857779214714244,
-          "signal_volume": 6304721,
-          "prior20_average_volume": 11022566.95
+          "prior_high": 266.9,
+          "prior_drawdown_fraction": 0.05474727880159502,
+          "signal_volume": 10866621,
+          "prior20_average_volume": 10458380.35
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -594,18 +595,18 @@
     {
       "ticker": "GE",
       "source_url": "https://stockanalysis.com/stocks/ge/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 354.47,
+          "signal_close": 351.43,
           "prior20_high": 361.61,
-          "prior_high": 360.87,
-          "prior_drawdown_fraction": 0.006581676391692715,
-          "signal_volume": 3110672,
-          "prior20_average_volume": 4482398.25
+          "prior_high": 358.74,
+          "prior_drawdown_fraction": 0.019745029175078033,
+          "signal_volume": 3597447,
+          "prior20_average_volume": 4418055.85
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -616,18 +617,18 @@
     {
       "ticker": "LMT",
       "source_url": "https://stockanalysis.com/stocks/lmt/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 627.32,
+          "signal_close": 634.31,
           "prior20_high": 634.54,
-          "prior_high": 634.54,
-          "prior_drawdown_fraction": 0.017225076433321718,
-          "signal_volume": 557474,
-          "prior20_average_volume": 1060910.35
+          "prior_high": 630,
+          "prior_drawdown_fraction": 0.011378321303621375,
+          "signal_volume": 905858,
+          "prior20_average_volume": 968730.65
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -638,18 +639,18 @@
     {
       "ticker": "JNJ",
       "source_url": "https://stockanalysis.com/stocks/jnj/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 259.8,
-          "prior20_high": 276.59,
-          "prior_high": 260.74,
-          "prior_drawdown_fraction": 0.06312592646154946,
-          "signal_volume": 4444971,
-          "prior20_average_volume": 7737174.1
+          "signal_close": 257.93,
+          "prior20_high": 273.11,
+          "prior_high": 259.93,
+          "prior_drawdown_fraction": 0.048734941964776124,
+          "signal_volume": 3737633,
+          "prior20_average_volume": 7262914.8
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -660,18 +661,18 @@
     {
       "ticker": "GOOGL",
       "source_url": "https://stockanalysis.com/stocks/googl/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 285.55,
+          "signal_close": 282.05,
           "prior20_high": 301.68,
-          "prior_high": 291.13,
-          "prior_drawdown_fraction": 0.038186157517899666,
-          "signal_volume": 23018064,
-          "prior20_average_volume": 33937677.2
+          "prior_high": 290.4,
+          "prior_drawdown_fraction": 0.05346725006629538,
+          "signal_volume": 21213189,
+          "prior20_average_volume": 31564230.4
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -682,18 +683,18 @@
     {
       "ticker": "CDNS",
       "source_url": "https://stockanalysis.com/stocks/cdns/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 279.02,
+          "signal_close": 272.15,
           "prior20_high": 329.64,
-          "prior_high": 279.44,
-          "prior_drawdown_fraction": 0.15538162844315007,
-          "signal_volume": 1470912,
-          "prior20_average_volume": 2442371.05
+          "prior_high": 280,
+          "prior_drawdown_fraction": 0.15356146098774426,
+          "signal_volume": 2115402,
+          "prior20_average_volume": 2331945.8
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -704,40 +705,40 @@
     {
       "ticker": "NET",
       "source_url": "https://stockanalysis.com/stocks/net/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
-      "signal_matched": false,
+      "signal_matched": true,
       "rule_checks": {
         "metrics": {
-          "signal_close": 397.54,
-          "prior20_high": 400.31,
-          "prior_high": 396,
-          "prior_drawdown_fraction": 0.01621243536259398,
-          "signal_volume": 2002493,
-          "prior20_average_volume": 6089706.7
+          "signal_close": 417.01,
+          "prior20_high": 403.26,
+          "prior_high": 403.26,
+          "prior_drawdown_fraction": 0.014184397163120477,
+          "signal_volume": 4401700,
+          "prior20_average_volume": 5859295.5
         },
         "conditions": {
-          "close_above_prior20_high": false
+          "close_above_prior20_high": true
         }
       },
-      "not_bought_reason": "主來源價格未突破"
+      "not_bought_reason": "兩來源日線價格確認突破，本機帳本唯讀"
     },
     {
       "ticker": "NVDA",
       "source_url": "https://stockanalysis.com/stocks/nvda/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 140.11,
+          "signal_close": 136.67,
           "prior20_high": 159.98,
-          "prior_high": 142.29,
-          "prior_drawdown_fraction": 0.11332666583322915,
-          "signal_volume": 136197241,
-          "prior20_average_volume": 261141496.65
+          "prior_high": 143.15,
+          "prior_drawdown_fraction": 0.12420302537817218,
+          "signal_volume": 158078705,
+          "prior20_average_volume": 253808448.45
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -748,18 +749,18 @@
     {
       "ticker": "AAPL",
       "source_url": "https://stockanalysis.com/stocks/aapl/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 343.4,
-          "prior20_high": 359.44,
-          "prior_high": 347.99,
-          "prior_drawdown_fraction": 0.043623414199866484,
-          "signal_volume": 20697101,
-          "prior20_average_volume": 43186212.05
+          "signal_close": 339.98,
+          "prior20_high": 354.7,
+          "prior_high": 345.18,
+          "prior_drawdown_fraction": 0.03185790809134481,
+          "signal_volume": 27782067,
+          "prior20_average_volume": 41110324.05
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -770,18 +771,18 @@
     {
       "ticker": "AVGO",
       "source_url": "https://stockanalysis.com/stocks/avgo/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 397.98,
-          "prior20_high": 404.65,
-          "prior_high": 404.65,
-          "prior_drawdown_fraction": 0.0013097738786604918,
-          "signal_volume": 13281244,
-          "prior20_average_volume": 33731142.15
+          "signal_close": 393.69,
+          "prior20_high": 405.65,
+          "prior_high": 405.65,
+          "prior_drawdown_fraction": 0.018907925551583826,
+          "signal_volume": 16421660,
+          "prior20_average_volume": 32610866
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -792,18 +793,18 @@
     {
       "ticker": "META",
       "source_url": "https://stockanalysis.com/stocks/meta/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 722.07,
+          "signal_close": 705.19,
           "prior20_high": 744.64,
-          "prior_high": 733,
-          "prior_drawdown_fraction": 0.02085571551353671,
-          "signal_volume": 7715096,
-          "prior20_average_volume": 13972235.1
+          "prior_high": 728.45,
+          "prior_drawdown_fraction": 0.030309948431456735,
+          "signal_volume": 11641614,
+          "prior20_average_volume": 13388918.15
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -814,18 +815,18 @@
     {
       "ticker": "TSLA",
       "source_url": "https://stockanalysis.com/stocks/tsla/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 384.24,
+          "signal_close": 387.54,
           "prior20_high": 430.5,
-          "prior_high": 391.25,
-          "prior_drawdown_fraction": 0.10376306620209064,
-          "signal_volume": 15708105,
-          "prior20_average_volume": 33543508.85
+          "prior_high": 389.6,
+          "prior_drawdown_fraction": 0.10745644599303139,
+          "signal_volume": 19728872,
+          "prior20_average_volume": 32001548.6
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -836,18 +837,18 @@
     {
       "ticker": "ORCL",
       "source_url": "https://stockanalysis.com/stocks/orcl/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 115.26,
+          "signal_close": 113.42,
           "prior20_high": 126,
-          "prior_high": 117.85,
-          "prior_drawdown_fraction": 0.06579365079365085,
-          "signal_volume": 21136415,
-          "prior20_average_volume": 37204491.85
+          "prior_high": 118.97,
+          "prior_drawdown_fraction": 0.08523809523809522,
+          "signal_volume": 23688190,
+          "prior20_average_volume": 36483067.15
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -858,18 +859,18 @@
     {
       "ticker": "QCOM",
       "source_url": "https://stockanalysis.com/stocks/qcom/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 163.08,
-          "prior20_high": 181.46,
-          "prior_high": 164.83,
-          "prior_drawdown_fraction": 0.09396010139975763,
-          "signal_volume": 4106191,
-          "prior20_average_volume": 10303634.45
+          "signal_close": 160.38,
+          "prior20_high": 172.13,
+          "prior_high": 164.05,
+          "prior_drawdown_fraction": 0.05257654098646358,
+          "signal_volume": 5166907,
+          "prior20_average_volume": 9383575.05
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -880,18 +881,18 @@
     {
       "ticker": "PLD",
       "source_url": "https://stockanalysis.com/stocks/pld/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 131.64,
+          "signal_close": 129.58,
           "prior20_high": 133.68,
-          "prior_high": 133.68,
-          "prior_drawdown_fraction": 0.003515858767205282,
-          "signal_volume": 2243899,
-          "prior20_average_volume": 4076900.7
+          "prior_high": 133.17,
+          "prior_drawdown_fraction": 0.015260323159784761,
+          "signal_volume": 2484987,
+          "prior20_average_volume": 3816654.35
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -902,18 +903,18 @@
     {
       "ticker": "MU",
       "source_url": "https://stockanalysis.com/stocks/mu/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 712.35,
+          "signal_close": 698.22,
           "prior20_high": 877,
-          "prior_high": 752.88,
-          "prior_drawdown_fraction": 0.14907639680729756,
-          "signal_volume": 28870946,
-          "prior20_average_volume": 37691906.95
+          "prior_high": 746.87,
+          "prior_drawdown_fraction": 0.18774230330672748,
+          "signal_volume": 25230389,
+          "prior20_average_volume": 37048362.55
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -924,18 +925,18 @@
     {
       "ticker": "LIN",
       "source_url": "https://stockanalysis.com/stocks/lin/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 511.96,
-          "prior20_high": 533.94,
-          "prior_high": 511.74,
-          "prior_drawdown_fraction": 0.044330823688054966,
-          "signal_volume": 839380,
-          "prior20_average_volume": 2070899.5
+          "signal_close": 506.27,
+          "prior20_high": 532.9,
+          "prior_high": 512.48,
+          "prior_drawdown_fraction": 0.03929442672171135,
+          "signal_volume": 1017072,
+          "prior20_average_volume": 1937855.25
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -946,18 +947,18 @@
     {
       "ticker": "JPM",
       "source_url": "https://stockanalysis.com/stocks/jpm/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 311.19,
+          "signal_close": 308.22,
           "prior20_high": 329.91,
-          "prior_high": 311.82,
-          "prior_drawdown_fraction": 0.0560455881907187,
-          "signal_volume": 5222955,
-          "prior20_average_volume": 8511273.6
+          "prior_high": 312.37,
+          "prior_drawdown_fraction": 0.05674274802218793,
+          "signal_volume": 6546591,
+          "prior20_average_volume": 8306514.2
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -968,18 +969,18 @@
     {
       "ticker": "BAC",
       "source_url": "https://stockanalysis.com/stocks/bac/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 47.19,
+          "signal_close": 46.7,
           "prior20_high": 49.35,
-          "prior_high": 47.33,
-          "prior_drawdown_fraction": 0.042958459979736685,
-          "signal_volume": 17737602,
-          "prior20_average_volume": 45249240
+          "prior_high": 47.38,
+          "prior_drawdown_fraction": 0.04376899696048642,
+          "signal_volume": 18624182,
+          "prior20_average_volume": 43773710.2
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -990,18 +991,18 @@
     {
       "ticker": "GS",
       "source_url": "https://stockanalysis.com/stocks/gs/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 813.62,
+          "signal_close": 803.22,
           "prior20_high": 859.2,
-          "prior_high": 818.3,
-          "prior_drawdown_fraction": 0.048684823091247664,
-          "signal_volume": 1276596,
-          "prior20_average_volume": 2062469.65
+          "prior_high": 820.55,
+          "prior_drawdown_fraction": 0.05304934823091256,
+          "signal_volume": 1046798,
+          "prior20_average_volume": 1985401.65
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1012,18 +1013,18 @@
     {
       "ticker": "V",
       "source_url": "https://stockanalysis.com/stocks/v/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 446.89,
+          "signal_close": 443.11,
           "prior20_high": 448.63,
-          "prior_high": 448.63,
-          "prior_drawdown_fraction": 0.0034549628870116367,
-          "signal_volume": 4070417,
-          "prior20_average_volume": 6242131.5
+          "prior_high": 447.74,
+          "prior_drawdown_fraction": 0.003878474466709747,
+          "signal_volume": 3436457,
+          "prior20_average_volume": 5760479.6
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1034,18 +1035,18 @@
     {
       "ticker": "MA",
       "source_url": "https://stockanalysis.com/stocks/ma/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 683.18,
+          "signal_close": 676.52,
           "prior20_high": 686,
-          "prior_high": 686,
-          "prior_drawdown_fraction": 0.005816326530612259,
-          "signal_volume": 2438619,
-          "prior20_average_volume": 2856078.9
+          "prior_high": 685.05,
+          "prior_drawdown_fraction": 0.004110787172011743,
+          "signal_volume": 1976180,
+          "prior20_average_volume": 2725249.2
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1056,18 +1057,18 @@
     {
       "ticker": "UNH",
       "source_url": "https://stockanalysis.com/stocks/unh/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 353.85,
+          "signal_close": 349.5,
           "prior20_high": 370.83,
-          "prior_high": 355.39,
-          "prior_drawdown_fraction": 0.04212172693687133,
-          "signal_volume": 3428577,
-          "prior20_average_volume": 5968139.3
+          "prior_high": 356.08,
+          "prior_drawdown_fraction": 0.0457891756330393,
+          "signal_volume": 3222359,
+          "prior20_average_volume": 5778330.5
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1078,18 +1079,18 @@
     {
       "ticker": "LLY",
       "source_url": "https://stockanalysis.com/stocks/lly/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 1350.39,
+          "signal_close": 1339.25,
           "prior20_high": 1451.26,
-          "prior_high": 1353.25,
-          "prior_drawdown_fraction": 0.07236470377465098,
-          "signal_volume": 1439071,
-          "prior20_average_volume": 2937713.15
+          "prior_high": 1354,
+          "prior_drawdown_fraction": 0.06950511968909767,
+          "signal_volume": 1359739,
+          "prior20_average_volume": 2761409.6
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1100,18 +1101,18 @@
     {
       "ticker": "ABBV",
       "source_url": "https://stockanalysis.com/stocks/abbv/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 295.04,
-          "prior20_high": 295.2,
-          "prior_high": 294.75,
-          "prior_drawdown_fraction": 0.006741192411924168,
-          "signal_volume": 2377314,
-          "prior20_average_volume": 5758434.1
+          "signal_close": 291.99,
+          "prior20_high": 295.94,
+          "prior_high": 295.94,
+          "prior_drawdown_fraction": 0.0030411569912819347,
+          "signal_volume": 2536307,
+          "prior20_average_volume": 5298306.95
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1122,18 +1123,18 @@
     {
       "ticker": "XOM",
       "source_url": "https://stockanalysis.com/stocks/xom/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 162.84,
+          "signal_close": 161.81,
           "prior20_high": 166.03,
-          "prior_high": 161.56,
-          "prior_drawdown_fraction": 0.02788652653134971,
-          "signal_volume": 9953507,
-          "prior20_average_volume": 14160917.4
+          "prior_high": 163.64,
+          "prior_drawdown_fraction": 0.019213395169547676,
+          "signal_volume": 11057668,
+          "prior20_average_volume": 13335790.5
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1144,18 +1145,18 @@
     {
       "ticker": "CVX",
       "source_url": "https://stockanalysis.com/stocks/cvx/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 215.13,
+          "signal_close": 213.12,
           "prior20_high": 217.83,
-          "prior_high": 213.38,
-          "prior_drawdown_fraction": 0.021209199834733572,
-          "signal_volume": 5711591,
-          "prior20_average_volume": 8117703.8
+          "prior_high": 216.04,
+          "prior_drawdown_fraction": 0.012394986916402728,
+          "signal_volume": 4703293,
+          "prior20_average_volume": 7687038.3
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1166,18 +1167,18 @@
     {
       "ticker": "COST",
       "source_url": "https://stockanalysis.com/stocks/cost/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 1056.83,
+          "signal_close": 1053.83,
           "prior20_high": 1118.45,
-          "prior_high": 1059.75,
-          "prior_drawdown_fraction": 0.058446957843444114,
-          "signal_volume": 1163570,
-          "prior20_average_volume": 2294955.4
+          "prior_high": 1057.49,
+          "prior_drawdown_fraction": 0.05509410344673438,
+          "signal_volume": 1378567,
+          "prior20_average_volume": 2133802.7
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1188,18 +1189,18 @@
     {
       "ticker": "WMT",
       "source_url": "https://stockanalysis.com/stocks/wmt/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 124.61,
-          "prior20_high": 133,
-          "prior_high": 125.61,
-          "prior_drawdown_fraction": 0.06518796992481202,
-          "signal_volume": 11986136,
-          "prior20_average_volume": 24165925.05
+          "signal_close": 123.3,
+          "prior20_high": 129.57,
+          "prior_high": 124.64,
+          "prior_drawdown_fraction": 0.03828046615728942,
+          "signal_volume": 13443760,
+          "prior20_average_volume": 22558103.85
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1210,18 +1211,18 @@
     {
       "ticker": "HD",
       "source_url": "https://stockanalysis.com/stocks/hd/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 330.36,
+          "signal_close": 324.49,
           "prior20_high": 363.36,
-          "prior_high": 332.63,
-          "prior_drawdown_fraction": 0.08754403346543371,
-          "signal_volume": 2982444,
-          "prior20_average_volume": 4117610.05
+          "prior_high": 332.7,
+          "prior_drawdown_fraction": 0.09081902245706741,
+          "signal_volume": 2460248,
+          "prior20_average_volume": 3872350.5
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1232,40 +1233,40 @@
     {
       "ticker": "MCD",
       "source_url": "https://stockanalysis.com/stocks/mcd/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
-      "scanned": true,
-      "signal_matched": true,
-      "rule_checks": {
-        "metrics": {
-          "signal_close": 290.14,
-          "prior20_high": 289.63,
-          "prior_high": 289.63,
-          "prior_drawdown_fraction": 0.00628387943237918,
-          "signal_volume": 2072152,
-          "prior20_average_volume": 4080246.9
-        },
-        "conditions": {
-          "close_above_prior20_high": true
-        }
-      },
-      "not_bought_reason": "完整日線價格交叉核對通過。本機帳本唯讀。"
-    },
-    {
-      "ticker": "CAT",
-      "source_url": "https://stockanalysis.com/stocks/cat/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 584,
+          "signal_close": 288.72,
+          "prior20_high": 290.14,
+          "prior_high": 290.14,
+          "prior_drawdown_fraction": 0,
+          "signal_volume": 1700071,
+          "prior20_average_volume": 3939425.4
+        },
+        "conditions": {
+          "close_above_prior20_high": false
+        }
+      },
+      "not_bought_reason": "主來源價格未突破"
+    },
+    {
+      "ticker": "CAT",
+      "source_url": "https://stockanalysis.com/stocks/cat/history/",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
+      "scanned": true,
+      "signal_matched": false,
+      "rule_checks": {
+        "metrics": {
+          "signal_close": 574.12,
           "prior20_high": 604.67,
-          "prior_high": 587.79,
-          "prior_drawdown_fraction": 0.030363669439529062,
-          "signal_volume": 1344608,
-          "prior20_average_volume": 3151738.9
+          "prior_high": 588,
+          "prior_drawdown_fraction": 0.03418393503894679,
+          "signal_volume": 1437332,
+          "prior20_average_volume": 2895351.55
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1276,18 +1277,18 @@
     {
       "ticker": "HON",
       "source_url": "https://stockanalysis.com/stocks/hon/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 236.18,
+          "signal_close": 233.21,
           "prior20_high": 238.45,
-          "prior_high": 235.93,
-          "prior_drawdown_fraction": 0.014887817152442806,
-          "signal_volume": 1271728,
-          "prior20_average_volume": 2574622.55
+          "prior_high": 236.91,
+          "prior_drawdown_fraction": 0.009519815474942295,
+          "signal_volume": 1161425,
+          "prior20_average_volume": 2372609.95
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1298,18 +1299,18 @@
     {
       "ticker": "NEE",
       "source_url": "https://stockanalysis.com/stocks/nee/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 84.15,
+          "signal_close": 83.12,
           "prior20_high": 88.58,
-          "prior_high": 84.37,
-          "prior_drawdown_fraction": 0.050124181530819545,
-          "signal_volume": 6066642,
-          "prior20_average_volume": 10118733.45
+          "prior_high": 84.29,
+          "prior_drawdown_fraction": 0.050011289230074474,
+          "signal_volume": 5064329,
+          "prior20_average_volume": 9685752.9
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1320,18 +1321,18 @@
     {
       "ticker": "DUK",
       "source_url": "https://stockanalysis.com/stocks/duk/history/",
-      "signal_session": "2026-12-29",
-      "history_retrieved_at": "2026-12-30T16:57:07.632Z",
+      "signal_session": "2026-12-30",
+      "history_retrieved_at": "2026-12-31T14:57:58.042Z",
       "scanned": true,
       "signal_matched": false,
       "rule_checks": {
         "metrics": {
-          "signal_close": 128.91,
+          "signal_close": 127.99,
           "prior20_high": 133.12,
-          "prior_high": 130.15,
-          "prior_drawdown_fraction": 0.0301983173076924,
-          "signal_volume": 2559602,
-          "prior20_average_volume": 4237480.05
+          "prior_high": 129.2,
+          "prior_drawdown_fraction": 0.03162560096153855,
+          "signal_volume": 3346813,
+          "prior20_average_volume": 4132352.1
         },
         "conditions": {
           "close_above_prior20_high": false
@@ -1342,7 +1343,7 @@
   ],
   "universe_evaluation": {
     "evaluation_type": "diagnostic-only",
-    "signal_session": "2026-12-29",
+    "signal_session": "2026-12-30",
     "tickers": [
       "AMD",
       "ASML",
@@ -1387,8 +1388,8 @@
     ],
     "configuration_revision": "2026-11-13-cross-sector-40-v1",
     "history_window": {
-      "start": "2026-11-30",
-      "end": "2026-12-29",
+      "start": "2026-12-01",
+      "end": "2026-12-30",
       "bar_count": 21
     },
     "coverage": {
@@ -1402,10 +1403,11 @@
   },
   "entry_phase_status": {
     "status": "readonly-diagnostic-ledger-blocked",
-    "session": "2026-12-30",
+    "session": "2026-12-31",
     "phase": "entry",
-    "triggered_at": "2026-12-30T14:59:39.337Z",
-    "diagnostic_completed_at": "2026-12-30T15:00:47.503Z",
+    "started_at": "2026-12-31T15:00:02.011Z",
+    "triggered_at": "2026-12-31T14:57:27.769Z",
+    "diagnostic_completed_at": "2026-12-31T15:01:05.503Z",
     "evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
@@ -1415,30 +1417,20 @@
   },
   "review_phase_status": {
     "phase": "review",
-    "session": "2026-12-30",
-    "status": "readonly-diagnostic-ledger-blocked",
-    "review_started_at": "2026-12-30T17:00:02.010Z",
-    "started_at": "2026-12-30T17:00:02.010Z",
-    "triggered_at": "2026-12-30T16:56:41.240Z",
-    "diagnostic_completed_at": "2026-12-30T17:00:02.527Z",
-    "evaluation_completed_at": null,
-    "published_at": null,
-    "pages_verified_at": null,
-    "local_health_updated": false,
-    "trade_count": 0,
-    "pending_created": 0
+    "session": "2026-12-31",
+    "status": "upcoming-not-run"
   },
   "exit_diagnostic": {
     "ticker": "META",
-    "holding_sessions": 15,
+    "holding_sessions": 16,
     "shares": 16,
     "rule": "TIME_EXIT",
     "decision_at": null,
     "recorded_pending": false,
-    "reference_price": 707.2,
-    "quote_at": "2026-12-30T16:54:00Z",
-    "retrieved_at": "2026-12-30T17:00:02.527Z",
-    "source_url": "https://stockanalysis.com/stocks/meta/",
+    "reference_price": 697.68,
+    "quote_at": "2026-12-31T14:53:00Z",
+    "retrieved_at": "2026-12-31T15:00:07.602Z",
+    "source_url": "https://stockanalysis.com/stocks/meta/history/",
     "corporate_action": {
       "cash_dividend_per_share": 0.525,
       "gross_if_eligible": 8.4,
@@ -1450,18 +1442,18 @@
   "strategy_comparison": {
     "status": "incomplete",
     "started_at": "2026-11-13T15:52:05.661Z",
-    "as_of": "2026-12-30T17:00:02.527Z",
+    "as_of": "2026-12-31T15:01:05.503Z",
     "valuation_type": "intraday",
-    "note": "01:00 唯讀盤中估值，股息、執行與完整收盤序列仍有缺口。",
+    "note": "唯讀盤中估值，股息、執行及完整收盤序列仍有缺口。",
     "accounts": [
       {
         "name": "順勢突破",
         "href": "./trader-x.html",
         "baseline_nav_usd": 299766.81194,
-        "nav_usd": 297564.608915,
+        "nav_usd": 297412.288915,
         "return_fraction": null,
-        "exposure": 0.038026027494527125,
-        "valuation_at": "2026-12-30T16:54:00Z",
+        "exposure": 0.0375333515663515,
+        "valuation_at": "2026-12-31T14:53:00Z",
         "position_count": 1,
         "baseline_positions": [
           {
@@ -1485,40 +1477,39 @@
     ]
   },
   "split_checks": {
-    "ticker": "MCD",
-    "status": "issuer-split-history-checked",
-    "source_url": "https://corporate.mcdonalds.com/corpmcd/investors/stock-information.html"
+    "ticker": "NET",
+    "status": "no-split-reported-in-window",
+    "source_url": "https://www.investing.com/equities/cloudflare-inc-historical-data"
   },
   "previous_close_diagnostic": {
-    "session": "2026-12-29",
+    "session": "2026-12-30",
     "valuation_type": "close",
-    "nav_usd": 297802.528915,
+    "nav_usd": 297532.44891499996,
     "positions": [
       {
         "ticker": "META",
-        "close": 722.07,
+        "close": 705.19,
         "source_url": "https://stockanalysis.com/stocks/meta/history/"
       }
     ]
   },
   "source_state_sha256": "64527d3928feb17a6cbc1be1d42e2baf7d3f479625fed80753f3e88a72e784c8",
   "previous_review_phase_status": {
-    "status": "readonly-diagnostic-ledger-blocked",
     "phase": "review",
-    "session": "2026-12-29",
-    "started_at": "2026-12-29T17:00:06.121Z",
-    "review_started_at": "2026-12-29T17:00:06.121Z",
-    "triggered_at": "2026-12-29T16:58:52.451Z",
-    "diagnostic_completed_at": "2026-12-29T17:00:06.579Z",
+    "session": "2026-12-30",
+    "status": "readonly-diagnostic-ledger-blocked",
+    "review_started_at": "2026-12-30T17:00:02.010Z",
+    "started_at": "2026-12-30T17:00:02.010Z",
+    "triggered_at": "2026-12-30T16:56:41.240Z",
+    "diagnostic_completed_at": "2026-12-30T17:00:02.527Z",
     "evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
     "local_health_updated": false,
-    "executable_decisions": 0,
-    "pending_created": 0,
-    "trade_count": 0
+    "trade_count": 0,
+    "pending_created": 0
   },
-  "valuation_ended_at": "2026-12-30T17:00:02.527Z",
+  "valuation_ended_at": "2026-12-31T14:53:00Z",
   "previous_regular_entry_phase_status": {
     "session": "2026-12-23",
     "phase": "entry",
@@ -1545,35 +1536,34 @@
     "pages_verified_at": null,
     "local_health_updated": false
   },
-  "review_quote_checks": [
-    {
-      "ticker": "META",
-      "price": 707.2,
-      "quote_at": "2026-12-30T16:54:00Z",
-      "retrieved_at": "2026-12-30T17:00:02.527Z",
-      "source_url": "https://stockanalysis.com/stocks/meta/",
-      "purpose": "valuation-only"
-    },
-    {
-      "ticker": "META",
-      "source_url": "https://www.nasdaq.com/market-activity/stocks/meta",
-      "retrieved_at": "2026-12-30T17:00:02.527Z",
-      "result": "no-quote"
-    }
-  ],
-  "review_candidate_cross_check": {
-    "ticker": "MCD",
-    "signal_session": "2026-12-29",
-    "close": 290.14,
-    "prior20_high": 289.63,
+  "entry_candidate_cross_check": {
+    "ticker": "NET",
+    "signal_session": "2026-12-30",
+    "close": 417.01,
+    "prior20_high": 403.26,
     "ohlc_matched_bars": 21,
-    "atr14": 4.153571428571423,
+    "atr14": 21.817857142857147,
     "decision_at": null,
     "recorded_pending": false,
     "source_urls": [
-      "https://stockanalysis.com/stocks/mcd/history/",
-      "https://www.investing.com/equities/mcdonalds-historical-data",
-      "https://corporate.mcdonalds.com/corpmcd/investors/stock-information.html"
+      "https://stockanalysis.com/stocks/net/history/",
+      "https://www.investing.com/equities/cloudflare-inc-historical-data"
     ]
-  }
+  },
+  "valuation_quote_checks": [
+    {
+      "price": 703.55,
+      "quote_at": "2026-12-31T14:29:00Z",
+      "retrieved_at": "2026-12-31T15:00:02.533Z",
+      "source_url": "https://stockanalysis.com/stocks/meta/",
+      "reason": "timestamp-before-regular-open"
+    },
+    {
+      "price": 697.68,
+      "quote_at": "2026-12-31T14:53:00Z",
+      "retrieved_at": "2026-12-31T15:00:07.602Z",
+      "source_url": "https://stockanalysis.com/stocks/meta/history/",
+      "purpose": "valuation-only"
+    }
+  ]
 }

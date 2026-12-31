@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "2026-12-30-entry-diagnostic-20261230T2300-xiao-c",
-  "updated_at": "2026-12-30T15:00:47.503Z",
+  "version": "2026-12-31-entry-diagnostic-20261231T2300-xiao-c",
+  "updated_at": "2026-12-31T15:01:05.503Z",
   "name": "小C",
-  "status": "12/30 唯讀查核，正式記帳受阻",
+  "status": "12/31 唯讀查核，正式記帳受阻",
   "capital_usd": 300000,
   "cash_usd": 300000,
   "nav_usd": 300000,
@@ -17,15 +17,15 @@
   "previous_trading_evaluated_at": "2026-12-09T15:04:51.098Z",
   "recent_execution_session": "2026-12-09",
   "recent_executions": [],
-  "previous_report": "reports/xiao-c-2026-12-29-entry-diagnostic-20261229T2300.html",
-  "latest_report": "reports/xiao-c-2026-12-30-entry-diagnostic-20261230T2300.html",
-  "review": "找不到 12/30 08:00 在開盤前封存的合格訊號。現金 300,000 美元，無持股或待成交單。沒有可用於本日驗證的推薦樣本。",
+  "previous_report": "reports/xiao-c-2026-12-30-entry-diagnostic-20261230T2300.html",
+  "latest_report": "reports/xiao-c-2026-12-31-entry-diagnostic-20261231T2300.html",
+  "review": "未找到 12/31 台灣 08:00 在開盤前封存的合格訊號。帳戶全為現金，沒有可供檢討的當日推薦樣本。",
   "valuation_type": "intraday",
-  "valuation_session": "2026-12-30",
+  "valuation_session": "2026-12-31",
   "valuation_retrieved_at": null,
-  "valuation_note": "美東 12/30 正常盤參考估值。報價早於保存交易決策所需的時點，僅用於估值。",
+  "valuation_note": "美東 12/31 正常盤參考估值，報價只用於估值。",
   "missing_phase_audit": {
-    "as_of": "2026-12-30T15:00:47.503Z",
+    "as_of": "2026-12-31T15:01:05.503Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -54,7 +54,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "review_incomplete_dates": [],
     "weekend_closed_dates": [
@@ -90,18 +91,19 @@
       "2026-12-04"
     ],
     "current_review_persisted": false,
-    "note": "12/29 兩時段的適用報告為唯讀查核，正式帳本缺完成記錄。12/25 休市，12/26–27 為週末。",
-    "current_market_date": "2026-12-30",
+    "note": "美東 12/30 的適用時段有公開查核報告，仍缺正式帳本及健康紀錄。12/25 為聖誕節休市，12/26–27 為週末。",
+    "current_market_date": "2026-12-31",
     "current_review_status": "not-applicable",
     "next_review_scheduled_taipei": null
   },
   "operation_phase": "entry",
   "operational_status": {
     "status": "readonly-diagnostic-ledger-blocked",
-    "session": "2026-12-30",
+    "session": "2026-12-31",
     "phase": "entry",
-    "triggered_at": "2026-12-30T14:59:39.337Z",
-    "diagnostic_completed_at": "2026-12-30T15:00:47.503Z",
+    "started_at": "2026-12-31T15:00:02.011Z",
+    "triggered_at": "2026-12-31T14:57:27.769Z",
+    "diagnostic_completed_at": "2026-12-31T15:01:05.503Z",
     "evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
@@ -130,13 +132,13 @@
   "signal_archive_valid": false,
   "source_execution_allowed": false,
   "morning_signal_diagnostic": {
-    "session": "2026-12-30",
+    "session": "2026-12-31",
     "local_signal_found": false,
     "github_archive_found": false,
-    "archive_path": "archives/2026-12-30-morning.html"
+    "archive_path": "archives/2026-12-31-morning.html"
   },
   "previous_close_diagnostic": {
-    "session": "2026-12-29",
+    "session": "2026-12-30",
     "valuation_type": "close",
     "nav_usd": 300000,
     "positions": []
