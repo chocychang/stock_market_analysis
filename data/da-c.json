@@ -1,51 +1,51 @@
 {
   "schema_version": 1,
-  "version": "2026-12-31-entry-diagnostic-20261231T2300-da-c",
-  "updated_at": "2026-12-31T15:01:05.503Z",
+  "version": "2027-01-01-entry-holiday-da-c",
+  "updated_at": "2027-01-01T14:56:32.548Z",
   "name": "大C",
-  "status": "12/31 唯讀查核，正式記帳受阻",
+  "status": "1/1 元旦休市",
   "capital_usd": 300000,
   "cash_usd": 264443.0201000001,
-  "nav_usd": 308339.38010000007,
-  "pnl_usd": 8339.380100000068,
+  "nav_usd": 307557.5201000001,
+  "pnl_usd": 7557.520100000082,
   "realized_pnl_usd": -5549.502399999976,
-  "unrealized_pnl_usd": 13888.882500000007,
+  "unrealized_pnl_usd": 13107.022500000006,
   "positions": [
     {
       "ticker": "NET",
       "shares": 54,
       "cost_usd": 15024.309299999999,
       "average_cost": 278.22794999999996,
-      "mark_price": 417.06,
-      "mark_at": "2026-12-31T14:40:00Z",
-      "retrieved_at": "2026-12-31T15:00:02.533Z",
-      "source_url": "https://stockanalysis.com/stocks/net/",
-      "market_value_usd": 22521.24,
-      "unrealized_pnl_usd": 7496.930700000003,
+      "mark_price": 410.41,
+      "mark_at": "2026-12-31T21:00:00Z",
+      "retrieved_at": "2027-01-01T14:56:32.548Z",
+      "source_url": "https://stockanalysis.com/stocks/net/history/",
+      "market_value_usd": 22162.140000000003,
+      "unrealized_pnl_usd": 7137.830700000004,
       "stop_reference": 250.40515499999998,
       "target_reference": null,
       "partial_profit_taken": true,
       "holding_sessions": 38,
       "entry_session": "2026-11-06",
-      "valuation_type": "intraday"
+      "valuation_type": "close"
     },
     {
       "ticker": "CSCO",
       "shares": 156,
       "cost_usd": 14983.168199999998,
       "average_cost": 96.04594999999999,
-      "mark_price": 137.02,
-      "mark_at": "2026-12-31T14:50:00Z",
-      "retrieved_at": "2026-12-31T15:00:02.533Z",
-      "source_url": "https://stockanalysis.com/stocks/csco/",
-      "market_value_usd": 21375.120000000003,
-      "unrealized_pnl_usd": 6391.951800000004,
+      "mark_price": 134.31,
+      "mark_at": "2026-12-31T21:00:00Z",
+      "retrieved_at": "2027-01-01T14:56:32.548Z",
+      "source_url": "https://stockanalysis.com/stocks/csco/history/",
+      "market_value_usd": 20952.36,
+      "unrealized_pnl_usd": 5969.191800000002,
       "stop_reference": 86.44135499999999,
       "target_reference": null,
       "partial_profit_taken": true,
       "holding_sessions": 33,
       "entry_session": "2026-11-13",
-      "valuation_type": "intraday"
+      "valuation_type": "close"
     }
   ],
   "pending_orders": [],
@@ -215,15 +215,15 @@
       "realized_pnl_usd": -3185.5434899999927
     }
   ],
-  "previous_report": "reports/da-c-2026-12-30-entry-diagnostic-20261230T2300.html",
-  "latest_report": "reports/da-c-2026-12-31-entry-diagnostic-20261231T2300.html",
-  "review": "NET 與 CSCO 的盤中參考價均高於停損門檻，兩檔均已按規則減半且超過 20 個交易日檢視點。有限查核未核實新的交易事件或足以否定持倉理由的公告。",
-  "valuation_type": "intraday",
+  "previous_report": "reports/da-c-2026-12-31-entry-diagnostic-20261231T2300.html",
+  "latest_report": "reports/da-c-2027-01-01-entry-holiday.html",
+  "review": "元旦休市，以 12/31 收盤估值 NET 54 股及 CSCO 156 股。",
+  "valuation_type": "close",
   "valuation_session": "2026-12-31",
-  "valuation_retrieved_at": "2026-12-31T15:00:02.533Z",
-  "valuation_note": "美東 12/31 正常盤參考估值，報價只用於估值。",
+  "valuation_retrieved_at": "2027-01-01T14:56:32.548Z",
+  "valuation_note": "美東 12/31 正常盤收盤參考估值。美東 1/1 元旦休市。",
   "missing_phase_audit": {
-    "as_of": "2026-12-31T15:01:05.503Z",
+    "as_of": "2027-01-01T14:56:32.548Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -254,7 +254,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "review_incomplete_dates": [],
     "weekend_closed_dates": [
@@ -279,38 +280,46 @@
       {
         "date": "2026-12-25",
         "reason": "Christmas"
+      },
+      {
+        "date": "2027-01-01",
+        "reason": "New Year's Day"
       }
     ],
     "current_entry_persisted": false,
     "next_review_completed": false,
     "older_gap_records_preserved_in_previous_reports": true,
-    "current_entry_status": "readonly-diagnostic-ledger-blocked",
-    "current_day_classification": "regular-session-open",
+    "current_entry_status": "market-closed-holiday-diagnostic",
+    "current_day_classification": "holiday-closed",
     "partial_entry_dates": [],
     "current_review_persisted": false,
-    "note": "美東 12/30 的適用時段有公開查核報告，仍缺正式帳本及健康紀錄。12/25 為聖誕節休市，12/26–27 為週末。",
-    "current_market_date": "2026-12-31",
+    "note": "美東 12/31 有公開查核報告，正式帳本及健康紀錄未寫入。美東 1/1 為元旦休市，獨立列示。",
+    "current_market_date": "2027-01-01",
     "current_review_status": "not-applicable",
     "next_review_scheduled_taipei": null
   },
   "operation_phase": "entry",
   "operational_status": {
-    "status": "readonly-diagnostic-ledger-blocked",
-    "session": "2026-12-31",
     "phase": "entry",
-    "started_at": "2026-12-31T15:00:02.011Z",
-    "triggered_at": "2026-12-31T14:57:27.769Z",
-    "diagnostic_completed_at": "2026-12-31T15:01:05.503Z",
+    "session": "2027-01-01",
+    "status": "market-closed-holiday-diagnostic",
+    "triggered_at": "2027-01-01T14:55:16.819Z",
+    "diagnostic_completed_at": "2027-01-01T14:56:32.548Z",
     "evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
     "local_health_updated": false,
+    "market_closed": true,
     "trade_count": 0,
-    "pending_created": 0
+    "pending_created": 0,
+    "calendar_source_urls": [
+      "https://www.nyse.com/trade/hours-calendars",
+      "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+    ]
   },
   "performance": {
-    "return": 0.027797933666666892,
-    "exposure": 0.14236378105762426,
+    "return": 0.025191733666666938,
+    "exposure": 0.14018353375323625,
     "max_drawdown": null,
     "sharpe": null
   },
@@ -331,35 +340,24 @@
     "note": "12/9正式成交另存歷史報告；12/10行情診斷未記帳"
   },
   "news_diagnostic": {
-    "scope": "NET與CSCO的公司公告有限查核",
-    "checked_at": "2026-12-31T15:01:05.503Z",
-    "sources": [
-      "https://www.cloudflare.com/press/press-releases/",
-      "https://investor.cisco.com/overview/default.aspx"
-    ],
+    "scope": "休市，市值核對",
+    "checked_at": "2027-01-01T14:56:32.548Z",
     "new_verified_events": [],
-    "previous_candidate": {
-      "ticker": "NET",
-      "event_id": "NET-2026-12-14-8.6B-contract",
-      "published_date": "2026-12-14",
-      "source_url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
-      "classification": "previously-identified",
-      "decision_at": null
-    }
+    "trading_evaluated": false
   },
   "previous_close_diagnostic": {
-    "session": "2026-12-30",
+    "session": "2026-12-31",
     "valuation_type": "close",
-    "nav_usd": 308392.8401000001,
+    "nav_usd": 307557.5201000001,
     "positions": [
       {
         "ticker": "NET",
-        "close": 417.01,
+        "close": 410.41,
         "source_url": "https://stockanalysis.com/stocks/net/history/"
       },
       {
         "ticker": "CSCO",
-        "close": 137.38,
+        "close": 134.31,
         "source_url": "https://stockanalysis.com/stocks/csco/history/"
       }
     ]
@@ -381,5 +379,14 @@
       "decision_at": null
     }
   ],
-  "valuation_ended_at": "2026-12-31T14:50:00Z"
+  "valuation_ended_at": "2026-12-31T21:00:00Z",
+  "market_calendar": {
+    "holiday": "New Year's Day",
+    "session": "2027-01-01",
+    "regular_session_open": false,
+    "source_urls": [
+      "https://www.nyse.com/trade/hours-calendars",
+      "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+    ]
+  }
 }

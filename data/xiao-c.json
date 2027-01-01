@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "2026-12-31-entry-diagnostic-20261231T2300-xiao-c",
-  "updated_at": "2026-12-31T15:01:05.503Z",
+  "version": "2027-01-01-entry-holiday-xiao-c",
+  "updated_at": "2027-01-01T14:56:32.548Z",
   "name": "小C",
-  "status": "12/31 唯讀查核，正式記帳受阻",
+  "status": "1/1 元旦休市",
   "capital_usd": 300000,
   "cash_usd": 300000,
   "nav_usd": 300000,
@@ -17,15 +17,15 @@
   "previous_trading_evaluated_at": "2026-12-09T15:04:51.098Z",
   "recent_execution_session": "2026-12-09",
   "recent_executions": [],
-  "previous_report": "reports/xiao-c-2026-12-30-entry-diagnostic-20261230T2300.html",
-  "latest_report": "reports/xiao-c-2026-12-31-entry-diagnostic-20261231T2300.html",
-  "review": "未找到 12/31 台灣 08:00 在開盤前封存的合格訊號。帳戶全為現金，沒有可供檢討的當日推薦樣本。",
-  "valuation_type": "intraday",
+  "previous_report": "reports/xiao-c-2026-12-31-entry-diagnostic-20261231T2300.html",
+  "latest_report": "reports/xiao-c-2027-01-01-entry-holiday.html",
+  "review": "元旦休市，無正常盤可執行開盤價交易。帳戶全為現金。",
+  "valuation_type": "close",
   "valuation_session": "2026-12-31",
   "valuation_retrieved_at": null,
-  "valuation_note": "美東 12/31 正常盤參考估值，報價只用於估值。",
+  "valuation_note": "美東 12/31 正常盤收盤參考估值。美東 1/1 元旦休市。",
   "missing_phase_audit": {
-    "as_of": "2026-12-31T15:01:05.503Z",
+    "as_of": "2027-01-01T14:56:32.548Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -55,7 +55,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "review_incomplete_dates": [],
     "weekend_closed_dates": [
@@ -80,36 +81,44 @@
       {
         "date": "2026-12-25",
         "reason": "Christmas"
+      },
+      {
+        "date": "2027-01-01",
+        "reason": "New Year's Day"
       }
     ],
     "current_entry_persisted": false,
     "next_review_completed": false,
     "older_gap_records_preserved_in_previous_reports": true,
-    "current_entry_status": "readonly-diagnostic-ledger-blocked",
-    "current_day_classification": "regular-session-open",
+    "current_entry_status": "market-closed-holiday-diagnostic",
+    "current_day_classification": "holiday-closed",
     "partial_entry_dates": [
       "2026-12-04"
     ],
     "current_review_persisted": false,
-    "note": "美東 12/30 的適用時段有公開查核報告，仍缺正式帳本及健康紀錄。12/25 為聖誕節休市，12/26–27 為週末。",
-    "current_market_date": "2026-12-31",
+    "note": "美東 12/31 有公開查核報告，正式帳本及健康紀錄未寫入。美東 1/1 為元旦休市，獨立列示。",
+    "current_market_date": "2027-01-01",
     "current_review_status": "not-applicable",
     "next_review_scheduled_taipei": null
   },
   "operation_phase": "entry",
   "operational_status": {
-    "status": "readonly-diagnostic-ledger-blocked",
-    "session": "2026-12-31",
     "phase": "entry",
-    "started_at": "2026-12-31T15:00:02.011Z",
-    "triggered_at": "2026-12-31T14:57:27.769Z",
-    "diagnostic_completed_at": "2026-12-31T15:01:05.503Z",
+    "session": "2027-01-01",
+    "status": "market-closed-holiday-diagnostic",
+    "triggered_at": "2027-01-01T14:55:16.819Z",
+    "diagnostic_completed_at": "2027-01-01T14:56:32.548Z",
     "evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
     "local_health_updated": false,
+    "market_closed": true,
     "trade_count": 0,
-    "pending_created": 0
+    "pending_created": 0,
+    "calendar_source_urls": [
+      "https://www.nyse.com/trade/hours-calendars",
+      "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+    ]
   },
   "performance": {
     "return": 0,
@@ -129,21 +138,28 @@
     "盤中估值與收盤績效分開。成交成本模型為10bps單邊不利滑價及0美元佣金。",
     "尚無完整股息入帳、歷史回測、SPY比較、收盤最大回撤或Sharpe。"
   ],
-  "signal_archive_valid": false,
+  "signal_archive_valid": null,
   "source_execution_allowed": false,
   "morning_signal_diagnostic": {
-    "session": "2026-12-31",
-    "local_signal_found": false,
-    "github_archive_found": false,
-    "archive_path": "archives/2026-12-31-morning.html"
+    "session": "2027-01-01",
+    "status": "market-closed"
   },
   "previous_close_diagnostic": {
-    "session": "2026-12-30",
+    "session": "2026-12-31",
     "valuation_type": "close",
     "nav_usd": 300000,
     "positions": []
   },
   "source_state_sha256": "c808895fd81d4c2b7d3ae556754d612689a3f4d4f844ba9e7dd11f97af692950",
   "source_commit": null,
-  "valuation_ended_at": null
+  "valuation_ended_at": "2026-12-31T21:00:00Z",
+  "market_calendar": {
+    "holiday": "New Year's Day",
+    "session": "2027-01-01",
+    "regular_session_open": false,
+    "source_urls": [
+      "https://www.nyse.com/trade/hours-calendars",
+      "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+    ]
+  }
 }
