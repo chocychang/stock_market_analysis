@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": "2027-01-01-entry-holiday-trader-x",
-  "updated_at": "2027-01-01T14:56:32.548Z",
+  "version": "2027-01-01-review-holiday-20270102T0100-trader-x",
+  "updated_at": "2027-01-01T17:02:20.922Z",
   "name": "交易X",
   "status": "1/1 元旦休市",
   "capital_usd": 300000,
@@ -237,15 +237,15 @@
       "planned_risk_usd": 858.21754693
     }
   ],
-  "previous_report": "reports/trader-x-2026-12-31-review-diagnostic-20270101T0100.html",
-  "latest_report": "reports/trader-x-2027-01-01-entry-holiday.html",
-  "review": "元旦休市，以 12/31 收盤估值 META 16 股。12/31 帳本未能寫入時間退出委託，既有持股與持有日數按最後交易日列示。",
+  "previous_report": "reports/trader-x-2027-01-01-entry-holiday.html",
+  "latest_report": "reports/trader-x-2027-01-01-review-holiday-20270102T0100.html",
+  "review": "美東 1/1 元旦休市。META 16 股仍按 12/31 收盤 703.13 美元估值，持有交易日數維持 16 日。前次時間退出委託未能寫入帳本。",
   "valuation_type": "close",
   "valuation_session": "2026-12-31",
   "valuation_retrieved_at": "2027-01-01T14:56:32.548Z",
   "valuation_note": "美東 12/31 正常盤收盤參考估值。美東 1/1 元旦休市。",
   "missing_phase_audit": {
-    "as_of": "2027-01-01T14:56:32.548Z",
+    "as_of": "2027-01-01T17:02:20.922Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -349,17 +349,19 @@
     "current_day_classification": "holiday-closed",
     "partial_entry_dates": [],
     "note": "美東 12/31 有公開查核報告，正式帳本及健康紀錄未寫入。美東 1/1 為元旦休市，獨立列示。",
-    "current_review_status": "upcoming-holiday-check",
+    "current_review_status": "market-closed-holiday-diagnostic",
     "current_market_date": "2027-01-01",
-    "next_review_scheduled_taipei": "2027-01-02T01:00:00+08:00"
+    "next_review_scheduled_taipei": null
   },
-  "operation_phase": "entry",
+  "operation_phase": "review",
   "operational_status": {
-    "phase": "entry",
+    "phase": "review",
     "session": "2027-01-01",
     "status": "market-closed-holiday-diagnostic",
-    "triggered_at": "2027-01-01T14:55:16.819Z",
-    "diagnostic_completed_at": "2027-01-01T14:56:32.548Z",
+    "started_at": "2027-01-01T17:02:02.907Z",
+    "review_started_at": "2027-01-01T17:02:02.907Z",
+    "triggered_at": "2027-01-01T17:01:48.522Z",
+    "diagnostic_completed_at": "2027-01-01T17:02:20.922Z",
     "evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
@@ -787,7 +789,22 @@
   "review_phase_status": {
     "phase": "review",
     "session": "2027-01-01",
-    "status": "upcoming-holiday-check"
+    "status": "market-closed-holiday-diagnostic",
+    "started_at": "2027-01-01T17:02:02.907Z",
+    "review_started_at": "2027-01-01T17:02:02.907Z",
+    "triggered_at": "2027-01-01T17:01:48.522Z",
+    "diagnostic_completed_at": "2027-01-01T17:02:20.922Z",
+    "evaluation_completed_at": null,
+    "published_at": null,
+    "pages_verified_at": null,
+    "local_health_updated": false,
+    "market_closed": true,
+    "trade_count": 0,
+    "pending_created": 0,
+    "calendar_source_urls": [
+      "https://www.nyse.com/trade/hours-calendars",
+      "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+    ]
   },
   "exit_diagnostic": {
     "ticker": "META",
