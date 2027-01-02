@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "2027-01-01-entry-holiday-xiao-c",
-  "updated_at": "2027-01-01T14:56:32.548Z",
+  "version": "2027-01-02-entry-weekend-xiao-c",
+  "updated_at": "2027-01-02T14:59:21.804Z",
   "name": "小C",
-  "status": "1/1 元旦休市",
+  "status": "1/2 週六休市",
   "capital_usd": 300000,
   "cash_usd": 300000,
   "nav_usd": 300000,
@@ -17,15 +17,15 @@
   "previous_trading_evaluated_at": "2026-12-09T15:04:51.098Z",
   "recent_execution_session": "2026-12-09",
   "recent_executions": [],
-  "previous_report": "reports/xiao-c-2026-12-31-entry-diagnostic-20261231T2300.html",
-  "latest_report": "reports/xiao-c-2027-01-01-entry-holiday.html",
-  "review": "元旦休市，無正常盤可執行開盤價交易。帳戶全為現金。",
+  "previous_report": "reports/xiao-c-2027-01-01-entry-holiday.html",
+  "latest_report": "reports/xiao-c-2027-01-02-entry-weekend.html",
+  "review": "美東 1/2 週六休市，估值沿用 12/31 正常盤收盤。帳戶全為現金。",
   "valuation_type": "close",
   "valuation_session": "2026-12-31",
   "valuation_retrieved_at": null,
-  "valuation_note": "美東 12/31 正常盤收盤參考估值。美東 1/1 元旦休市。",
+  "valuation_note": "美東 1/2 週六休市，估值沿用 12/31 正常盤收盤。",
   "missing_phase_audit": {
-    "as_of": "2027-01-01T14:56:32.548Z",
+    "as_of": "2027-01-02T14:59:21.804Z",
     "last_completed_regular_evaluation": "2026-12-09",
     "entry_incomplete_dates": [
       "2026-11-17",
@@ -71,7 +71,8 @@
       "2026-12-19",
       "2026-12-20",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2027-01-02"
     ],
     "holiday_closed_dates": [
       {
@@ -90,24 +91,25 @@
     "current_entry_persisted": false,
     "next_review_completed": false,
     "older_gap_records_preserved_in_previous_reports": true,
-    "current_entry_status": "market-closed-holiday-diagnostic",
-    "current_day_classification": "holiday-closed",
+    "current_entry_status": "market-closed-weekend-diagnostic",
+    "current_day_classification": "weekend-closed",
     "partial_entry_dates": [
       "2026-12-04"
     ],
     "current_review_persisted": false,
-    "note": "美東 12/31 有公開查核報告，正式帳本及健康紀錄未寫入。美東 1/1 為元旦休市，獨立列示。",
-    "current_market_date": "2027-01-01",
+    "note": "美東 1/1 元旦休市，1/2 週末休市。此前正式記帳缺漏保留。",
+    "current_market_date": "2027-01-02",
     "current_review_status": "not-applicable",
     "next_review_scheduled_taipei": null
   },
   "operation_phase": "entry",
   "operational_status": {
     "phase": "entry",
-    "session": "2027-01-01",
-    "status": "market-closed-holiday-diagnostic",
-    "triggered_at": "2027-01-01T14:55:16.819Z",
-    "diagnostic_completed_at": "2027-01-01T14:56:32.548Z",
+    "session": "2027-01-02",
+    "status": "market-closed-weekend-diagnostic",
+    "started_at": "2027-01-02T14:58:51.024Z",
+    "triggered_at": "2027-01-02T14:58:37.037Z",
+    "diagnostic_completed_at": "2027-01-02T14:59:21.804Z",
     "evaluation_completed_at": null,
     "published_at": null,
     "pages_verified_at": null,
@@ -116,7 +118,6 @@
     "trade_count": 0,
     "pending_created": 0,
     "calendar_source_urls": [
-      "https://www.nyse.com/trade/hours-calendars",
       "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
     ]
   },
@@ -141,7 +142,7 @@
   "signal_archive_valid": null,
   "source_execution_allowed": false,
   "morning_signal_diagnostic": {
-    "session": "2027-01-01",
+    "session": "2027-01-02",
     "status": "market-closed"
   },
   "previous_close_diagnostic": {
@@ -154,11 +155,10 @@
   "source_commit": null,
   "valuation_ended_at": "2026-12-31T21:00:00Z",
   "market_calendar": {
-    "holiday": "New Year's Day",
-    "session": "2027-01-01",
+    "session": "2027-01-02",
     "regular_session_open": false,
+    "reason": "weekend",
     "source_urls": [
-      "https://www.nyse.com/trade/hours-calendars",
       "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
     ]
   }
